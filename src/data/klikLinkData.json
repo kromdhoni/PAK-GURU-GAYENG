@@ -1,0 +1,617 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "totalDurationMs": 41813,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/klik-link-hook.mp3",
+      "text": "Pernah kepikiran, apa yang sebenarnya terjadi dalam satu detik saat kamu klik sebuah link?",
+      "durationMs": 4745,
+      "words": [
+        {
+          "text": "Pernah",
+          "startMs": 109,
+          "endMs": 333
+        },
+        {
+          "text": "kepikiran",
+          "startMs": 333,
+          "endMs": 946
+        },
+        {
+          "text": "apa",
+          "startMs": 1229,
+          "endMs": 1429
+        },
+        {
+          "text": "yang",
+          "startMs": 1430,
+          "endMs": 1536
+        },
+        {
+          "text": "sebenarnya",
+          "startMs": 1536,
+          "endMs": 1961
+        },
+        {
+          "text": "terjadi",
+          "startMs": 1960,
+          "endMs": 2373
+        },
+        {
+          "text": "dalam",
+          "startMs": 2373,
+          "endMs": 2562
+        },
+        {
+          "text": "satu",
+          "startMs": 2562,
+          "endMs": 2762
+        },
+        {
+          "text": "detik",
+          "startMs": 2762,
+          "endMs": 3045
+        },
+        {
+          "text": "saat",
+          "startMs": 3045,
+          "endMs": 3257
+        },
+        {
+          "text": "kamu",
+          "startMs": 3258,
+          "endMs": 3447
+        },
+        {
+          "text": "klik",
+          "startMs": 3446,
+          "endMs": 3623
+        },
+        {
+          "text": "sebuah",
+          "startMs": 3623,
+          "endMs": 3918
+        },
+        {
+          "text": "link",
+          "startMs": 3918,
+          "endMs": 4295
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 4745
+    },
+    {
+      "id": "dns",
+      "audioFile": "audio/klik-link-dns.mp3",
+      "text": "Begitu jari kamu menyentuh layar, HP langsung mengirim permintaan lewat router ke DNS Server, alias buku teleponnya internet, untuk mengubah nama website menjadi alamat IP.",
+      "durationMs": 8920,
+      "words": [
+        {
+          "text": "Begitu",
+          "startMs": 109,
+          "endMs": 416
+        },
+        {
+          "text": "jari",
+          "startMs": 416,
+          "endMs": 581
+        },
+        {
+          "text": "kamu",
+          "startMs": 581,
+          "endMs": 758
+        },
+        {
+          "text": "menyentuh",
+          "startMs": 758,
+          "endMs": 1041
+        },
+        {
+          "text": "layar",
+          "startMs": 1041,
+          "endMs": 1501
+        },
+        {
+          "text": "HP",
+          "startMs": 1725,
+          "endMs": 1984
+        },
+        {
+          "text": "langsung",
+          "startMs": 1984,
+          "endMs": 2291
+        },
+        {
+          "text": "mengirim",
+          "startMs": 2291,
+          "endMs": 2550
+        },
+        {
+          "text": "permintaan",
+          "startMs": 2550,
+          "endMs": 3022
+        },
+        {
+          "text": "lewat",
+          "startMs": 3022,
+          "endMs": 3246
+        },
+        {
+          "text": "router",
+          "startMs": 3246,
+          "endMs": 3494
+        },
+        {
+          "text": "ke",
+          "startMs": 3493,
+          "endMs": 3576
+        },
+        {
+          "text": "DNS",
+          "startMs": 3576,
+          "endMs": 3906
+        },
+        {
+          "text": "Server",
+          "startMs": 3906,
+          "endMs": 4425
+        },
+        {
+          "text": "alias",
+          "startMs": 4673,
+          "endMs": 5015
+        },
+        {
+          "text": "buku",
+          "startMs": 5015,
+          "endMs": 5227
+        },
+        {
+          "text": "teleponnya",
+          "startMs": 5227,
+          "endMs": 5604
+        },
+        {
+          "text": "internet",
+          "startMs": 5604,
+          "endMs": 6076
+        },
+        {
+          "text": "untuk",
+          "startMs": 6288,
+          "endMs": 6500
+        },
+        {
+          "text": "mengubah",
+          "startMs": 6500,
+          "endMs": 6807
+        },
+        {
+          "text": "nama",
+          "startMs": 6807,
+          "endMs": 7007
+        },
+        {
+          "text": "website",
+          "startMs": 7008,
+          "endMs": 7421
+        },
+        {
+          "text": "menjadi",
+          "startMs": 7420,
+          "endMs": 7750
+        },
+        {
+          "text": "alamat",
+          "startMs": 7750,
+          "endMs": 8033
+        },
+        {
+          "text": "IP",
+          "startMs": 8034,
+          "endMs": 8470
+        }
+      ],
+      "globalStartMs": 4745,
+      "globalEndMs": 13665
+    },
+    {
+      "id": "https",
+      "audioFile": "audio/klik-link-https.mp3",
+      "text": "Setelah alamat IP ketemu, browser membangun koneksi aman dengan enkripsi HTTPS, lalu mengirim paket data melewati puluhan router hingga ribuan kilometer jauhnya.",
+      "durationMs": 8519,
+      "words": [
+        {
+          "text": "Setelah",
+          "startMs": 109,
+          "endMs": 392
+        },
+        {
+          "text": "alamat",
+          "startMs": 392,
+          "endMs": 651
+        },
+        {
+          "text": "IP",
+          "startMs": 651,
+          "endMs": 816
+        },
+        {
+          "text": "ketemu",
+          "startMs": 816,
+          "endMs": 1300
+        },
+        {
+          "text": "browser",
+          "startMs": 1559,
+          "endMs": 1984
+        },
+        {
+          "text": "membangun",
+          "startMs": 1984,
+          "endMs": 2314
+        },
+        {
+          "text": "koneksi",
+          "startMs": 2314,
+          "endMs": 2621
+        },
+        {
+          "text": "aman",
+          "startMs": 2621,
+          "endMs": 2892
+        },
+        {
+          "text": "dengan",
+          "startMs": 2892,
+          "endMs": 3092
+        },
+        {
+          "text": "enkripsi",
+          "startMs": 3092,
+          "endMs": 3517
+        },
+        {
+          "text": "HTTPS",
+          "startMs": 3517,
+          "endMs": 4342
+        },
+        {
+          "text": "lalu",
+          "startMs": 4625,
+          "endMs": 4861
+        },
+        {
+          "text": "mengirim",
+          "startMs": 4861,
+          "endMs": 5144
+        },
+        {
+          "text": "paket",
+          "startMs": 5144,
+          "endMs": 5392
+        },
+        {
+          "text": "data",
+          "startMs": 5392,
+          "endMs": 5628
+        },
+        {
+          "text": "melewati",
+          "startMs": 5628,
+          "endMs": 5958
+        },
+        {
+          "text": "puluhan",
+          "startMs": 5958,
+          "endMs": 6241
+        },
+        {
+          "text": "router",
+          "startMs": 6241,
+          "endMs": 6524
+        },
+        {
+          "text": "hingga",
+          "startMs": 6524,
+          "endMs": 6795
+        },
+        {
+          "text": "ribuan",
+          "startMs": 6795,
+          "endMs": 7090
+        },
+        {
+          "text": "kilometer",
+          "startMs": 7090,
+          "endMs": 7479
+        },
+        {
+          "text": "jauhnya",
+          "startMs": 7479,
+          "endMs": 8069
+        }
+      ],
+      "globalStartMs": 13665,
+      "globalEndMs": 22184
+    },
+    {
+      "id": "server",
+      "audioFile": "audio/klik-link-server.mp3",
+      "text": "Server tujuan langsung membalas dengan memecah teks, gambar, dan video menjadi ratusan paket data kecil yang meluncur balik ke HP kamu.",
+      "durationMs": 7221,
+      "words": [
+        {
+          "text": "Server",
+          "startMs": 109,
+          "endMs": 451
+        },
+        {
+          "text": "tujuan",
+          "startMs": 451,
+          "endMs": 793
+        },
+        {
+          "text": "langsung",
+          "startMs": 793,
+          "endMs": 1076
+        },
+        {
+          "text": "membalas",
+          "startMs": 1076,
+          "endMs": 1453
+        },
+        {
+          "text": "dengan",
+          "startMs": 1453,
+          "endMs": 1630
+        },
+        {
+          "text": "memecah",
+          "startMs": 1630,
+          "endMs": 1948
+        },
+        {
+          "text": "teks",
+          "startMs": 1949,
+          "endMs": 2362
+        },
+        {
+          "text": "gambar",
+          "startMs": 2562,
+          "endMs": 3140
+        },
+        {
+          "text": "dan",
+          "startMs": 3411,
+          "endMs": 3611
+        },
+        {
+          "text": "video",
+          "startMs": 3611,
+          "endMs": 3929
+        },
+        {
+          "text": "menjadi",
+          "startMs": 3930,
+          "endMs": 4213
+        },
+        {
+          "text": "ratusan",
+          "startMs": 4213,
+          "endMs": 4555
+        },
+        {
+          "text": "paket",
+          "startMs": 4555,
+          "endMs": 4791
+        },
+        {
+          "text": "data",
+          "startMs": 4791,
+          "endMs": 4980
+        },
+        {
+          "text": "kecil",
+          "startMs": 4979,
+          "endMs": 5309
+        },
+        {
+          "text": "yang",
+          "startMs": 5309,
+          "endMs": 5439
+        },
+        {
+          "text": "meluncur",
+          "startMs": 5439,
+          "endMs": 5734
+        },
+        {
+          "text": "balik",
+          "startMs": 5734,
+          "endMs": 6029
+        },
+        {
+          "text": "ke",
+          "startMs": 6029,
+          "endMs": 6088
+        },
+        {
+          "text": "HP",
+          "startMs": 6088,
+          "endMs": 6336
+        },
+        {
+          "text": "kamu",
+          "startMs": 6335,
+          "endMs": 6771
+        }
+      ],
+      "globalStartMs": 22184,
+      "globalEndMs": 29405
+    },
+    {
+      "id": "render",
+      "audioFile": "audio/klik-link-render.mp3",
+      "text": "Terakhir, browser merakit semua paket itu menjadi tampilan website yang utuh. Semua proses rumit ini terjadi kurang dari satu detik! Follow akun ini untuk belajar jaringan dan teknologi seru lainnya.",
+      "durationMs": 11808,
+      "words": [
+        {
+          "text": "Terakhir",
+          "startMs": 109,
+          "endMs": 675
+        },
+        {
+          "text": "browser",
+          "startMs": 946,
+          "endMs": 1359
+        },
+        {
+          "text": "merakit",
+          "startMs": 1359,
+          "endMs": 1666
+        },
+        {
+          "text": "semua",
+          "startMs": 1666,
+          "endMs": 1902
+        },
+        {
+          "text": "paket",
+          "startMs": 1901,
+          "endMs": 2137
+        },
+        {
+          "text": "itu",
+          "startMs": 2137,
+          "endMs": 2373
+        },
+        {
+          "text": "menjadi",
+          "startMs": 2373,
+          "endMs": 2668
+        },
+        {
+          "text": "tampilan",
+          "startMs": 2668,
+          "endMs": 3034
+        },
+        {
+          "text": "website",
+          "startMs": 3034,
+          "endMs": 3447
+        },
+        {
+          "text": "yang",
+          "startMs": 3446,
+          "endMs": 3564
+        },
+        {
+          "text": "utuh",
+          "startMs": 3564,
+          "endMs": 4012
+        },
+        {
+          "text": "Semua",
+          "startMs": 4801,
+          "endMs": 5143
+        },
+        {
+          "text": "proses",
+          "startMs": 5143,
+          "endMs": 5497
+        },
+        {
+          "text": "rumit",
+          "startMs": 5497,
+          "endMs": 5709
+        },
+        {
+          "text": "ini",
+          "startMs": 5709,
+          "endMs": 5992
+        },
+        {
+          "text": "terjadi",
+          "startMs": 5992,
+          "endMs": 6358
+        },
+        {
+          "text": "kurang",
+          "startMs": 6358,
+          "endMs": 6641
+        },
+        {
+          "text": "dari",
+          "startMs": 6641,
+          "endMs": 6794
+        },
+        {
+          "text": "satu",
+          "startMs": 6794,
+          "endMs": 7018
+        },
+        {
+          "text": "detik",
+          "startMs": 7018,
+          "endMs": 7490
+        },
+        {
+          "text": "Follow",
+          "startMs": 8280,
+          "endMs": 8610
+        },
+        {
+          "text": "akun",
+          "startMs": 8610,
+          "endMs": 8810
+        },
+        {
+          "text": "ini",
+          "startMs": 8810,
+          "endMs": 9058
+        },
+        {
+          "text": "untuk",
+          "startMs": 9058,
+          "endMs": 9247
+        },
+        {
+          "text": "belajar",
+          "startMs": 9247,
+          "endMs": 9577
+        },
+        {
+          "text": "jaringan",
+          "startMs": 9577,
+          "endMs": 10037
+        },
+        {
+          "text": "dan",
+          "startMs": 10037,
+          "endMs": 10190
+        },
+        {
+          "text": "teknologi",
+          "startMs": 10190,
+          "endMs": 10650
+        },
+        {
+          "text": "seru",
+          "startMs": 10650,
+          "endMs": 10839
+        },
+        {
+          "text": "lainnya",
+          "startMs": 10839,
+          "endMs": 11358
+        }
+      ],
+      "globalStartMs": 29405,
+      "globalEndMs": 41213
+    }
+  ]
+}

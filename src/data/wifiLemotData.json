@@ -1,0 +1,627 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "totalDurationMs": 43671,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/wifi-hook.mp3",
+      "text": "Pernah kesel nggak, pas lagi rebahan di pojok kamar, sinyal Wi-Fi tiba-tiba cuma satu bar dan muter-muter terus?",
+      "durationMs": 5877,
+      "words": [
+        {
+          "text": "Pernah",
+          "startMs": 109,
+          "endMs": 333
+        },
+        {
+          "text": "kesel",
+          "startMs": 333,
+          "endMs": 557
+        },
+        {
+          "text": "nggak",
+          "startMs": 557,
+          "endMs": 899
+        },
+        {
+          "text": "pas",
+          "startMs": 1123,
+          "endMs": 1312
+        },
+        {
+          "text": "lagi",
+          "startMs": 1312,
+          "endMs": 1501
+        },
+        {
+          "text": "rebahan",
+          "startMs": 1500,
+          "endMs": 1795
+        },
+        {
+          "text": "di",
+          "startMs": 1795,
+          "endMs": 1854
+        },
+        {
+          "text": "pojok",
+          "startMs": 1854,
+          "endMs": 2125
+        },
+        {
+          "text": "kamar",
+          "startMs": 2125,
+          "endMs": 2585
+        },
+        {
+          "text": "sinyal",
+          "startMs": 2809,
+          "endMs": 3116
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 3116,
+          "endMs": 3387
+        },
+        {
+          "text": "tiba-tiba",
+          "startMs": 3387,
+          "endMs": 3835
+        },
+        {
+          "text": "cuma",
+          "startMs": 3835,
+          "endMs": 4024
+        },
+        {
+          "text": "satu",
+          "startMs": 4024,
+          "endMs": 4248
+        },
+        {
+          "text": "bar",
+          "startMs": 4248,
+          "endMs": 4460
+        },
+        {
+          "text": "dan",
+          "startMs": 4460,
+          "endMs": 4602
+        },
+        {
+          "text": "muter-muter",
+          "startMs": 4602,
+          "endMs": 4979
+        },
+        {
+          "text": "terus",
+          "startMs": 4979,
+          "endMs": 5427
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 5877
+    },
+    {
+      "id": "walls",
+      "audioFile": "audio/wifi-walls.mp3",
+      "text": "Ternyata, penyebab utamanya bukan cuma jarak dari router, tapi karena tembok beton, kaca, dan lemari yang menyerap gelombang radio Wi-Fi.",
+      "durationMs": 8106,
+      "words": [
+        {
+          "text": "Ternyata",
+          "startMs": 109,
+          "endMs": 734
+        },
+        {
+          "text": "penyebab",
+          "startMs": 1017,
+          "endMs": 1312
+        },
+        {
+          "text": "utamanya",
+          "startMs": 1312,
+          "endMs": 1713
+        },
+        {
+          "text": "bukan",
+          "startMs": 1713,
+          "endMs": 1961
+        },
+        {
+          "text": "cuma",
+          "startMs": 1960,
+          "endMs": 2149
+        },
+        {
+          "text": "jarak",
+          "startMs": 2149,
+          "endMs": 2408
+        },
+        {
+          "text": "dari",
+          "startMs": 2408,
+          "endMs": 2561
+        },
+        {
+          "text": "router",
+          "startMs": 2562,
+          "endMs": 3010
+        },
+        {
+          "text": "tapi",
+          "startMs": 3258,
+          "endMs": 3553
+        },
+        {
+          "text": "karena",
+          "startMs": 3552,
+          "endMs": 3776
+        },
+        {
+          "text": "tembok",
+          "startMs": 3776,
+          "endMs": 4047
+        },
+        {
+          "text": "beton",
+          "startMs": 4048,
+          "endMs": 4508
+        },
+        {
+          "text": "kaca",
+          "startMs": 4755,
+          "endMs": 5297
+        },
+        {
+          "text": "dan",
+          "startMs": 5545,
+          "endMs": 5734
+        },
+        {
+          "text": "lemari",
+          "startMs": 5734,
+          "endMs": 6052
+        },
+        {
+          "text": "yang",
+          "startMs": 6052,
+          "endMs": 6146
+        },
+        {
+          "text": "menyerap",
+          "startMs": 6147,
+          "endMs": 6430
+        },
+        {
+          "text": "gelombang",
+          "startMs": 6430,
+          "endMs": 6784
+        },
+        {
+          "text": "radio",
+          "startMs": 6784,
+          "endMs": 7067
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 7066,
+          "endMs": 7656
+        }
+      ],
+      "globalStartMs": 5877,
+      "globalEndMs": 13983
+    },
+    {
+      "id": "bands",
+      "audioFile": "audio/wifi-bands.mp3",
+      "text": "Selain itu, ada dua jenis frekuensi Wi-Fi. Lima gigahertz itu kencang banget, tapi susah menembus tembok. Sedangkan dua koma empat gigahertz lebih kuat menembus tembok, tapi kecepatannya lebih pelan.",
+      "durationMs": 12479,
+      "words": [
+        {
+          "text": "Selain",
+          "startMs": 99,
+          "endMs": 406
+        },
+        {
+          "text": "itu",
+          "startMs": 405,
+          "endMs": 865
+        },
+        {
+          "text": "ada",
+          "startMs": 1148,
+          "endMs": 1384
+        },
+        {
+          "text": "dua",
+          "startMs": 1384,
+          "endMs": 1549
+        },
+        {
+          "text": "jenis",
+          "startMs": 1549,
+          "endMs": 1808
+        },
+        {
+          "text": "frekuensi",
+          "startMs": 1808,
+          "endMs": 2244
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 2245,
+          "endMs": 2823
+        },
+        {
+          "text": "Lima",
+          "startMs": 3610,
+          "endMs": 3893
+        },
+        {
+          "text": "gigahertz",
+          "startMs": 3893,
+          "endMs": 4377
+        },
+        {
+          "text": "itu",
+          "startMs": 4376,
+          "endMs": 4576
+        },
+        {
+          "text": "kencang",
+          "startMs": 4577,
+          "endMs": 4860
+        },
+        {
+          "text": "banget",
+          "startMs": 4860,
+          "endMs": 5308
+        },
+        {
+          "text": "tapi",
+          "startMs": 5556,
+          "endMs": 5780
+        },
+        {
+          "text": "susah",
+          "startMs": 5780,
+          "endMs": 6028
+        },
+        {
+          "text": "menembus",
+          "startMs": 6027,
+          "endMs": 6345
+        },
+        {
+          "text": "tembok",
+          "startMs": 6346,
+          "endMs": 6853
+        },
+        {
+          "text": "Sedangkan",
+          "startMs": 7653,
+          "endMs": 8113
+        },
+        {
+          "text": "dua",
+          "startMs": 8113,
+          "endMs": 8278
+        },
+        {
+          "text": "koma",
+          "startMs": 8278,
+          "endMs": 8455
+        },
+        {
+          "text": "empat",
+          "startMs": 8455,
+          "endMs": 8667
+        },
+        {
+          "text": "gigahertz",
+          "startMs": 8667,
+          "endMs": 9186
+        },
+        {
+          "text": "lebih",
+          "startMs": 9186,
+          "endMs": 9386
+        },
+        {
+          "text": "kuat",
+          "startMs": 9387,
+          "endMs": 9576
+        },
+        {
+          "text": "menembus",
+          "startMs": 9575,
+          "endMs": 9882
+        },
+        {
+          "text": "tembok",
+          "startMs": 9882,
+          "endMs": 10389
+        },
+        {
+          "text": "tapi",
+          "startMs": 10637,
+          "endMs": 10885
+        },
+        {
+          "text": "kecepatannya",
+          "startMs": 10884,
+          "endMs": 11403
+        },
+        {
+          "text": "lebih",
+          "startMs": 11403,
+          "endMs": 11603
+        },
+        {
+          "text": "pelan",
+          "startMs": 11604,
+          "endMs": 12029
+        }
+      ],
+      "globalStartMs": 13983,
+      "globalEndMs": 26462
+    },
+    {
+      "id": "tips",
+      "audioFile": "audio/wifi-tips.mp3",
+      "text": "Solusinya gampang! Pindahkan router ke posisi tengah dan agak tinggi, jangan taruh di balik lemari, atau pasang Access Point dan Mesh Wi-Fi tambahan.",
+      "durationMs": 8681,
+      "words": [
+        {
+          "text": "Solusinya",
+          "startMs": 99,
+          "endMs": 630
+        },
+        {
+          "text": "gampang",
+          "startMs": 630,
+          "endMs": 1208
+        },
+        {
+          "text": "Pindahkan",
+          "startMs": 2005,
+          "endMs": 2371
+        },
+        {
+          "text": "router",
+          "startMs": 2370,
+          "endMs": 2594
+        },
+        {
+          "text": "ke",
+          "startMs": 2594,
+          "endMs": 2665
+        },
+        {
+          "text": "posisi",
+          "startMs": 2665,
+          "endMs": 2972
+        },
+        {
+          "text": "tengah",
+          "startMs": 2972,
+          "endMs": 3279
+        },
+        {
+          "text": "dan",
+          "startMs": 3278,
+          "endMs": 3431
+        },
+        {
+          "text": "agak",
+          "startMs": 3432,
+          "endMs": 3632
+        },
+        {
+          "text": "tinggi",
+          "startMs": 3632,
+          "endMs": 4092
+        },
+        {
+          "text": "jangan",
+          "startMs": 4351,
+          "endMs": 4669
+        },
+        {
+          "text": "taruh",
+          "startMs": 4670,
+          "endMs": 4882
+        },
+        {
+          "text": "di",
+          "startMs": 4882,
+          "endMs": 4965
+        },
+        {
+          "text": "balik",
+          "startMs": 4965,
+          "endMs": 5177
+        },
+        {
+          "text": "lemari",
+          "startMs": 5177,
+          "endMs": 5696
+        },
+        {
+          "text": "atau",
+          "startMs": 5932,
+          "endMs": 6180
+        },
+        {
+          "text": "pasang",
+          "startMs": 6179,
+          "endMs": 6438
+        },
+        {
+          "text": "Access",
+          "startMs": 6439,
+          "endMs": 6734
+        },
+        {
+          "text": "Point",
+          "startMs": 6734,
+          "endMs": 6982
+        },
+        {
+          "text": "dan",
+          "startMs": 6981,
+          "endMs": 7146
+        },
+        {
+          "text": "Mesh",
+          "startMs": 7146,
+          "endMs": 7346
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 7347,
+          "endMs": 7630
+        },
+        {
+          "text": "tambahan",
+          "startMs": 7630,
+          "endMs": 8231
+        }
+      ],
+      "globalStartMs": 26462,
+      "globalEndMs": 35143
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/wifi-cta.mp3",
+      "text": "Sekarang sudah paham kan kenapa Wi-Fi di pojok kamar sering lemot? Follow Pak Guru Gayeng untuk belajar jaringan dan teknologi dengan cara yang seru!",
+      "durationMs": 7928,
+      "words": [
+        {
+          "text": "Sekarang",
+          "startMs": 99,
+          "endMs": 465
+        },
+        {
+          "text": "sudah",
+          "startMs": 464,
+          "endMs": 676
+        },
+        {
+          "text": "paham",
+          "startMs": 676,
+          "endMs": 1018
+        },
+        {
+          "text": "kan",
+          "startMs": 1018,
+          "endMs": 1195
+        },
+        {
+          "text": "kenapa",
+          "startMs": 1195,
+          "endMs": 1454
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 1455,
+          "endMs": 1809
+        },
+        {
+          "text": "di",
+          "startMs": 1808,
+          "endMs": 1891
+        },
+        {
+          "text": "pojok",
+          "startMs": 1891,
+          "endMs": 2162
+        },
+        {
+          "text": "kamar",
+          "startMs": 2162,
+          "endMs": 2386
+        },
+        {
+          "text": "sering",
+          "startMs": 2386,
+          "endMs": 2610
+        },
+        {
+          "text": "lemot",
+          "startMs": 2610,
+          "endMs": 3117
+        },
+        {
+          "text": "Follow",
+          "startMs": 3905,
+          "endMs": 4282
+        },
+        {
+          "text": "Pak",
+          "startMs": 4282,
+          "endMs": 4424
+        },
+        {
+          "text": "Guru",
+          "startMs": 4424,
+          "endMs": 4601
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 4600,
+          "endMs": 4954
+        },
+        {
+          "text": "untuk",
+          "startMs": 4954,
+          "endMs": 5143
+        },
+        {
+          "text": "belajar",
+          "startMs": 5143,
+          "endMs": 5461
+        },
+        {
+          "text": "jaringan",
+          "startMs": 5461,
+          "endMs": 5885
+        },
+        {
+          "text": "dan",
+          "startMs": 5886,
+          "endMs": 6039
+        },
+        {
+          "text": "teknologi",
+          "startMs": 6039,
+          "endMs": 6534
+        },
+        {
+          "text": "dengan",
+          "startMs": 6534,
+          "endMs": 6758
+        },
+        {
+          "text": "cara",
+          "startMs": 6758,
+          "endMs": 6935
+        },
+        {
+          "text": "yang",
+          "startMs": 6935,
+          "endMs": 7065
+        },
+        {
+          "text": "seru",
+          "startMs": 7065,
+          "endMs": 7478
+        }
+      ],
+      "globalStartMs": 35143,
+      "globalEndMs": 43071
+    }
+  ]
+}

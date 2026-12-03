@@ -1,0 +1,833 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 59038,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/history-hook.mp3",
+      "text": "Tahu nggak, internet dulunya bukan buat main TikTok, dan Wi-Fi ternyata ditemukan gara-gara ilmuwan yang lagi nyari lubang hitam?",
+      "durationMs": 6092,
+      "words": [
+        {
+          "text": "Tahu",
+          "startMs": 106,
+          "endMs": 318
+        },
+        {
+          "text": "nggak",
+          "startMs": 318,
+          "endMs": 642
+        },
+        {
+          "text": "internet",
+          "startMs": 865,
+          "endMs": 1222
+        },
+        {
+          "text": "dulunya",
+          "startMs": 1222,
+          "endMs": 1501
+        },
+        {
+          "text": "bukan",
+          "startMs": 1501,
+          "endMs": 1713
+        },
+        {
+          "text": "buat",
+          "startMs": 1713,
+          "endMs": 1858
+        },
+        {
+          "text": "main",
+          "startMs": 1858,
+          "endMs": 2003
+        },
+        {
+          "text": "TikTok",
+          "startMs": 2003,
+          "endMs": 2438
+        },
+        {
+          "text": "dan",
+          "startMs": 2662,
+          "endMs": 2841
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 2840,
+          "endMs": 3130
+        },
+        {
+          "text": "ternyata",
+          "startMs": 3130,
+          "endMs": 3476
+        },
+        {
+          "text": "ditemukan",
+          "startMs": 3476,
+          "endMs": 3867
+        },
+        {
+          "text": "gara-gara",
+          "startMs": 3867,
+          "endMs": 4168
+        },
+        {
+          "text": "ilmuwan",
+          "startMs": 4168,
+          "endMs": 4503
+        },
+        {
+          "text": "yang",
+          "startMs": 4503,
+          "endMs": 4626
+        },
+        {
+          "text": "lagi",
+          "startMs": 4626,
+          "endMs": 4849
+        },
+        {
+          "text": "nyari",
+          "startMs": 4849,
+          "endMs": 5028
+        },
+        {
+          "text": "lubang",
+          "startMs": 5028,
+          "endMs": 5240
+        },
+        {
+          "text": "hitam",
+          "startMs": 5240,
+          "endMs": 5642
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 6092
+    },
+    {
+      "id": "arpanet",
+      "audioFile": "audio/history-arpanet.mp3",
+      "text": "Cerita internet dimulai tahun 1969 lewat proyek ARPANET di Amerika. Pesan pertama yang dikirim antar komputer seharusnya kata LOGIN, tapi sistemnya langsung crash setelah huruf L dan O!",
+      "durationMs": 10718,
+      "words": [
+        {
+          "text": "Cerita",
+          "startMs": 97,
+          "endMs": 343
+        },
+        {
+          "text": "internet",
+          "startMs": 343,
+          "endMs": 734
+        },
+        {
+          "text": "dimulai",
+          "startMs": 734,
+          "endMs": 1035
+        },
+        {
+          "text": "tahun",
+          "startMs": 1035,
+          "endMs": 1292
+        },
+        {
+          "text": "1969",
+          "startMs": 1292,
+          "endMs": 2743
+        },
+        {
+          "text": "lewat",
+          "startMs": 2742,
+          "endMs": 2965
+        },
+        {
+          "text": "proyek",
+          "startMs": 2966,
+          "endMs": 3223
+        },
+        {
+          "text": "ARPANET",
+          "startMs": 3222,
+          "endMs": 3624
+        },
+        {
+          "text": "di",
+          "startMs": 3624,
+          "endMs": 3736
+        },
+        {
+          "text": "Amerika",
+          "startMs": 3736,
+          "endMs": 4328
+        },
+        {
+          "text": "Pesan",
+          "startMs": 5078,
+          "endMs": 5301
+        },
+        {
+          "text": "pertama",
+          "startMs": 5301,
+          "endMs": 5602
+        },
+        {
+          "text": "yang",
+          "startMs": 5603,
+          "endMs": 5726
+        },
+        {
+          "text": "dikirim",
+          "startMs": 5725,
+          "endMs": 6026
+        },
+        {
+          "text": "antar",
+          "startMs": 6027,
+          "endMs": 6217
+        },
+        {
+          "text": "komputer",
+          "startMs": 6216,
+          "endMs": 6584
+        },
+        {
+          "text": "seharusnya",
+          "startMs": 6585,
+          "endMs": 7031
+        },
+        {
+          "text": "kata",
+          "startMs": 7031,
+          "endMs": 7198
+        },
+        {
+          "text": "LOGIN",
+          "startMs": 7199,
+          "endMs": 7679
+        },
+        {
+          "text": "tapi",
+          "startMs": 7935,
+          "endMs": 8147
+        },
+        {
+          "text": "sistemnya",
+          "startMs": 8147,
+          "endMs": 8549
+        },
+        {
+          "text": "langsung",
+          "startMs": 8549,
+          "endMs": 8828
+        },
+        {
+          "text": "crash",
+          "startMs": 8828,
+          "endMs": 9085
+        },
+        {
+          "text": "setelah",
+          "startMs": 9085,
+          "endMs": 9342
+        },
+        {
+          "text": "huruf",
+          "startMs": 9342,
+          "endMs": 9610
+        },
+        {
+          "text": "L",
+          "startMs": 9609,
+          "endMs": 9788
+        },
+        {
+          "text": "dan",
+          "startMs": 9788,
+          "endMs": 9944
+        },
+        {
+          "text": "O",
+          "startMs": 9944,
+          "endMs": 10268
+        }
+      ],
+      "globalStartMs": 6092,
+      "globalEndMs": 16810
+    },
+    {
+      "id": "www",
+      "audioFile": "audio/history-www.mp3",
+      "text": "Dua puluh tahun kemudian, tahun 1989, Tim Berners-Lee menciptakan World Wide Web. Sejak saat itu, internet punya halaman website dan link yang bisa kita klik sampai sekarang.",
+      "durationMs": 10941,
+      "words": [
+        {
+          "text": "Dua",
+          "startMs": 106,
+          "endMs": 273
+        },
+        {
+          "text": "puluh",
+          "startMs": 273,
+          "endMs": 440
+        },
+        {
+          "text": "tahun",
+          "startMs": 441,
+          "endMs": 642
+        },
+        {
+          "text": "kemudian",
+          "startMs": 642,
+          "endMs": 1200
+        },
+        {
+          "text": "tahun",
+          "startMs": 1467,
+          "endMs": 1701
+        },
+        {
+          "text": "1989",
+          "startMs": 1702,
+          "endMs": 3365
+        },
+        {
+          "text": "Tim",
+          "startMs": 3666,
+          "endMs": 3822
+        },
+        {
+          "text": "Berners-Lee",
+          "startMs": 3822,
+          "endMs": 4213
+        },
+        {
+          "text": "menciptakan",
+          "startMs": 4213,
+          "endMs": 4760
+        },
+        {
+          "text": "World",
+          "startMs": 4760,
+          "endMs": 5039
+        },
+        {
+          "text": "Wide",
+          "startMs": 5039,
+          "endMs": 5296
+        },
+        {
+          "text": "Web",
+          "startMs": 5296,
+          "endMs": 5631
+        },
+        {
+          "text": "Sejak",
+          "startMs": 6384,
+          "endMs": 6663
+        },
+        {
+          "text": "saat",
+          "startMs": 6663,
+          "endMs": 6830
+        },
+        {
+          "text": "itu",
+          "startMs": 6830,
+          "endMs": 7232
+        },
+        {
+          "text": "internet",
+          "startMs": 7500,
+          "endMs": 7857
+        },
+        {
+          "text": "punya",
+          "startMs": 7857,
+          "endMs": 8036
+        },
+        {
+          "text": "halaman",
+          "startMs": 8036,
+          "endMs": 8293
+        },
+        {
+          "text": "website",
+          "startMs": 8292,
+          "endMs": 8671
+        },
+        {
+          "text": "dan",
+          "startMs": 8672,
+          "endMs": 8828
+        },
+        {
+          "text": "link",
+          "startMs": 8828,
+          "endMs": 9040
+        },
+        {
+          "text": "yang",
+          "startMs": 9040,
+          "endMs": 9152
+        },
+        {
+          "text": "bisa",
+          "startMs": 9152,
+          "endMs": 9331
+        },
+        {
+          "text": "kita",
+          "startMs": 9330,
+          "endMs": 9520
+        },
+        {
+          "text": "klik",
+          "startMs": 9520,
+          "endMs": 9721
+        },
+        {
+          "text": "sampai",
+          "startMs": 9721,
+          "endMs": 9955
+        },
+        {
+          "text": "sekarang",
+          "startMs": 9955,
+          "endMs": 10491
+        }
+      ],
+      "globalStartMs": 16810,
+      "globalEndMs": 27751
+    },
+    {
+      "id": "wifi_blackhole",
+      "audioFile": "audio/history-wifi_blackhole.mp3",
+      "text": "Nah, kalau Wi-Fi justru lahir dari hal tak terduga! Tahun 1990-an, astronom Australia bernama John O'Sullivan meneliti gelombang radio dari lubang hitam. Rumus matematikanya malah sukses jadi teknologi inti Wi-Fi!",
+      "durationMs": 13423,
+      "words": [
+        {
+          "text": "Nah",
+          "startMs": 99,
+          "endMs": 534
+        },
+        {
+          "text": "kalau",
+          "startMs": 757,
+          "endMs": 969
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 969,
+          "endMs": 1259
+        },
+        {
+          "text": "justru",
+          "startMs": 1259,
+          "endMs": 1527
+        },
+        {
+          "text": "lahir",
+          "startMs": 1527,
+          "endMs": 1839
+        },
+        {
+          "text": "dari",
+          "startMs": 1840,
+          "endMs": 2019
+        },
+        {
+          "text": "hal",
+          "startMs": 2018,
+          "endMs": 2185
+        },
+        {
+          "text": "tak",
+          "startMs": 2186,
+          "endMs": 2309
+        },
+        {
+          "text": "terduga",
+          "startMs": 2308,
+          "endMs": 2855
+        },
+        {
+          "text": "Tahun",
+          "startMs": 3605,
+          "endMs": 3817
+        },
+        {
+          "text": "1990-an",
+          "startMs": 3817,
+          "endMs": 5212
+        },
+        {
+          "text": "astronom",
+          "startMs": 5536,
+          "endMs": 5949
+        },
+        {
+          "text": "Australia",
+          "startMs": 5949,
+          "endMs": 6429
+        },
+        {
+          "text": "bernama",
+          "startMs": 6429,
+          "endMs": 6753
+        },
+        {
+          "text": "John",
+          "startMs": 6752,
+          "endMs": 6964
+        },
+        {
+          "text": "O'Sullivan",
+          "startMs": 6964,
+          "endMs": 7433
+        },
+        {
+          "text": "meneliti",
+          "startMs": 7433,
+          "endMs": 7757
+        },
+        {
+          "text": "gelombang",
+          "startMs": 7757,
+          "endMs": 8081
+        },
+        {
+          "text": "radio",
+          "startMs": 8080,
+          "endMs": 8448
+        },
+        {
+          "text": "dari",
+          "startMs": 8449,
+          "endMs": 8650
+        },
+        {
+          "text": "lubang",
+          "startMs": 8650,
+          "endMs": 8896
+        },
+        {
+          "text": "hitam",
+          "startMs": 8895,
+          "endMs": 9375
+        },
+        {
+          "text": "Rumus",
+          "startMs": 10127,
+          "endMs": 10451
+        },
+        {
+          "text": "matematikanya",
+          "startMs": 10450,
+          "endMs": 11053
+        },
+        {
+          "text": "malah",
+          "startMs": 11053,
+          "endMs": 11243
+        },
+        {
+          "text": "sukses",
+          "startMs": 11243,
+          "endMs": 11622
+        },
+        {
+          "text": "jadi",
+          "startMs": 11622,
+          "endMs": 11812
+        },
+        {
+          "text": "teknologi",
+          "startMs": 11812,
+          "endMs": 12247
+        },
+        {
+          "text": "inti",
+          "startMs": 12247,
+          "endMs": 12437
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 12437,
+          "endMs": 12973
+        }
+      ],
+      "globalStartMs": 27751,
+      "globalEndMs": 41174
+    },
+    {
+      "id": "timeline",
+      "audioFile": "audio/history-timeline.mp3",
+      "text": "Tahun 1997, standar Wi-Fi resmi dirilis! Dari pesan error dua huruf dan riset luar angkasa, sekarang miliaran orang bisa terhubung tanpa kabel dalam sekejap!",
+      "durationMs": 10070,
+      "words": [
+        {
+          "text": "Tahun",
+          "startMs": 106,
+          "endMs": 352
+        },
+        {
+          "text": "1997",
+          "startMs": 351,
+          "endMs": 1958
+        },
+        {
+          "text": "standar",
+          "startMs": 2204,
+          "endMs": 2550
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 2550,
+          "endMs": 2885
+        },
+        {
+          "text": "resmi",
+          "startMs": 2885,
+          "endMs": 3142
+        },
+        {
+          "text": "dirilis",
+          "startMs": 3142,
+          "endMs": 3722
+        },
+        {
+          "text": "Dari",
+          "startMs": 4475,
+          "endMs": 4654
+        },
+        {
+          "text": "pesan",
+          "startMs": 4654,
+          "endMs": 4877
+        },
+        {
+          "text": "error",
+          "startMs": 4877,
+          "endMs": 5100
+        },
+        {
+          "text": "dua",
+          "startMs": 5100,
+          "endMs": 5245
+        },
+        {
+          "text": "huruf",
+          "startMs": 5246,
+          "endMs": 5525
+        },
+        {
+          "text": "dan",
+          "startMs": 5525,
+          "endMs": 5670
+        },
+        {
+          "text": "riset",
+          "startMs": 5670,
+          "endMs": 5927
+        },
+        {
+          "text": "luar",
+          "startMs": 5926,
+          "endMs": 6093
+        },
+        {
+          "text": "angkasa",
+          "startMs": 6094,
+          "endMs": 6663
+        },
+        {
+          "text": "sekarang",
+          "startMs": 6920,
+          "endMs": 7232
+        },
+        {
+          "text": "miliaran",
+          "startMs": 7232,
+          "endMs": 7533
+        },
+        {
+          "text": "orang",
+          "startMs": 7534,
+          "endMs": 7746
+        },
+        {
+          "text": "bisa",
+          "startMs": 7746,
+          "endMs": 7925
+        },
+        {
+          "text": "terhubung",
+          "startMs": 7924,
+          "endMs": 8337
+        },
+        {
+          "text": "tanpa",
+          "startMs": 8337,
+          "endMs": 8571
+        },
+        {
+          "text": "kabel",
+          "startMs": 8571,
+          "endMs": 8872
+        },
+        {
+          "text": "dalam",
+          "startMs": 8873,
+          "endMs": 9063
+        },
+        {
+          "text": "sekejap",
+          "startMs": 9062,
+          "endMs": 9620
+        }
+      ],
+      "globalStartMs": 41174,
+      "globalEndMs": 51244
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/history-cta.mp3",
+      "text": "Fakta mana yang baru kamu tahu hari ini: pesan error L O atau Wi-Fi dari lubang hitam? Tulis di komentar dan follow Pak Guru Gayeng!",
+      "durationMs": 7194,
+      "words": [
+        {
+          "text": "Fakta",
+          "startMs": 106,
+          "endMs": 363
+        },
+        {
+          "text": "mana",
+          "startMs": 362,
+          "endMs": 574
+        },
+        {
+          "text": "yang",
+          "startMs": 575,
+          "endMs": 698
+        },
+        {
+          "text": "baru",
+          "startMs": 697,
+          "endMs": 842
+        },
+        {
+          "text": "kamu",
+          "startMs": 842,
+          "endMs": 1009
+        },
+        {
+          "text": "tahu",
+          "startMs": 1010,
+          "endMs": 1200
+        },
+        {
+          "text": "hari",
+          "startMs": 1200,
+          "endMs": 1345
+        },
+        {
+          "text": "ini",
+          "startMs": 1345,
+          "endMs": 1713
+        },
+        {
+          "text": "pesan",
+          "startMs": 1970,
+          "endMs": 2238
+        },
+        {
+          "text": "error",
+          "startMs": 2238,
+          "endMs": 2461
+        },
+        {
+          "text": "L",
+          "startMs": 2461,
+          "endMs": 2606
+        },
+        {
+          "text": "O",
+          "startMs": 2606,
+          "endMs": 2773
+        },
+        {
+          "text": "atau",
+          "startMs": 2773,
+          "endMs": 2963
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 2963,
+          "endMs": 3275
+        },
+        {
+          "text": "dari",
+          "startMs": 3275,
+          "endMs": 3420
+        },
+        {
+          "text": "lubang",
+          "startMs": 3421,
+          "endMs": 3633
+        },
+        {
+          "text": "hitam",
+          "startMs": 3633,
+          "endMs": 4035
+        },
+        {
+          "text": "Tulis",
+          "startMs": 4779,
+          "endMs": 5047
+        },
+        {
+          "text": "di",
+          "startMs": 5047,
+          "endMs": 5103
+        },
+        {
+          "text": "komentar",
+          "startMs": 5103,
+          "endMs": 5516
+        },
+        {
+          "text": "dan",
+          "startMs": 5516,
+          "endMs": 5672
+        },
+        {
+          "text": "follow",
+          "startMs": 5672,
+          "endMs": 5951
+        },
+        {
+          "text": "Pak",
+          "startMs": 5951,
+          "endMs": 6085
+        },
+        {
+          "text": "Guru",
+          "startMs": 6085,
+          "endMs": 6252
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 6253,
+          "endMs": 6744
+        }
+      ],
+      "globalStartMs": 51244,
+      "globalEndMs": 58438
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "totalDurationMs": 51774,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/laptop-hook.mp3",
+      "text": "Laptop tiba-tiba lemot padahal lagi dikejar deadline? Tenang, jangan langsung install ulang! Coba tiga trik cepat ini tanpa aplikasi tambahan.",
+      "durationMs": 9060,
+      "words": [
+        {
+          "text": "Laptop",
+          "startMs": 99,
+          "endMs": 465
+        },
+        {
+          "text": "tiba-tiba",
+          "startMs": 464,
+          "endMs": 841
+        },
+        {
+          "text": "lemot",
+          "startMs": 842,
+          "endMs": 1160
+        },
+        {
+          "text": "padahal",
+          "startMs": 1160,
+          "endMs": 1467
+        },
+        {
+          "text": "lagi",
+          "startMs": 1466,
+          "endMs": 1678
+        },
+        {
+          "text": "dikejar",
+          "startMs": 1679,
+          "endMs": 2009
+        },
+        {
+          "text": "deadline",
+          "startMs": 2009,
+          "endMs": 2516
+        },
+        {
+          "text": "Tenang",
+          "startMs": 3303,
+          "endMs": 3787
+        },
+        {
+          "text": "jangan",
+          "startMs": 4046,
+          "endMs": 4364
+        },
+        {
+          "text": "langsung",
+          "startMs": 4365,
+          "endMs": 4601
+        },
+        {
+          "text": "install",
+          "startMs": 4600,
+          "endMs": 4907
+        },
+        {
+          "text": "ulang",
+          "startMs": 4907,
+          "endMs": 5343
+        },
+        {
+          "text": "Coba",
+          "startMs": 6134,
+          "endMs": 6405
+        },
+        {
+          "text": "tiga",
+          "startMs": 6405,
+          "endMs": 6641
+        },
+        {
+          "text": "trik",
+          "startMs": 6641,
+          "endMs": 6806
+        },
+        {
+          "text": "cepat",
+          "startMs": 6806,
+          "endMs": 7042
+        },
+        {
+          "text": "ini",
+          "startMs": 7042,
+          "endMs": 7325
+        },
+        {
+          "text": "tanpa",
+          "startMs": 7325,
+          "endMs": 7596
+        },
+        {
+          "text": "aplikasi",
+          "startMs": 7596,
+          "endMs": 7997
+        },
+        {
+          "text": "tambahan",
+          "startMs": 7997,
+          "endMs": 8610
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 9060
+    },
+    {
+      "id": "trick1",
+      "audioFile": "audio/laptop-trick1.mp3",
+      "text": "Pertama, kalau layar mendadak freeze atau patah-patah, tekan Windows, Control, Shift, dan B secara bersamaan. Driver grafik akan langsung disegarkan tanpa menutup file kerjamu.",
+      "durationMs": 11536,
+      "words": [
+        {
+          "text": "Pertama",
+          "startMs": 109,
+          "endMs": 722
+        },
+        {
+          "text": "kalau",
+          "startMs": 982,
+          "endMs": 1182
+        },
+        {
+          "text": "layar",
+          "startMs": 1182,
+          "endMs": 1418
+        },
+        {
+          "text": "mendadak",
+          "startMs": 1418,
+          "endMs": 1736
+        },
+        {
+          "text": "freeze",
+          "startMs": 1736,
+          "endMs": 2078
+        },
+        {
+          "text": "atau",
+          "startMs": 2078,
+          "endMs": 2255
+        },
+        {
+          "text": "patah-patah",
+          "startMs": 2255,
+          "endMs": 3010
+        },
+        {
+          "text": "tekan",
+          "startMs": 3258,
+          "endMs": 3517
+        },
+        {
+          "text": "Windows",
+          "startMs": 3517,
+          "endMs": 4048
+        },
+        {
+          "text": "Control",
+          "startMs": 4260,
+          "endMs": 4826
+        },
+        {
+          "text": "Shift",
+          "startMs": 5062,
+          "endMs": 5451
+        },
+        {
+          "text": "dan",
+          "startMs": 5651,
+          "endMs": 5899
+        },
+        {
+          "text": "B",
+          "startMs": 5899,
+          "endMs": 6052
+        },
+        {
+          "text": "secara",
+          "startMs": 6052,
+          "endMs": 6347
+        },
+        {
+          "text": "bersamaan",
+          "startMs": 6347,
+          "endMs": 7055
+        },
+        {
+          "text": "Driver",
+          "startMs": 7843,
+          "endMs": 8220
+        },
+        {
+          "text": "grafik",
+          "startMs": 8221,
+          "endMs": 8610
+        },
+        {
+          "text": "akan",
+          "startMs": 8610,
+          "endMs": 8810
+        },
+        {
+          "text": "langsung",
+          "startMs": 8810,
+          "endMs": 9081
+        },
+        {
+          "text": "disegarkan",
+          "startMs": 9082,
+          "endMs": 9660
+        },
+        {
+          "text": "tanpa",
+          "startMs": 9659,
+          "endMs": 9942
+        },
+        {
+          "text": "menutup",
+          "startMs": 9942,
+          "endMs": 10249
+        },
+        {
+          "text": "file",
+          "startMs": 10249,
+          "endMs": 10485
+        },
+        {
+          "text": "kerjamu",
+          "startMs": 10485,
+          "endMs": 11086
+        }
+      ],
+      "globalStartMs": 9060,
+      "globalEndMs": 20596
+    },
+    {
+      "id": "trick2",
+      "audioFile": "audio/laptop-trick2.mp3",
+      "text": "Kedua, tekan Windows plus R, ketik persen temp persen, lalu tekan Enter. Pilih semua file sampah sementara dengan Control A, lalu hapus. Laptop langsung terasa lebih ringan.",
+      "durationMs": 11868,
+      "words": [
+        {
+          "text": "Kedua",
+          "startMs": 109,
+          "endMs": 663
+        },
+        {
+          "text": "tekan",
+          "startMs": 923,
+          "endMs": 1194
+        },
+        {
+          "text": "Windows",
+          "startMs": 1194,
+          "endMs": 1536
+        },
+        {
+          "text": "plus",
+          "startMs": 1536,
+          "endMs": 1784
+        },
+        {
+          "text": "R",
+          "startMs": 1784,
+          "endMs": 2138
+        },
+        {
+          "text": "ketik",
+          "startMs": 2385,
+          "endMs": 2597
+        },
+        {
+          "text": "persen",
+          "startMs": 2597,
+          "endMs": 2892
+        },
+        {
+          "text": "temp",
+          "startMs": 2892,
+          "endMs": 3057
+        },
+        {
+          "text": "persen",
+          "startMs": 3057,
+          "endMs": 3517
+        },
+        {
+          "text": "lalu",
+          "startMs": 3729,
+          "endMs": 4000
+        },
+        {
+          "text": "tekan",
+          "startMs": 4000,
+          "endMs": 4259
+        },
+        {
+          "text": "Enter",
+          "startMs": 4260,
+          "endMs": 4720
+        },
+        {
+          "text": "Pilih",
+          "startMs": 5519,
+          "endMs": 5708
+        },
+        {
+          "text": "semua",
+          "startMs": 5708,
+          "endMs": 5979
+        },
+        {
+          "text": "file",
+          "startMs": 5979,
+          "endMs": 6191
+        },
+        {
+          "text": "sampah",
+          "startMs": 6191,
+          "endMs": 6474
+        },
+        {
+          "text": "sementara",
+          "startMs": 6474,
+          "endMs": 6887
+        },
+        {
+          "text": "dengan",
+          "startMs": 6887,
+          "endMs": 7135
+        },
+        {
+          "text": "Control",
+          "startMs": 7134,
+          "endMs": 7488
+        },
+        {
+          "text": "A",
+          "startMs": 7488,
+          "endMs": 7877
+        },
+        {
+          "text": "lalu",
+          "startMs": 8090,
+          "endMs": 8373
+        },
+        {
+          "text": "hapus",
+          "startMs": 8373,
+          "endMs": 8939
+        },
+        {
+          "text": "Laptop",
+          "startMs": 9732,
+          "endMs": 10145
+        },
+        {
+          "text": "langsung",
+          "startMs": 10144,
+          "endMs": 10474
+        },
+        {
+          "text": "terasa",
+          "startMs": 10475,
+          "endMs": 10758
+        },
+        {
+          "text": "lebih",
+          "startMs": 10758,
+          "endMs": 10958
+        },
+        {
+          "text": "ringan",
+          "startMs": 10958,
+          "endMs": 11418
+        }
+      ],
+      "globalStartMs": 20596,
+      "globalEndMs": 32464
+    },
+    {
+      "id": "trick3",
+      "audioFile": "audio/laptop-trick3.mp3",
+      "text": "Ketiga, tekan Control, Shift, Escape untuk buka Task Manager, lalu pilih menu Startup Apps. Matikan aplikasi berat yang tidak perlu agar booting jauh lebih cepat.",
+      "durationMs": 10263,
+      "words": [
+        {
+          "text": "Ketiga",
+          "startMs": 109,
+          "endMs": 710
+        },
+        {
+          "text": "tekan",
+          "startMs": 958,
+          "endMs": 1253
+        },
+        {
+          "text": "Control",
+          "startMs": 1253,
+          "endMs": 1772
+        },
+        {
+          "text": "Shift",
+          "startMs": 2008,
+          "endMs": 2444
+        },
+        {
+          "text": "Escape",
+          "startMs": 2633,
+          "endMs": 2999
+        },
+        {
+          "text": "untuk",
+          "startMs": 2998,
+          "endMs": 3187
+        },
+        {
+          "text": "buka",
+          "startMs": 3187,
+          "endMs": 3387
+        },
+        {
+          "text": "Task",
+          "startMs": 3387,
+          "endMs": 3623
+        },
+        {
+          "text": "Manager",
+          "startMs": 3623,
+          "endMs": 4154
+        },
+        {
+          "text": "lalu",
+          "startMs": 4401,
+          "endMs": 4649
+        },
+        {
+          "text": "pilih",
+          "startMs": 4649,
+          "endMs": 4861
+        },
+        {
+          "text": "menu",
+          "startMs": 4861,
+          "endMs": 5038
+        },
+        {
+          "text": "Startup",
+          "startMs": 5038,
+          "endMs": 5451
+        },
+        {
+          "text": "Apps",
+          "startMs": 5451,
+          "endMs": 5887
+        },
+        {
+          "text": "Matikan",
+          "startMs": 6676,
+          "endMs": 7065
+        },
+        {
+          "text": "aplikasi",
+          "startMs": 7065,
+          "endMs": 7454
+        },
+        {
+          "text": "berat",
+          "startMs": 7454,
+          "endMs": 7702
+        },
+        {
+          "text": "yang",
+          "startMs": 7702,
+          "endMs": 7820
+        },
+        {
+          "text": "tidak",
+          "startMs": 7820,
+          "endMs": 8009
+        },
+        {
+          "text": "perlu",
+          "startMs": 8008,
+          "endMs": 8279
+        },
+        {
+          "text": "agar",
+          "startMs": 8280,
+          "endMs": 8528
+        },
+        {
+          "text": "booting",
+          "startMs": 8527,
+          "endMs": 8869
+        },
+        {
+          "text": "jauh",
+          "startMs": 8869,
+          "endMs": 9199
+        },
+        {
+          "text": "lebih",
+          "startMs": 9200,
+          "endMs": 9400
+        },
+        {
+          "text": "cepat",
+          "startMs": 9400,
+          "endMs": 9813
+        }
+      ],
+      "globalStartMs": 32464,
+      "globalEndMs": 42727
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/laptop-cta.mp3",
+      "text": "Simpan video ini biar nggak lupa pas laptopmu mulai ngelag! Trik nomor berapa yang baru kamu tahu? Tulis di komentar dan follow Pak Guru Gayeng!",
+      "durationMs": 8447,
+      "words": [
+        {
+          "text": "Simpan",
+          "startMs": 99,
+          "endMs": 441
+        },
+        {
+          "text": "video",
+          "startMs": 441,
+          "endMs": 700
+        },
+        {
+          "text": "ini",
+          "startMs": 700,
+          "endMs": 959
+        },
+        {
+          "text": "biar",
+          "startMs": 959,
+          "endMs": 1148
+        },
+        {
+          "text": "nggak",
+          "startMs": 1148,
+          "endMs": 1266
+        },
+        {
+          "text": "lupa",
+          "startMs": 1266,
+          "endMs": 1466
+        },
+        {
+          "text": "pas",
+          "startMs": 1466,
+          "endMs": 1678
+        },
+        {
+          "text": "laptopmu",
+          "startMs": 1679,
+          "endMs": 2045
+        },
+        {
+          "text": "mulai",
+          "startMs": 2044,
+          "endMs": 2233
+        },
+        {
+          "text": "ngelag",
+          "startMs": 2233,
+          "endMs": 2681
+        },
+        {
+          "text": "Trik",
+          "startMs": 3468,
+          "endMs": 3704
+        },
+        {
+          "text": "nomor",
+          "startMs": 3704,
+          "endMs": 3928
+        },
+        {
+          "text": "berapa",
+          "startMs": 3928,
+          "endMs": 4199
+        },
+        {
+          "text": "yang",
+          "startMs": 4200,
+          "endMs": 4330
+        },
+        {
+          "text": "baru",
+          "startMs": 4329,
+          "endMs": 4494
+        },
+        {
+          "text": "kamu",
+          "startMs": 4494,
+          "endMs": 4671
+        },
+        {
+          "text": "tahu",
+          "startMs": 4671,
+          "endMs": 5143
+        },
+        {
+          "text": "Tulis",
+          "startMs": 5933,
+          "endMs": 6216
+        },
+        {
+          "text": "di",
+          "startMs": 6216,
+          "endMs": 6275
+        },
+        {
+          "text": "komentar",
+          "startMs": 6275,
+          "endMs": 6711
+        },
+        {
+          "text": "dan",
+          "startMs": 6711,
+          "endMs": 6876
+        },
+        {
+          "text": "follow",
+          "startMs": 6876,
+          "endMs": 7171
+        },
+        {
+          "text": "Pak",
+          "startMs": 7171,
+          "endMs": 7313
+        },
+        {
+          "text": "Guru",
+          "startMs": 7313,
+          "endMs": 7490
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 7490,
+          "endMs": 7997
+        }
+      ],
+      "globalStartMs": 42727,
+      "globalEndMs": 51174
+    }
+  ]
+}

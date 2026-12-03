@@ -1,0 +1,808 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 53857,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/qwerty-hook.mp3",
+      "text": "Pernah nggak sih kamu bingung, kenapa huruf di keyboard HP dan laptop itu acak jadi Q W E R T Y, bukan urut A B C D E?",
+      "durationMs": 6772,
+      "words": [
+        {
+          "text": "Pernah",
+          "startMs": 106,
+          "endMs": 307
+        },
+        {
+          "text": "nggak",
+          "startMs": 307,
+          "endMs": 441
+        },
+        {
+          "text": "sih",
+          "startMs": 441,
+          "endMs": 586
+        },
+        {
+          "text": "kamu",
+          "startMs": 586,
+          "endMs": 742
+        },
+        {
+          "text": "bingung",
+          "startMs": 742,
+          "endMs": 1177
+        },
+        {
+          "text": "kenapa",
+          "startMs": 1400,
+          "endMs": 1646
+        },
+        {
+          "text": "huruf",
+          "startMs": 1646,
+          "endMs": 1892
+        },
+        {
+          "text": "di",
+          "startMs": 1892,
+          "endMs": 1970
+        },
+        {
+          "text": "keyboard",
+          "startMs": 1970,
+          "endMs": 2216
+        },
+        {
+          "text": "HP",
+          "startMs": 2215,
+          "endMs": 2494
+        },
+        {
+          "text": "dan",
+          "startMs": 2494,
+          "endMs": 2628
+        },
+        {
+          "text": "laptop",
+          "startMs": 2628,
+          "endMs": 2885
+        },
+        {
+          "text": "itu",
+          "startMs": 2885,
+          "endMs": 3131
+        },
+        {
+          "text": "acak",
+          "startMs": 3130,
+          "endMs": 3342
+        },
+        {
+          "text": "jadi",
+          "startMs": 3342,
+          "endMs": 3632
+        },
+        {
+          "text": "Q",
+          "startMs": 3633,
+          "endMs": 3823
+        },
+        {
+          "text": "W",
+          "startMs": 3822,
+          "endMs": 3978
+        },
+        {
+          "text": "E",
+          "startMs": 3979,
+          "endMs": 4102
+        },
+        {
+          "text": "R",
+          "startMs": 4101,
+          "endMs": 4246
+        },
+        {
+          "text": "T",
+          "startMs": 4246,
+          "endMs": 4436
+        },
+        {
+          "text": "Y",
+          "startMs": 4436,
+          "endMs": 4737
+        },
+        {
+          "text": "bukan",
+          "startMs": 4961,
+          "endMs": 5207
+        },
+        {
+          "text": "urut",
+          "startMs": 5206,
+          "endMs": 5418
+        },
+        {
+          "text": "A",
+          "startMs": 5418,
+          "endMs": 5552
+        },
+        {
+          "text": "B",
+          "startMs": 5552,
+          "endMs": 5697
+        },
+        {
+          "text": "C",
+          "startMs": 5697,
+          "endMs": 5864
+        },
+        {
+          "text": "D",
+          "startMs": 5865,
+          "endMs": 6021
+        },
+        {
+          "text": "E",
+          "startMs": 6021,
+          "endMs": 6322
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 6772
+    },
+    {
+      "id": "jam_1873",
+      "audioFile": "audio/qwerty-jam_1873.mp3",
+      "text": "Jawabannya ada di tahun seribu delapan ratus tujuh puluh tiga! Mesin ketik zaman dulu memakai batang besi yang mengayun ke kertas. Kalau diketik cepat, batang besinya sering bertabrakan dan macet!",
+      "durationMs": 10662,
+      "words": [
+        {
+          "text": "Jawabannya",
+          "startMs": 97,
+          "endMs": 733
+        },
+        {
+          "text": "ada",
+          "startMs": 734,
+          "endMs": 924
+        },
+        {
+          "text": "di",
+          "startMs": 923,
+          "endMs": 990
+        },
+        {
+          "text": "tahun",
+          "startMs": 990,
+          "endMs": 1258
+        },
+        {
+          "text": "seribu",
+          "startMs": 1258,
+          "endMs": 1515
+        },
+        {
+          "text": "delapan",
+          "startMs": 1515,
+          "endMs": 1783
+        },
+        {
+          "text": "ratus",
+          "startMs": 1783,
+          "endMs": 2029
+        },
+        {
+          "text": "tujuh",
+          "startMs": 2028,
+          "endMs": 2274
+        },
+        {
+          "text": "puluh",
+          "startMs": 2274,
+          "endMs": 2441
+        },
+        {
+          "text": "tiga",
+          "startMs": 2441,
+          "endMs": 2887
+        },
+        {
+          "text": "Mesin",
+          "startMs": 3630,
+          "endMs": 3909
+        },
+        {
+          "text": "ketik",
+          "startMs": 3909,
+          "endMs": 4110
+        },
+        {
+          "text": "zaman",
+          "startMs": 4110,
+          "endMs": 4378
+        },
+        {
+          "text": "dulu",
+          "startMs": 4378,
+          "endMs": 4624
+        },
+        {
+          "text": "memakai",
+          "startMs": 4623,
+          "endMs": 4935
+        },
+        {
+          "text": "batang",
+          "startMs": 4936,
+          "endMs": 5170
+        },
+        {
+          "text": "besi",
+          "startMs": 5170,
+          "endMs": 5404
+        },
+        {
+          "text": "yang",
+          "startMs": 5404,
+          "endMs": 5504
+        },
+        {
+          "text": "mengayun",
+          "startMs": 5505,
+          "endMs": 5829
+        },
+        {
+          "text": "ke",
+          "startMs": 5829,
+          "endMs": 5896
+        },
+        {
+          "text": "kertas",
+          "startMs": 5896,
+          "endMs": 6432
+        },
+        {
+          "text": "Kalau",
+          "startMs": 7188,
+          "endMs": 7389
+        },
+        {
+          "text": "diketik",
+          "startMs": 7388,
+          "endMs": 7634
+        },
+        {
+          "text": "cepat",
+          "startMs": 7634,
+          "endMs": 8069
+        },
+        {
+          "text": "batang",
+          "startMs": 8304,
+          "endMs": 8583
+        },
+        {
+          "text": "besinya",
+          "startMs": 8583,
+          "endMs": 8907
+        },
+        {
+          "text": "sering",
+          "startMs": 8906,
+          "endMs": 9096
+        },
+        {
+          "text": "bertabrakan",
+          "startMs": 9096,
+          "endMs": 9587
+        },
+        {
+          "text": "dan",
+          "startMs": 9587,
+          "endMs": 9721
+        },
+        {
+          "text": "macet",
+          "startMs": 9721,
+          "endMs": 10212
+        }
+      ],
+      "globalStartMs": 6772,
+      "globalEndMs": 17434
+    },
+    {
+      "id": "qwerty_fix",
+      "audioFile": "audio/qwerty-qwerty_fix.mp3",
+      "text": "Akhirnya, sang penemu Christopher Latham Sholes memisahkan huruf yang sering dipakai berdekatan agar batang besinya tidak saling nyangkut. Dari situlah lahir susunan QWERTY!",
+      "durationMs": 8981,
+      "words": [
+        {
+          "text": "Akhirnya",
+          "startMs": 106,
+          "endMs": 709
+        },
+        {
+          "text": "sang",
+          "startMs": 988,
+          "endMs": 1189
+        },
+        {
+          "text": "penemu",
+          "startMs": 1188,
+          "endMs": 1411
+        },
+        {
+          "text": "Christopher",
+          "startMs": 1412,
+          "endMs": 1825
+        },
+        {
+          "text": "Latham",
+          "startMs": 1825,
+          "endMs": 2126
+        },
+        {
+          "text": "Sholes",
+          "startMs": 2126,
+          "endMs": 2494
+        },
+        {
+          "text": "memisahkan",
+          "startMs": 2494,
+          "endMs": 2918
+        },
+        {
+          "text": "huruf",
+          "startMs": 2918,
+          "endMs": 3186
+        },
+        {
+          "text": "yang",
+          "startMs": 3186,
+          "endMs": 3298
+        },
+        {
+          "text": "sering",
+          "startMs": 3298,
+          "endMs": 3521
+        },
+        {
+          "text": "dipakai",
+          "startMs": 3521,
+          "endMs": 3845
+        },
+        {
+          "text": "berdekatan",
+          "startMs": 3845,
+          "endMs": 4325
+        },
+        {
+          "text": "agar",
+          "startMs": 4325,
+          "endMs": 4526
+        },
+        {
+          "text": "batang",
+          "startMs": 4525,
+          "endMs": 4759
+        },
+        {
+          "text": "besinya",
+          "startMs": 4760,
+          "endMs": 5128
+        },
+        {
+          "text": "tidak",
+          "startMs": 5128,
+          "endMs": 5351
+        },
+        {
+          "text": "saling",
+          "startMs": 5351,
+          "endMs": 5563
+        },
+        {
+          "text": "nyangkut",
+          "startMs": 5563,
+          "endMs": 6021
+        },
+        {
+          "text": "Dari",
+          "startMs": 6767,
+          "endMs": 7013
+        },
+        {
+          "text": "situlah",
+          "startMs": 7013,
+          "endMs": 7337
+        },
+        {
+          "text": "lahir",
+          "startMs": 7337,
+          "endMs": 7605
+        },
+        {
+          "text": "susunan",
+          "startMs": 7604,
+          "endMs": 7983
+        },
+        {
+          "text": "QWERTY",
+          "startMs": 7984,
+          "endMs": 8531
+        }
+      ],
+      "globalStartMs": 17434,
+      "globalEndMs": 26415
+    },
+    {
+      "id": "quiz",
+      "audioFile": "audio/qwerty-quiz.mp3",
+      "text": "Tebak cepat tiga detik! Tujuan awal susunan QWERTY adalah: A, biar keren, atau B, mencegah mesin ketik macet? Tiga, dua, satu... Betul, jawabannya B!",
+      "durationMs": 13021,
+      "words": [
+        {
+          "text": "Tebak",
+          "startMs": 99,
+          "endMs": 423
+        },
+        {
+          "text": "cepat",
+          "startMs": 422,
+          "endMs": 679
+        },
+        {
+          "text": "tiga",
+          "startMs": 679,
+          "endMs": 880
+        },
+        {
+          "text": "detik",
+          "startMs": 880,
+          "endMs": 1338
+        },
+        {
+          "text": "Tujuan",
+          "startMs": 2079,
+          "endMs": 2403
+        },
+        {
+          "text": "awal",
+          "startMs": 2402,
+          "endMs": 2581
+        },
+        {
+          "text": "susunan",
+          "startMs": 2581,
+          "endMs": 2927
+        },
+        {
+          "text": "QWERTY",
+          "startMs": 2927,
+          "endMs": 3251
+        },
+        {
+          "text": "adalah",
+          "startMs": 3250,
+          "endMs": 3763
+        },
+        {
+          "text": "A",
+          "startMs": 3998,
+          "endMs": 4377
+        },
+        {
+          "text": "biar",
+          "startMs": 4601,
+          "endMs": 4835
+        },
+        {
+          "text": "keren",
+          "startMs": 4835,
+          "endMs": 5226
+        },
+        {
+          "text": "atau",
+          "startMs": 5427,
+          "endMs": 5695
+        },
+        {
+          "text": "B",
+          "startMs": 5695,
+          "endMs": 6041
+        },
+        {
+          "text": "mencegah",
+          "startMs": 6242,
+          "endMs": 6566
+        },
+        {
+          "text": "mesin",
+          "startMs": 6565,
+          "endMs": 6766
+        },
+        {
+          "text": "ketik",
+          "startMs": 6766,
+          "endMs": 6956
+        },
+        {
+          "text": "macet",
+          "startMs": 6956,
+          "endMs": 7414
+        },
+        {
+          "text": "Tiga",
+          "startMs": 8161,
+          "endMs": 8719
+        },
+        {
+          "text": "dua",
+          "startMs": 8920,
+          "endMs": 9433
+        },
+        {
+          "text": "satu",
+          "startMs": 9612,
+          "endMs": 10181
+        },
+        {
+          "text": "Betul",
+          "startMs": 10930,
+          "endMs": 11432
+        },
+        {
+          "text": "jawabannya",
+          "startMs": 11667,
+          "endMs": 12236
+        },
+        {
+          "text": "B",
+          "startMs": 12236,
+          "endMs": 12571
+        }
+      ],
+      "globalStartMs": 26415,
+      "globalEndMs": 39436
+    },
+    {
+      "id": "challenge",
+      "audioFile": "audio/qwerty-challenge.mp3",
+      "text": "Fakta seru buat kamu cek sekarang di keyboard HP-mu: kata TYPEWRITER ternyata bisa diketik HANYA pakai baris huruf paling atas lho!",
+      "durationMs": 6114,
+      "words": [
+        {
+          "text": "Fakta",
+          "startMs": 106,
+          "endMs": 374
+        },
+        {
+          "text": "seru",
+          "startMs": 374,
+          "endMs": 597
+        },
+        {
+          "text": "buat",
+          "startMs": 597,
+          "endMs": 764
+        },
+        {
+          "text": "kamu",
+          "startMs": 764,
+          "endMs": 931
+        },
+        {
+          "text": "cek",
+          "startMs": 932,
+          "endMs": 1077
+        },
+        {
+          "text": "sekarang",
+          "startMs": 1077,
+          "endMs": 1378
+        },
+        {
+          "text": "di",
+          "startMs": 1378,
+          "endMs": 1445
+        },
+        {
+          "text": "keyboard",
+          "startMs": 1445,
+          "endMs": 1713
+        },
+        {
+          "text": "HP-mu",
+          "startMs": 1713,
+          "endMs": 2327
+        },
+        {
+          "text": "kata",
+          "startMs": 2584,
+          "endMs": 2785
+        },
+        {
+          "text": "TYPEWRITER",
+          "startMs": 2784,
+          "endMs": 3242
+        },
+        {
+          "text": "ternyata",
+          "startMs": 3242,
+          "endMs": 3610
+        },
+        {
+          "text": "bisa",
+          "startMs": 3610,
+          "endMs": 3800
+        },
+        {
+          "text": "diketik",
+          "startMs": 3800,
+          "endMs": 4112
+        },
+        {
+          "text": "HANYA",
+          "startMs": 4112,
+          "endMs": 4302
+        },
+        {
+          "text": "pakai",
+          "startMs": 4302,
+          "endMs": 4514
+        },
+        {
+          "text": "baris",
+          "startMs": 4514,
+          "endMs": 4726
+        },
+        {
+          "text": "huruf",
+          "startMs": 4726,
+          "endMs": 4916
+        },
+        {
+          "text": "paling",
+          "startMs": 4916,
+          "endMs": 5139
+        },
+        {
+          "text": "atas",
+          "startMs": 5139,
+          "endMs": 5385
+        },
+        {
+          "text": "lho",
+          "startMs": 5385,
+          "endMs": 5664
+        }
+      ],
+      "globalStartMs": 39436,
+      "globalEndMs": 45550
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/qwerty-cta.mp3",
+      "text": "Coba tes ketik kata TYPEWRITER di komentar pakai baris atas, berhasil nggak? Follow Pak Guru Gayeng untuk kisah teknologi 3D seru lainnya!",
+      "durationMs": 7707,
+      "words": [
+        {
+          "text": "Coba",
+          "startMs": 97,
+          "endMs": 354
+        },
+        {
+          "text": "tes",
+          "startMs": 354,
+          "endMs": 510
+        },
+        {
+          "text": "ketik",
+          "startMs": 510,
+          "endMs": 722
+        },
+        {
+          "text": "kata",
+          "startMs": 722,
+          "endMs": 901
+        },
+        {
+          "text": "TYPEWRITER",
+          "startMs": 901,
+          "endMs": 1414
+        },
+        {
+          "text": "di",
+          "startMs": 1414,
+          "endMs": 1503
+        },
+        {
+          "text": "komentar",
+          "startMs": 1504,
+          "endMs": 1861
+        },
+        {
+          "text": "pakai",
+          "startMs": 1861,
+          "endMs": 2084
+        },
+        {
+          "text": "baris",
+          "startMs": 2084,
+          "endMs": 2307
+        },
+        {
+          "text": "atas",
+          "startMs": 2307,
+          "endMs": 2798
+        },
+        {
+          "text": "berhasil",
+          "startMs": 2999,
+          "endMs": 3378
+        },
+        {
+          "text": "nggak",
+          "startMs": 3379,
+          "endMs": 3725
+        },
+        {
+          "text": "Follow",
+          "startMs": 4467,
+          "endMs": 4779
+        },
+        {
+          "text": "Pak",
+          "startMs": 4779,
+          "endMs": 4913
+        },
+        {
+          "text": "Guru",
+          "startMs": 4913,
+          "endMs": 5069
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 5070,
+          "endMs": 5405
+        },
+        {
+          "text": "untuk",
+          "startMs": 5404,
+          "endMs": 5583
+        },
+        {
+          "text": "kisah",
+          "startMs": 5583,
+          "endMs": 5817
+        },
+        {
+          "text": "teknologi",
+          "startMs": 5817,
+          "endMs": 6230
+        },
+        {
+          "text": "3D",
+          "startMs": 6230,
+          "endMs": 6598
+        },
+        {
+          "text": "seru",
+          "startMs": 6599,
+          "endMs": 6778
+        },
+        {
+          "text": "lainnya",
+          "startMs": 6777,
+          "endMs": 7257
+        }
+      ],
+      "globalStartMs": 45550,
+      "globalEndMs": 53257
+    }
+  ]
+}

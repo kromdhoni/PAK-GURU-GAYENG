@@ -1,0 +1,45 @@
+{
+  "name": "tiktok-motion-graphic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TikTok 9:16 Motion Graphic Studio powered by Remotion",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render KlikLinkVideo out/klik-link-1-detik.mp4",
+    "render:wifi": "remotion render WifiLemotVideo out/wifi-pojok-kamar-lemot.mp4",
+    "render:fiber": "remotion render FiberOptikVideo out/fiber-optik-cahaya.mp4",
+    "render:netdev": "remotion render PerangkatJaringanVideo out/bedanya-hub-switch-router-ap.mp4",
+    "render:laptop": "remotion render LaptopLemotVideo out/laptop-lemot-3-trik.mp4",
+    "render:phishing": "remotion render PhishingVideo out/bedain-link-asli-vs-phishing.mp4",
+    "render:history": "remotion render SejarahWifiVideo out/sejarah-internet-dan-wifi.mp4",
+    "render:cloud3d": "remotion render Cloud3DVideo out/cloud-computing-3d.mp4",
+    "render:5g3d": "remotion render Sinyal5G3DVideo out/sinyal-4g-5g-full-3d.mp4",
+    "render:bug1947": "remotion render Bug1947Video out/sejarah-bug-komputer-1947-diorama-3d.mp4",
+    "render:qwerty": "remotion render Qwerty1873Video out/sejarah-keyboard-qwerty-1873-full-3d.mp4",
+    "render:straight": "remotion render KabelStraightVideo out/cara-merakit-kabel-lan-straight-2d.mp4",
+    "render:crossover": "remotion render KabelCrossoverVideo out/cara-merakit-kabel-lan-crossover-2d.mp4",
+    "render:ip24": "remotion render IpSubnet24Video out/ip-address-subnetting-24-2d.mp4",
+    "render:wifihack": "remotion render WifiHackVideo out/bahaya-mbanking-wifi-gratis-kafe-2d.mp4",
+    "render:juice3d": "remotion render JuiceJacking3DVideo out/bahaya-charger-umum-juice-jacking-3d.mp4 --timeout=120000",
+    "render:starter": "remotion render TikTokStarter out/tiktok-starter.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/google-fonts": "^4.0.547",
+    "@remotion/three": "^4.0.547",
+    "@remotion/transitions": "^4.0.547",
+    "@types/three": "^0.187.0",
+    "lucide-react": "^1.80.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}

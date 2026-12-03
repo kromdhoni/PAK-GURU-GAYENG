@@ -1,0 +1,572 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "totalDurationMs": 36695,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/fiber-hook.mp3",
+      "text": "Tahu nggak, internet ngebut di rumah dan sekolahmu ternyata dikirim pakai cahaya di dalam kabel kaca setipis rambut?",
+      "durationMs": 5842,
+      "words": [
+        {
+          "text": "Tahu",
+          "startMs": 109,
+          "endMs": 321
+        },
+        {
+          "text": "nggak",
+          "startMs": 321,
+          "endMs": 687
+        },
+        {
+          "text": "internet",
+          "startMs": 946,
+          "endMs": 1312
+        },
+        {
+          "text": "ngebut",
+          "startMs": 1312,
+          "endMs": 1548
+        },
+        {
+          "text": "di",
+          "startMs": 1548,
+          "endMs": 1631
+        },
+        {
+          "text": "rumah",
+          "startMs": 1630,
+          "endMs": 1866
+        },
+        {
+          "text": "dan",
+          "startMs": 1866,
+          "endMs": 1996
+        },
+        {
+          "text": "sekolahmu",
+          "startMs": 1996,
+          "endMs": 2373
+        },
+        {
+          "text": "ternyata",
+          "startMs": 2373,
+          "endMs": 2774
+        },
+        {
+          "text": "dikirim",
+          "startMs": 2774,
+          "endMs": 3116
+        },
+        {
+          "text": "pakai",
+          "startMs": 3116,
+          "endMs": 3316
+        },
+        {
+          "text": "cahaya",
+          "startMs": 3316,
+          "endMs": 3729
+        },
+        {
+          "text": "di",
+          "startMs": 3729,
+          "endMs": 3812
+        },
+        {
+          "text": "dalam",
+          "startMs": 3812,
+          "endMs": 4024
+        },
+        {
+          "text": "kabel",
+          "startMs": 4024,
+          "endMs": 4260
+        },
+        {
+          "text": "kaca",
+          "startMs": 4260,
+          "endMs": 4531
+        },
+        {
+          "text": "setipis",
+          "startMs": 4531,
+          "endMs": 4897
+        },
+        {
+          "text": "rambut",
+          "startMs": 4897,
+          "endMs": 5392
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 5842
+    },
+    {
+      "id": "structure",
+      "audioFile": "audio/fiber-structure.mp3",
+      "text": "Kabel Fiber Optik punya inti kaca super bening bernama Core, yang dibungkus lapisan pemantul bernama Cladding supaya cahaya tidak bocor keluar.",
+      "durationMs": 6986,
+      "words": [
+        {
+          "text": "Kabel",
+          "startMs": 109,
+          "endMs": 345
+        },
+        {
+          "text": "Fiber",
+          "startMs": 345,
+          "endMs": 557
+        },
+        {
+          "text": "Optik",
+          "startMs": 557,
+          "endMs": 911
+        },
+        {
+          "text": "punya",
+          "startMs": 911,
+          "endMs": 1100
+        },
+        {
+          "text": "inti",
+          "startMs": 1100,
+          "endMs": 1277
+        },
+        {
+          "text": "kaca",
+          "startMs": 1276,
+          "endMs": 1476
+        },
+        {
+          "text": "super",
+          "startMs": 1477,
+          "endMs": 1701
+        },
+        {
+          "text": "bening",
+          "startMs": 1701,
+          "endMs": 1949
+        },
+        {
+          "text": "bernama",
+          "startMs": 1949,
+          "endMs": 2244
+        },
+        {
+          "text": "Core",
+          "startMs": 2243,
+          "endMs": 2585
+        },
+        {
+          "text": "yang",
+          "startMs": 2880,
+          "endMs": 3045
+        },
+        {
+          "text": "dibungkus",
+          "startMs": 3045,
+          "endMs": 3399
+        },
+        {
+          "text": "lapisan",
+          "startMs": 3399,
+          "endMs": 3729
+        },
+        {
+          "text": "pemantul",
+          "startMs": 3729,
+          "endMs": 4154
+        },
+        {
+          "text": "bernama",
+          "startMs": 4154,
+          "endMs": 4472
+        },
+        {
+          "text": "Cladding",
+          "startMs": 4472,
+          "endMs": 4814
+        },
+        {
+          "text": "supaya",
+          "startMs": 4814,
+          "endMs": 5121
+        },
+        {
+          "text": "cahaya",
+          "startMs": 5121,
+          "endMs": 5534
+        },
+        {
+          "text": "tidak",
+          "startMs": 5534,
+          "endMs": 5770
+        },
+        {
+          "text": "bocor",
+          "startMs": 5769,
+          "endMs": 6052
+        },
+        {
+          "text": "keluar",
+          "startMs": 6052,
+          "endMs": 6536
+        }
+      ],
+      "globalStartMs": 5842,
+      "globalEndMs": 12828
+    },
+    {
+      "id": "reflection",
+      "audioFile": "audio/fiber-reflection.mp3",
+      "text": "Data internet diubah menjadi kedipan cahaya biner nol dan satu, lalu dipantulkan terus-menerus di dalam kaca dengan kecepatan hampir secepat cahaya.",
+      "durationMs": 7658,
+      "words": [
+        {
+          "text": "Data",
+          "startMs": 109,
+          "endMs": 357
+        },
+        {
+          "text": "internet",
+          "startMs": 357,
+          "endMs": 746
+        },
+        {
+          "text": "diubah",
+          "startMs": 746,
+          "endMs": 1076
+        },
+        {
+          "text": "menjadi",
+          "startMs": 1076,
+          "endMs": 1371
+        },
+        {
+          "text": "kedipan",
+          "startMs": 1371,
+          "endMs": 1678
+        },
+        {
+          "text": "cahaya",
+          "startMs": 1677,
+          "endMs": 1984
+        },
+        {
+          "text": "biner",
+          "startMs": 1984,
+          "endMs": 2267
+        },
+        {
+          "text": "nol",
+          "startMs": 2267,
+          "endMs": 2479
+        },
+        {
+          "text": "dan",
+          "startMs": 2479,
+          "endMs": 2644
+        },
+        {
+          "text": "satu",
+          "startMs": 2644,
+          "endMs": 3163
+        },
+        {
+          "text": "lalu",
+          "startMs": 3482,
+          "endMs": 3730
+        },
+        {
+          "text": "dipantulkan",
+          "startMs": 3729,
+          "endMs": 4213
+        },
+        {
+          "text": "terus-menerus",
+          "startMs": 4213,
+          "endMs": 4744
+        },
+        {
+          "text": "di",
+          "startMs": 4743,
+          "endMs": 4814
+        },
+        {
+          "text": "dalam",
+          "startMs": 4814,
+          "endMs": 5026
+        },
+        {
+          "text": "kaca",
+          "startMs": 5026,
+          "endMs": 5333
+        },
+        {
+          "text": "dengan",
+          "startMs": 5333,
+          "endMs": 5545
+        },
+        {
+          "text": "kecepatan",
+          "startMs": 5545,
+          "endMs": 5958
+        },
+        {
+          "text": "hampir",
+          "startMs": 5958,
+          "endMs": 6300
+        },
+        {
+          "text": "secepat",
+          "startMs": 6300,
+          "endMs": 6654
+        },
+        {
+          "text": "cahaya",
+          "startMs": 6654,
+          "endMs": 7208
+        }
+      ],
+      "globalStartMs": 12828,
+      "globalEndMs": 20486
+    },
+    {
+      "id": "compare",
+      "audioFile": "audio/fiber-compare.mp3",
+      "text": "Beda dengan kabel tembaga yang memakai listrik dan gampang terganggu, fiber optik tahan gangguan elektromagnetik, bisa menempuh puluhan kilometer, dan jauh lebih cepat!",
+      "durationMs": 8731,
+      "words": [
+        {
+          "text": "Beda",
+          "startMs": 109,
+          "endMs": 404
+        },
+        {
+          "text": "dengan",
+          "startMs": 404,
+          "endMs": 616
+        },
+        {
+          "text": "kabel",
+          "startMs": 616,
+          "endMs": 840
+        },
+        {
+          "text": "tembaga",
+          "startMs": 840,
+          "endMs": 1206
+        },
+        {
+          "text": "yang",
+          "startMs": 1206,
+          "endMs": 1336
+        },
+        {
+          "text": "memakai",
+          "startMs": 1335,
+          "endMs": 1618
+        },
+        {
+          "text": "listrik",
+          "startMs": 1618,
+          "endMs": 1948
+        },
+        {
+          "text": "dan",
+          "startMs": 1949,
+          "endMs": 2114
+        },
+        {
+          "text": "gampang",
+          "startMs": 2114,
+          "endMs": 2373
+        },
+        {
+          "text": "terganggu",
+          "startMs": 2373,
+          "endMs": 2998
+        },
+        {
+          "text": "fiber",
+          "startMs": 3293,
+          "endMs": 3552
+        },
+        {
+          "text": "optik",
+          "startMs": 3552,
+          "endMs": 3823
+        },
+        {
+          "text": "tahan",
+          "startMs": 3824,
+          "endMs": 4072
+        },
+        {
+          "text": "gangguan",
+          "startMs": 4071,
+          "endMs": 4389
+        },
+        {
+          "text": "elektromagnetik",
+          "startMs": 4390,
+          "endMs": 5274
+        },
+        {
+          "text": "bisa",
+          "startMs": 5510,
+          "endMs": 5758
+        },
+        {
+          "text": "menempuh",
+          "startMs": 5758,
+          "endMs": 6041
+        },
+        {
+          "text": "puluhan",
+          "startMs": 6041,
+          "endMs": 6324
+        },
+        {
+          "text": "kilometer",
+          "startMs": 6324,
+          "endMs": 6925
+        },
+        {
+          "text": "dan",
+          "startMs": 7149,
+          "endMs": 7373
+        },
+        {
+          "text": "jauh",
+          "startMs": 7373,
+          "endMs": 7656
+        },
+        {
+          "text": "lebih",
+          "startMs": 7656,
+          "endMs": 7833
+        },
+        {
+          "text": "cepat",
+          "startMs": 7833,
+          "endMs": 8281
+        }
+      ],
+      "globalStartMs": 20486,
+      "globalEndMs": 29217
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/fiber-cta.mp3",
+      "text": "Keren banget kan teknologi di balik kabel tipis ini? Follow Pak Guru Gayeng untuk belajar jaringan dan teknologi seru lainnya!",
+      "durationMs": 6878,
+      "words": [
+        {
+          "text": "Keren",
+          "startMs": 99,
+          "endMs": 335
+        },
+        {
+          "text": "banget",
+          "startMs": 334,
+          "endMs": 617
+        },
+        {
+          "text": "kan",
+          "startMs": 617,
+          "endMs": 770
+        },
+        {
+          "text": "teknologi",
+          "startMs": 771,
+          "endMs": 1255
+        },
+        {
+          "text": "di",
+          "startMs": 1254,
+          "endMs": 1337
+        },
+        {
+          "text": "balik",
+          "startMs": 1337,
+          "endMs": 1526
+        },
+        {
+          "text": "kabel",
+          "startMs": 1525,
+          "endMs": 1749
+        },
+        {
+          "text": "tipis",
+          "startMs": 1750,
+          "endMs": 2021
+        },
+        {
+          "text": "ini",
+          "startMs": 2021,
+          "endMs": 2434
+        },
+        {
+          "text": "Follow",
+          "startMs": 3221,
+          "endMs": 3587
+        },
+        {
+          "text": "Pak",
+          "startMs": 3586,
+          "endMs": 3728
+        },
+        {
+          "text": "Guru",
+          "startMs": 3728,
+          "endMs": 3905
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 3905,
+          "endMs": 4223
+        },
+        {
+          "text": "untuk",
+          "startMs": 4223,
+          "endMs": 4412
+        },
+        {
+          "text": "belajar",
+          "startMs": 4412,
+          "endMs": 4730
+        },
+        {
+          "text": "jaringan",
+          "startMs": 4730,
+          "endMs": 5154
+        },
+        {
+          "text": "dan",
+          "startMs": 5155,
+          "endMs": 5308
+        },
+        {
+          "text": "teknologi",
+          "startMs": 5308,
+          "endMs": 5744
+        },
+        {
+          "text": "seru",
+          "startMs": 5744,
+          "endMs": 5933
+        },
+        {
+          "text": "lainnya",
+          "startMs": 5933,
+          "endMs": 6428
+        }
+      ],
+      "globalStartMs": 29217,
+      "globalEndMs": 36095
+    }
+  ]
+}

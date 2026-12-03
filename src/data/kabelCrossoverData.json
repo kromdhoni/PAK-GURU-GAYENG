@@ -1,0 +1,713 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 57593,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/cross-hook.mp3",
+      "text": "Setelah paham kabel Straight, sekarang giliran pasangannya: Kabel LAN Crossover! Nggak perlu hafal mati, ada trik super gampangnya!",
+      "durationMs": 7663,
+      "words": [
+        {
+          "text": "Setelah",
+          "startMs": 97,
+          "endMs": 432
+        },
+        {
+          "text": "paham",
+          "startMs": 432,
+          "endMs": 666
+        },
+        {
+          "text": "kabel",
+          "startMs": 666,
+          "endMs": 878
+        },
+        {
+          "text": "Straight",
+          "startMs": 879,
+          "endMs": 1325
+        },
+        {
+          "text": "sekarang",
+          "startMs": 1526,
+          "endMs": 1838
+        },
+        {
+          "text": "giliran",
+          "startMs": 1838,
+          "endMs": 2095
+        },
+        {
+          "text": "pasangannya",
+          "startMs": 2095,
+          "endMs": 2753
+        },
+        {
+          "text": "Kabel",
+          "startMs": 2988,
+          "endMs": 3256
+        },
+        {
+          "text": "LAN",
+          "startMs": 3256,
+          "endMs": 3390
+        },
+        {
+          "text": "Crossover",
+          "startMs": 3390,
+          "endMs": 3970
+        },
+        {
+          "text": "Nggak",
+          "startMs": 4712,
+          "endMs": 4902
+        },
+        {
+          "text": "perlu",
+          "startMs": 4902,
+          "endMs": 5092
+        },
+        {
+          "text": "hafal",
+          "startMs": 5092,
+          "endMs": 5326
+        },
+        {
+          "text": "mati",
+          "startMs": 5326,
+          "endMs": 5784
+        },
+        {
+          "text": "ada",
+          "startMs": 6041,
+          "endMs": 6242
+        },
+        {
+          "text": "trik",
+          "startMs": 6242,
+          "endMs": 6443
+        },
+        {
+          "text": "super",
+          "startMs": 6442,
+          "endMs": 6609
+        },
+        {
+          "text": "gampangnya",
+          "startMs": 6610,
+          "endMs": 7213
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 7663
+    },
+    {
+      "id": "fungsi",
+      "audioFile": "audio/cross-fungsi.mp3",
+      "text": "Kabel Crossover dipakai untuk menghubungkan perangkat sejenis, seperti PC ke PC, Switch ke Switch, atau Router ke Router. Ujung A memakai standar T568B, sedangkan Ujung B memakai T568A!",
+      "durationMs": 11945,
+      "words": [
+        {
+          "text": "Kabel",
+          "startMs": 106,
+          "endMs": 340
+        },
+        {
+          "text": "Crossover",
+          "startMs": 340,
+          "endMs": 786
+        },
+        {
+          "text": "dipakai",
+          "startMs": 787,
+          "endMs": 1133
+        },
+        {
+          "text": "untuk",
+          "startMs": 1133,
+          "endMs": 1312
+        },
+        {
+          "text": "menghubungkan",
+          "startMs": 1311,
+          "endMs": 1780
+        },
+        {
+          "text": "perangkat",
+          "startMs": 1780,
+          "endMs": 2048
+        },
+        {
+          "text": "sejenis",
+          "startMs": 2048,
+          "endMs": 2573
+        },
+        {
+          "text": "seperti",
+          "startMs": 2784,
+          "endMs": 3108
+        },
+        {
+          "text": "PC",
+          "startMs": 3108,
+          "endMs": 3331
+        },
+        {
+          "text": "ke",
+          "startMs": 3331,
+          "endMs": 3398
+        },
+        {
+          "text": "PC",
+          "startMs": 3398,
+          "endMs": 3856
+        },
+        {
+          "text": "Switch",
+          "startMs": 4079,
+          "endMs": 4347
+        },
+        {
+          "text": "ke",
+          "startMs": 4347,
+          "endMs": 4414
+        },
+        {
+          "text": "Switch",
+          "startMs": 4414,
+          "endMs": 4816
+        },
+        {
+          "text": "atau",
+          "startMs": 4983,
+          "endMs": 5217
+        },
+        {
+          "text": "Router",
+          "startMs": 5217,
+          "endMs": 5463
+        },
+        {
+          "text": "ke",
+          "startMs": 5463,
+          "endMs": 5530
+        },
+        {
+          "text": "Router",
+          "startMs": 5530,
+          "endMs": 5943
+        },
+        {
+          "text": "Ujung",
+          "startMs": 6696,
+          "endMs": 6953
+        },
+        {
+          "text": "A",
+          "startMs": 6953,
+          "endMs": 7132
+        },
+        {
+          "text": "memakai",
+          "startMs": 7132,
+          "endMs": 7444
+        },
+        {
+          "text": "standar",
+          "startMs": 7444,
+          "endMs": 7812
+        },
+        {
+          "text": "T568B",
+          "startMs": 7812,
+          "endMs": 8939
+        },
+        {
+          "text": "sedangkan",
+          "startMs": 9174,
+          "endMs": 9576
+        },
+        {
+          "text": "Ujung",
+          "startMs": 9576,
+          "endMs": 9833
+        },
+        {
+          "text": "B",
+          "startMs": 9833,
+          "endMs": 10012
+        },
+        {
+          "text": "memakai",
+          "startMs": 10011,
+          "endMs": 10379
+        },
+        {
+          "text": "T568A",
+          "startMs": 10379,
+          "endMs": 11495
+        }
+      ],
+      "globalStartMs": 7663,
+      "globalEndMs": 19608
+    },
+    {
+      "id": "urutan_a",
+      "audioFile": "audio/cross-urutan_a.mp3",
+      "text": "Trik hafalnya gampang banget: cukup tukar warna Oranye dan Hijau di pin satu-tiga dan dua-enam! Jadi urutan T568A adalah: putih hijau, hijau, putih oranye, biru, putih biru, oranye, putih cokelat, cokelat!",
+      "durationMs": 14448,
+      "words": [
+        {
+          "text": "Trik",
+          "startMs": 106,
+          "endMs": 262
+        },
+        {
+          "text": "hafalnya",
+          "startMs": 262,
+          "endMs": 653
+        },
+        {
+          "text": "gampang",
+          "startMs": 653,
+          "endMs": 943
+        },
+        {
+          "text": "banget",
+          "startMs": 943,
+          "endMs": 1334
+        },
+        {
+          "text": "cukup",
+          "startMs": 1568,
+          "endMs": 1814
+        },
+        {
+          "text": "tukar",
+          "startMs": 1813,
+          "endMs": 2025
+        },
+        {
+          "text": "warna",
+          "startMs": 2025,
+          "endMs": 2237
+        },
+        {
+          "text": "Oranye",
+          "startMs": 2238,
+          "endMs": 2562
+        },
+        {
+          "text": "dan",
+          "startMs": 2561,
+          "endMs": 2717
+        },
+        {
+          "text": "Hijau",
+          "startMs": 2717,
+          "endMs": 3063
+        },
+        {
+          "text": "di",
+          "startMs": 3063,
+          "endMs": 3163
+        },
+        {
+          "text": "pin",
+          "startMs": 3164,
+          "endMs": 3298
+        },
+        {
+          "text": "satu-tiga",
+          "startMs": 3298,
+          "endMs": 3834
+        },
+        {
+          "text": "dan",
+          "startMs": 3834,
+          "endMs": 4001
+        },
+        {
+          "text": "dua-enam",
+          "startMs": 4001,
+          "endMs": 4537
+        },
+        {
+          "text": "Jadi",
+          "startMs": 5282,
+          "endMs": 5583
+        },
+        {
+          "text": "urutan",
+          "startMs": 5583,
+          "endMs": 5918
+        },
+        {
+          "text": "T568A",
+          "startMs": 5918,
+          "endMs": 6822
+        },
+        {
+          "text": "adalah",
+          "startMs": 6822,
+          "endMs": 7335
+        },
+        {
+          "text": "putih",
+          "startMs": 7536,
+          "endMs": 7770
+        },
+        {
+          "text": "hijau",
+          "startMs": 7771,
+          "endMs": 8273
+        },
+        {
+          "text": "hijau",
+          "startMs": 8474,
+          "endMs": 9043
+        },
+        {
+          "text": "putih",
+          "startMs": 9244,
+          "endMs": 9467
+        },
+        {
+          "text": "oranye",
+          "startMs": 9467,
+          "endMs": 9992
+        },
+        {
+          "text": "biru",
+          "startMs": 10215,
+          "endMs": 10728
+        },
+        {
+          "text": "putih",
+          "startMs": 10940,
+          "endMs": 11186
+        },
+        {
+          "text": "biru",
+          "startMs": 11186,
+          "endMs": 11621
+        },
+        {
+          "text": "oranye",
+          "startMs": 11822,
+          "endMs": 12380
+        },
+        {
+          "text": "putih",
+          "startMs": 12592,
+          "endMs": 12838
+        },
+        {
+          "text": "cokelat",
+          "startMs": 12838,
+          "endMs": 13307
+        },
+        {
+          "text": "cokelat",
+          "startMs": 13462,
+          "endMs": 13998
+        }
+      ],
+      "globalStartMs": 19608,
+      "globalEndMs": 34056
+    },
+    {
+      "id": "tester",
+      "audioFile": "audio/cross-tester.mp3",
+      "text": "Pas dites pakai LAN tester, lampunya beda dengan Straight! Saat Master menyala satu sampai delapan, lampu Remote menyala berurutan: tiga, enam, satu, empat, lima, dua, tujuh, delapan! Kalau cocok, berarti sukses!",
+      "durationMs": 15732,
+      "words": [
+        {
+          "text": "Pas",
+          "startMs": 106,
+          "endMs": 307
+        },
+        {
+          "text": "dites",
+          "startMs": 307,
+          "endMs": 586
+        },
+        {
+          "text": "pakai",
+          "startMs": 586,
+          "endMs": 809
+        },
+        {
+          "text": "LAN",
+          "startMs": 809,
+          "endMs": 943
+        },
+        {
+          "text": "tester",
+          "startMs": 943,
+          "endMs": 1445
+        },
+        {
+          "text": "lampunya",
+          "startMs": 1679,
+          "endMs": 2081
+        },
+        {
+          "text": "beda",
+          "startMs": 2081,
+          "endMs": 2282
+        },
+        {
+          "text": "dengan",
+          "startMs": 2282,
+          "endMs": 2461
+        },
+        {
+          "text": "Straight",
+          "startMs": 2461,
+          "endMs": 2941
+        },
+        {
+          "text": "Saat",
+          "startMs": 3694,
+          "endMs": 3951
+        },
+        {
+          "text": "Master",
+          "startMs": 3951,
+          "endMs": 4197
+        },
+        {
+          "text": "menyala",
+          "startMs": 4196,
+          "endMs": 4442
+        },
+        {
+          "text": "satu",
+          "startMs": 4442,
+          "endMs": 4676
+        },
+        {
+          "text": "sampai",
+          "startMs": 4676,
+          "endMs": 4922
+        },
+        {
+          "text": "delapan",
+          "startMs": 4922,
+          "endMs": 5447
+        },
+        {
+          "text": "lampu",
+          "startMs": 5692,
+          "endMs": 5938
+        },
+        {
+          "text": "Remote",
+          "startMs": 5938,
+          "endMs": 6217
+        },
+        {
+          "text": "menyala",
+          "startMs": 6216,
+          "endMs": 6473
+        },
+        {
+          "text": "berurutan",
+          "startMs": 6473,
+          "endMs": 7065
+        },
+        {
+          "text": "tiga",
+          "startMs": 7288,
+          "endMs": 7790
+        },
+        {
+          "text": "enam",
+          "startMs": 8002,
+          "endMs": 8448
+        },
+        {
+          "text": "satu",
+          "startMs": 8672,
+          "endMs": 9230
+        },
+        {
+          "text": "empat",
+          "startMs": 9408,
+          "endMs": 9854
+        },
+        {
+          "text": "lima",
+          "startMs": 10067,
+          "endMs": 10569
+        },
+        {
+          "text": "dua",
+          "startMs": 10792,
+          "endMs": 11283
+        },
+        {
+          "text": "tujuh",
+          "startMs": 11484,
+          "endMs": 11986
+        },
+        {
+          "text": "delapan",
+          "startMs": 12143,
+          "endMs": 12712
+        },
+        {
+          "text": "Kalau",
+          "startMs": 13462,
+          "endMs": 13685
+        },
+        {
+          "text": "cocok",
+          "startMs": 13686,
+          "endMs": 14188
+        },
+        {
+          "text": "berarti",
+          "startMs": 14400,
+          "endMs": 14724
+        },
+        {
+          "text": "sukses",
+          "startMs": 14724,
+          "endMs": 15282
+        }
+      ],
+      "globalStartMs": 34056,
+      "globalEndMs": 49788
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/cross-cta.mp3",
+      "text": "Simpan video ini bareng video kabel Straight tadi biar makin siap praktik lab dan ujian! Follow Pak Guru Gayeng untuk materi jaringan lainnya!",
+      "durationMs": 7205,
+      "words": [
+        {
+          "text": "Simpan",
+          "startMs": 97,
+          "endMs": 421
+        },
+        {
+          "text": "video",
+          "startMs": 421,
+          "endMs": 644
+        },
+        {
+          "text": "ini",
+          "startMs": 644,
+          "endMs": 867
+        },
+        {
+          "text": "bareng",
+          "startMs": 867,
+          "endMs": 1079
+        },
+        {
+          "text": "video",
+          "startMs": 1079,
+          "endMs": 1325
+        },
+        {
+          "text": "kabel",
+          "startMs": 1325,
+          "endMs": 1548
+        },
+        {
+          "text": "Straight",
+          "startMs": 1548,
+          "endMs": 1816
+        },
+        {
+          "text": "tadi",
+          "startMs": 1816,
+          "endMs": 2117
+        },
+        {
+          "text": "biar",
+          "startMs": 2117,
+          "endMs": 2296
+        },
+        {
+          "text": "makin",
+          "startMs": 2296,
+          "endMs": 2508
+        },
+        {
+          "text": "siap",
+          "startMs": 2508,
+          "endMs": 2687
+        },
+        {
+          "text": "praktik",
+          "startMs": 2687,
+          "endMs": 2955
+        },
+        {
+          "text": "lab",
+          "startMs": 2954,
+          "endMs": 3133
+        },
+        {
+          "text": "dan",
+          "startMs": 3133,
+          "endMs": 3267
+        },
+        {
+          "text": "ujian",
+          "startMs": 3267,
+          "endMs": 3780
+        },
+        {
+          "text": "Follow",
+          "startMs": 4523,
+          "endMs": 4891
+        },
+        {
+          "text": "Pak",
+          "startMs": 4891,
+          "endMs": 5025
+        },
+        {
+          "text": "Guru",
+          "startMs": 5025,
+          "endMs": 5181
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 5181,
+          "endMs": 5493
+        },
+        {
+          "text": "untuk",
+          "startMs": 5494,
+          "endMs": 5684
+        },
+        {
+          "text": "materi",
+          "startMs": 5684,
+          "endMs": 5974
+        },
+        {
+          "text": "jaringan",
+          "startMs": 5974,
+          "endMs": 6286
+        },
+        {
+          "text": "lainnya",
+          "startMs": 6286,
+          "endMs": 6755
+        }
+      ],
+      "globalStartMs": 49788,
+      "globalEndMs": 56993
+    }
+  ]
+}

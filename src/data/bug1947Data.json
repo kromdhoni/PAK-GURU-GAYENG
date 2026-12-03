@@ -1,0 +1,798 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 53043,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/bug1947-hook.mp3",
+      "text": "Pernah kesel aplikasi error terus dibilang kena bug? Tahu nggak, istilah itu mendunia gara-gara seekor serangga beneran yang nyangkut di dalam komputer!",
+      "durationMs": 7615,
+      "words": [
+        {
+          "text": "Pernah",
+          "startMs": 97,
+          "endMs": 387
+        },
+        {
+          "text": "kesel",
+          "startMs": 388,
+          "endMs": 589
+        },
+        {
+          "text": "aplikasi",
+          "startMs": 588,
+          "endMs": 979
+        },
+        {
+          "text": "error",
+          "startMs": 979,
+          "endMs": 1236
+        },
+        {
+          "text": "terus",
+          "startMs": 1236,
+          "endMs": 1482
+        },
+        {
+          "text": "dibilang",
+          "startMs": 1481,
+          "endMs": 1782
+        },
+        {
+          "text": "kena",
+          "startMs": 1783,
+          "endMs": 1962
+        },
+        {
+          "text": "bug",
+          "startMs": 1961,
+          "endMs": 2329
+        },
+        {
+          "text": "Tahu",
+          "startMs": 3080,
+          "endMs": 3292
+        },
+        {
+          "text": "nggak",
+          "startMs": 3292,
+          "endMs": 3627
+        },
+        {
+          "text": "istilah",
+          "startMs": 3873,
+          "endMs": 4174
+        },
+        {
+          "text": "itu",
+          "startMs": 4174,
+          "endMs": 4341
+        },
+        {
+          "text": "mendunia",
+          "startMs": 4342,
+          "endMs": 4666
+        },
+        {
+          "text": "gara-gara",
+          "startMs": 4665,
+          "endMs": 5033
+        },
+        {
+          "text": "seekor",
+          "startMs": 5034,
+          "endMs": 5335
+        },
+        {
+          "text": "serangga",
+          "startMs": 5335,
+          "endMs": 5625
+        },
+        {
+          "text": "beneran",
+          "startMs": 5625,
+          "endMs": 5915
+        },
+        {
+          "text": "yang",
+          "startMs": 5915,
+          "endMs": 6049
+        },
+        {
+          "text": "nyangkut",
+          "startMs": 6049,
+          "endMs": 6350
+        },
+        {
+          "text": "di",
+          "startMs": 6350,
+          "endMs": 6417
+        },
+        {
+          "text": "dalam",
+          "startMs": 6417,
+          "endMs": 6607
+        },
+        {
+          "text": "komputer",
+          "startMs": 6607,
+          "endMs": 7165
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 7615
+    },
+    {
+      "id": "setup_1947",
+      "audioFile": "audio/bug1947-setup_1947.mp3",
+      "text": "Kejadiannya sembilan September seribu sembilan ratus empat puluh tujuh di Universitas Harvard. Saat itu, komputer Mark Two ukurannya sebesar satu ruangan penuh dan memakai ribuan sakelar besi!",
+      "durationMs": 9995,
+      "words": [
+        {
+          "text": "Kejadiannya",
+          "startMs": 97,
+          "endMs": 655
+        },
+        {
+          "text": "sembilan",
+          "startMs": 655,
+          "endMs": 967
+        },
+        {
+          "text": "September",
+          "startMs": 968,
+          "endMs": 1403
+        },
+        {
+          "text": "seribu",
+          "startMs": 1403,
+          "endMs": 1693
+        },
+        {
+          "text": "sembilan",
+          "startMs": 1693,
+          "endMs": 1972
+        },
+        {
+          "text": "ratus",
+          "startMs": 1972,
+          "endMs": 2251
+        },
+        {
+          "text": "empat",
+          "startMs": 2251,
+          "endMs": 2441
+        },
+        {
+          "text": "puluh",
+          "startMs": 2441,
+          "endMs": 2597
+        },
+        {
+          "text": "tujuh",
+          "startMs": 2597,
+          "endMs": 2999
+        },
+        {
+          "text": "di",
+          "startMs": 2999,
+          "endMs": 3122
+        },
+        {
+          "text": "Universitas",
+          "startMs": 3122,
+          "endMs": 3725
+        },
+        {
+          "text": "Harvard",
+          "startMs": 3725,
+          "endMs": 4216
+        },
+        {
+          "text": "Saat",
+          "startMs": 4958,
+          "endMs": 5215
+        },
+        {
+          "text": "itu",
+          "startMs": 5215,
+          "endMs": 5639
+        },
+        {
+          "text": "komputer",
+          "startMs": 5918,
+          "endMs": 6264
+        },
+        {
+          "text": "Mark",
+          "startMs": 6264,
+          "endMs": 6454
+        },
+        {
+          "text": "Two",
+          "startMs": 6454,
+          "endMs": 6543
+        },
+        {
+          "text": "ukurannya",
+          "startMs": 6543,
+          "endMs": 6922
+        },
+        {
+          "text": "sebesar",
+          "startMs": 6922,
+          "endMs": 7268
+        },
+        {
+          "text": "satu",
+          "startMs": 7268,
+          "endMs": 7502
+        },
+        {
+          "text": "ruangan",
+          "startMs": 7503,
+          "endMs": 7749
+        },
+        {
+          "text": "penuh",
+          "startMs": 7748,
+          "endMs": 8127
+        },
+        {
+          "text": "dan",
+          "startMs": 8128,
+          "endMs": 8284
+        },
+        {
+          "text": "memakai",
+          "startMs": 8284,
+          "endMs": 8574
+        },
+        {
+          "text": "ribuan",
+          "startMs": 8574,
+          "endMs": 8842
+        },
+        {
+          "text": "sakelar",
+          "startMs": 8842,
+          "endMs": 9132
+        },
+        {
+          "text": "besi",
+          "startMs": 9132,
+          "endMs": 9545
+        }
+      ],
+      "globalStartMs": 7615,
+      "globalEndMs": 17610
+    },
+    {
+      "id": "incident",
+      "audioFile": "audio/bug1947-incident.mp3",
+      "text": "Tiba-tiba komputer raksasa itu error dan macet total! Para insinyur bingung memeriksa kabel demi kabel, sampai mereka membuka Panel F, Relay nomor tujuh puluh.",
+      "durationMs": 8799,
+      "words": [
+        {
+          "text": "Tiba-tiba",
+          "startMs": 97,
+          "endMs": 577
+        },
+        {
+          "text": "komputer",
+          "startMs": 577,
+          "endMs": 901
+        },
+        {
+          "text": "raksasa",
+          "startMs": 901,
+          "endMs": 1225
+        },
+        {
+          "text": "itu",
+          "startMs": 1225,
+          "endMs": 1381
+        },
+        {
+          "text": "error",
+          "startMs": 1381,
+          "endMs": 1660
+        },
+        {
+          "text": "dan",
+          "startMs": 1660,
+          "endMs": 1805
+        },
+        {
+          "text": "macet",
+          "startMs": 1805,
+          "endMs": 2017
+        },
+        {
+          "text": "total",
+          "startMs": 2017,
+          "endMs": 2486
+        },
+        {
+          "text": "Para",
+          "startMs": 3237,
+          "endMs": 3382
+        },
+        {
+          "text": "insinyur",
+          "startMs": 3382,
+          "endMs": 3806
+        },
+        {
+          "text": "bingung",
+          "startMs": 3806,
+          "endMs": 4063
+        },
+        {
+          "text": "memeriksa",
+          "startMs": 4062,
+          "endMs": 4408
+        },
+        {
+          "text": "kabel",
+          "startMs": 4408,
+          "endMs": 4687
+        },
+        {
+          "text": "demi",
+          "startMs": 4688,
+          "endMs": 4844
+        },
+        {
+          "text": "kabel",
+          "startMs": 4844,
+          "endMs": 5324
+        },
+        {
+          "text": "sampai",
+          "startMs": 5547,
+          "endMs": 5826
+        },
+        {
+          "text": "mereka",
+          "startMs": 5826,
+          "endMs": 6094
+        },
+        {
+          "text": "membuka",
+          "startMs": 6094,
+          "endMs": 6384
+        },
+        {
+          "text": "Panel",
+          "startMs": 6384,
+          "endMs": 6618
+        },
+        {
+          "text": "F",
+          "startMs": 6618,
+          "endMs": 7009
+        },
+        {
+          "text": "Relay",
+          "startMs": 7188,
+          "endMs": 7489
+        },
+        {
+          "text": "nomor",
+          "startMs": 7489,
+          "endMs": 7701
+        },
+        {
+          "text": "tujuh",
+          "startMs": 7701,
+          "endMs": 7958
+        },
+        {
+          "text": "puluh",
+          "startMs": 7958,
+          "endMs": 8349
+        }
+      ],
+      "globalStartMs": 17610,
+      "globalEndMs": 26409
+    },
+    {
+      "id": "discovery",
+      "audioFile": "audio/bug1947-discovery.mp3",
+      "text": "Ternyata di sela sakelar itu terjepit seekor ngengat asli yang tertarik cahaya lampu hangat! Gara-gara satu serangga kecil, komputer segede ruangan langsung tumbang!",
+      "durationMs": 8254,
+      "words": [
+        {
+          "text": "Ternyata",
+          "startMs": 97,
+          "endMs": 488
+        },
+        {
+          "text": "di",
+          "startMs": 488,
+          "endMs": 555
+        },
+        {
+          "text": "sela",
+          "startMs": 555,
+          "endMs": 722
+        },
+        {
+          "text": "sakelar",
+          "startMs": 722,
+          "endMs": 990
+        },
+        {
+          "text": "itu",
+          "startMs": 990,
+          "endMs": 1236
+        },
+        {
+          "text": "terjepit",
+          "startMs": 1236,
+          "endMs": 1615
+        },
+        {
+          "text": "seekor",
+          "startMs": 1615,
+          "endMs": 1905
+        },
+        {
+          "text": "ngengat",
+          "startMs": 1905,
+          "endMs": 2106
+        },
+        {
+          "text": "asli",
+          "startMs": 2106,
+          "endMs": 2385
+        },
+        {
+          "text": "yang",
+          "startMs": 2385,
+          "endMs": 2485
+        },
+        {
+          "text": "tertarik",
+          "startMs": 2486,
+          "endMs": 2765
+        },
+        {
+          "text": "cahaya",
+          "startMs": 2765,
+          "endMs": 3100
+        },
+        {
+          "text": "lampu",
+          "startMs": 3100,
+          "endMs": 3323
+        },
+        {
+          "text": "hangat",
+          "startMs": 3323,
+          "endMs": 3792
+        },
+        {
+          "text": "Gara-gara",
+          "startMs": 4534,
+          "endMs": 4958
+        },
+        {
+          "text": "satu",
+          "startMs": 4958,
+          "endMs": 5148
+        },
+        {
+          "text": "serangga",
+          "startMs": 5148,
+          "endMs": 5427
+        },
+        {
+          "text": "kecil",
+          "startMs": 5427,
+          "endMs": 5885
+        },
+        {
+          "text": "komputer",
+          "startMs": 6141,
+          "endMs": 6476
+        },
+        {
+          "text": "segede",
+          "startMs": 6476,
+          "endMs": 6766
+        },
+        {
+          "text": "ruangan",
+          "startMs": 6766,
+          "endMs": 7045
+        },
+        {
+          "text": "langsung",
+          "startMs": 7045,
+          "endMs": 7335
+        },
+        {
+          "text": "tumbang",
+          "startMs": 7335,
+          "endMs": 7804
+        }
+      ],
+      "globalStartMs": 26409,
+      "globalEndMs": 34663
+    },
+    {
+      "id": "logbook",
+      "audioFile": "audio/bug1947-logbook.mp3",
+      "text": "Ngengat itu langsung ditempel selotip di buku log resmi dengan catatan legendaris: kasus nyata pertama ditemukannya bug! Bukunya masih tersimpan di museum Smithsonian sampai hari ini.",
+      "durationMs": 9269,
+      "words": [
+        {
+          "text": "Ngengat",
+          "startMs": 106,
+          "endMs": 318
+        },
+        {
+          "text": "itu",
+          "startMs": 318,
+          "endMs": 541
+        },
+        {
+          "text": "langsung",
+          "startMs": 541,
+          "endMs": 820
+        },
+        {
+          "text": "ditempel",
+          "startMs": 820,
+          "endMs": 1132
+        },
+        {
+          "text": "selotip",
+          "startMs": 1133,
+          "endMs": 1490
+        },
+        {
+          "text": "di",
+          "startMs": 1490,
+          "endMs": 1579
+        },
+        {
+          "text": "buku",
+          "startMs": 1579,
+          "endMs": 1769
+        },
+        {
+          "text": "log",
+          "startMs": 1769,
+          "endMs": 1892
+        },
+        {
+          "text": "resmi",
+          "startMs": 1892,
+          "endMs": 2193
+        },
+        {
+          "text": "dengan",
+          "startMs": 2193,
+          "endMs": 2383
+        },
+        {
+          "text": "catatan",
+          "startMs": 2383,
+          "endMs": 2695
+        },
+        {
+          "text": "legendaris",
+          "startMs": 2695,
+          "endMs": 3320
+        },
+        {
+          "text": "kasus",
+          "startMs": 3554,
+          "endMs": 3855
+        },
+        {
+          "text": "nyata",
+          "startMs": 3856,
+          "endMs": 4035
+        },
+        {
+          "text": "pertama",
+          "startMs": 4034,
+          "endMs": 4369
+        },
+        {
+          "text": "ditemukannya",
+          "startMs": 4369,
+          "endMs": 4849
+        },
+        {
+          "text": "bug",
+          "startMs": 4849,
+          "endMs": 5251
+        },
+        {
+          "text": "Bukunya",
+          "startMs": 5996,
+          "endMs": 6398
+        },
+        {
+          "text": "masih",
+          "startMs": 6398,
+          "endMs": 6599
+        },
+        {
+          "text": "tersimpan",
+          "startMs": 6599,
+          "endMs": 7023
+        },
+        {
+          "text": "di",
+          "startMs": 7023,
+          "endMs": 7090
+        },
+        {
+          "text": "museum",
+          "startMs": 7090,
+          "endMs": 7402
+        },
+        {
+          "text": "Smithsonian",
+          "startMs": 7402,
+          "endMs": 7971
+        },
+        {
+          "text": "sampai",
+          "startMs": 7971,
+          "endMs": 8283
+        },
+        {
+          "text": "hari",
+          "startMs": 8284,
+          "endMs": 8440
+        },
+        {
+          "text": "ini",
+          "startMs": 8440,
+          "endMs": 8819
+        }
+      ],
+      "globalStartMs": 34663,
+      "globalEndMs": 43932
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/bug1947-cta.mp3",
+      "text": "Lucu banget kan sejarah di balik kata debugging? Menurutmu kisah teknologi apa lagi yang seru dibikin diorama 3D? Komen dan follow Pak Guru Gayeng!",
+      "durationMs": 8511,
+      "words": [
+        {
+          "text": "Lucu",
+          "startMs": 97,
+          "endMs": 354
+        },
+        {
+          "text": "banget",
+          "startMs": 354,
+          "endMs": 633
+        },
+        {
+          "text": "kan",
+          "startMs": 633,
+          "endMs": 745
+        },
+        {
+          "text": "sejarah",
+          "startMs": 745,
+          "endMs": 1069
+        },
+        {
+          "text": "di",
+          "startMs": 1068,
+          "endMs": 1146
+        },
+        {
+          "text": "balik",
+          "startMs": 1146,
+          "endMs": 1347
+        },
+        {
+          "text": "kata",
+          "startMs": 1347,
+          "endMs": 1503
+        },
+        {
+          "text": "debugging",
+          "startMs": 1504,
+          "endMs": 2062
+        },
+        {
+          "text": "Menurutmu",
+          "startMs": 2804,
+          "endMs": 3228
+        },
+        {
+          "text": "kisah",
+          "startMs": 3228,
+          "endMs": 3451
+        },
+        {
+          "text": "teknologi",
+          "startMs": 3451,
+          "endMs": 3920
+        },
+        {
+          "text": "apa",
+          "startMs": 3920,
+          "endMs": 4087
+        },
+        {
+          "text": "lagi",
+          "startMs": 4088,
+          "endMs": 4300
+        },
+        {
+          "text": "yang",
+          "startMs": 4300,
+          "endMs": 4389
+        },
+        {
+          "text": "seru",
+          "startMs": 4389,
+          "endMs": 4579
+        },
+        {
+          "text": "dibikin",
+          "startMs": 4579,
+          "endMs": 4914
+        },
+        {
+          "text": "diorama",
+          "startMs": 4913,
+          "endMs": 5203
+        },
+        {
+          "text": "3D",
+          "startMs": 5204,
+          "endMs": 5751
+        },
+        {
+          "text": "Komen",
+          "startMs": 6498,
+          "endMs": 6810
+        },
+        {
+          "text": "dan",
+          "startMs": 6811,
+          "endMs": 6934
+        },
+        {
+          "text": "follow",
+          "startMs": 6934,
+          "endMs": 7224
+        },
+        {
+          "text": "Pak",
+          "startMs": 7224,
+          "endMs": 7369
+        },
+        {
+          "text": "Guru",
+          "startMs": 7369,
+          "endMs": 7536
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 7536,
+          "endMs": 8061
+        }
+      ],
+      "globalStartMs": 43932,
+      "globalEndMs": 52443
+    }
+  ]
+}

@@ -1,0 +1,1043 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 75844.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "Hook: Bahaya M-Banking di Wi-Fi Kafe",
+      "text": "Asyik ngopi sambil pakai Wi-Fi gratis kafe, eh tahu-tahu saldo M-Banking bisa melayang?! Hati-hati, ini cara kerja hacker mengintip datamu secara diam-diam!",
+      "audioFile": "audio/wifihack-hook.mp3",
+      "durationMs": 8957.1,
+      "words": [
+        {
+          "text": "Asyik",
+          "startMs": 100.0,
+          "endMs": 412.5
+        },
+        {
+          "text": "ngopi",
+          "startMs": 412.5,
+          "endMs": 602.2
+        },
+        {
+          "text": "sambil",
+          "startMs": 602.2,
+          "endMs": 870.1
+        },
+        {
+          "text": "pakai",
+          "startMs": 870.1,
+          "endMs": 1071.0
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 1071.0,
+          "endMs": 1350.0
+        },
+        {
+          "text": "gratis",
+          "startMs": 1350.0,
+          "endMs": 1617.9
+        },
+        {
+          "text": "kafe",
+          "startMs": 1617.9,
+          "endMs": 2086.6
+        },
+        {
+          "text": "eh",
+          "startMs": 2343.3,
+          "endMs": 2477.2
+        },
+        {
+          "text": "tahu-tahu",
+          "startMs": 2477.2,
+          "endMs": 2823.2
+        },
+        {
+          "text": "saldo",
+          "startMs": 2823.2,
+          "endMs": 3079.9
+        },
+        {
+          "text": "M-Banking",
+          "startMs": 3079.9,
+          "endMs": 3437.0
+        },
+        {
+          "text": "bisa",
+          "startMs": 3437.0,
+          "endMs": 3593.3
+        },
+        {
+          "text": "melayang",
+          "startMs": 3593.3,
+          "endMs": 4062.0
+        },
+        {
+          "text": "Hati-hati",
+          "startMs": 5125.5,
+          "endMs": 5839.7
+        },
+        {
+          "text": "ini",
+          "startMs": 6107.6,
+          "endMs": 6308.5
+        },
+        {
+          "text": "cara",
+          "startMs": 6308.5,
+          "endMs": 6464.8
+        },
+        {
+          "text": "kerja",
+          "startMs": 6464.8,
+          "endMs": 6710.2
+        },
+        {
+          "text": "hacker",
+          "startMs": 6710.2,
+          "endMs": 6933.5
+        },
+        {
+          "text": "mengintip",
+          "startMs": 6933.5,
+          "endMs": 7246.0
+        },
+        {
+          "text": "datamu",
+          "startMs": 7246.0,
+          "endMs": 7603.1
+        },
+        {
+          "text": "secara",
+          "startMs": 7603.1,
+          "endMs": 7882.1
+        },
+        {
+          "text": "diam-diam",
+          "startMs": 7882.1,
+          "endMs": 8507.1
+        }
+      ],
+      "startMs": 0.0
+    },
+    {
+      "id": "evil_twin",
+      "title": "Trik 1: Evil Twin (Wi-Fi Kembaran Palsu)",
+      "text": "Trik pertama namanya Evil Twin alias Wi-Fi kembaran palsu! Hacker bikin hotspot gratisan tanpa password yang namanya mirip banget sama Wi-Fi kafe asli. Begitu HP kamu nyambung, semua jalur internetmu langsung dikuasai laptop hacker.",
+      "audioFile": "audio/wifihack-evil_twin.mp3",
+      "durationMs": 12470.1,
+      "words": [
+        {
+          "text": "Trik",
+          "startMs": 97.3,
+          "endMs": 298.2
+        },
+        {
+          "text": "pertama",
+          "startMs": 298.2,
+          "endMs": 599.5
+        },
+        {
+          "text": "namanya",
+          "startMs": 599.5,
+          "endMs": 934.4
+        },
+        {
+          "text": "Evil",
+          "startMs": 934.4,
+          "endMs": 1179.9
+        },
+        {
+          "text": "Twin",
+          "startMs": 1179.9,
+          "endMs": 1392.0
+        },
+        {
+          "text": "alias",
+          "startMs": 1392.0,
+          "endMs": 1682.1
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 1682.1,
+          "endMs": 1972.3
+        },
+        {
+          "text": "kembaran",
+          "startMs": 1972.3,
+          "endMs": 2251.3
+        },
+        {
+          "text": "palsu",
+          "startMs": 2251.3,
+          "endMs": 2753.6
+        },
+        {
+          "text": "Hacker",
+          "startMs": 3496.0,
+          "endMs": 3763.8
+        },
+        {
+          "text": "bikin",
+          "startMs": 3763.8,
+          "endMs": 3975.9
+        },
+        {
+          "text": "hotspot",
+          "startMs": 3975.9,
+          "endMs": 4288.4
+        },
+        {
+          "text": "gratisan",
+          "startMs": 4288.4,
+          "endMs": 4723.6
+        },
+        {
+          "text": "tanpa",
+          "startMs": 4723.7,
+          "endMs": 4935.7
+        },
+        {
+          "text": "password",
+          "startMs": 4935.7,
+          "endMs": 5304.0
+        },
+        {
+          "text": "yang",
+          "startMs": 5304.0,
+          "endMs": 5415.6
+        },
+        {
+          "text": "namanya",
+          "startMs": 5415.6,
+          "endMs": 5717.0
+        },
+        {
+          "text": "mirip",
+          "startMs": 5717.0,
+          "endMs": 5929.0
+        },
+        {
+          "text": "banget",
+          "startMs": 5929.0,
+          "endMs": 6185.7
+        },
+        {
+          "text": "sama",
+          "startMs": 6185.7,
+          "endMs": 6408.9
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 6408.9,
+          "endMs": 6732.6
+        },
+        {
+          "text": "kafe",
+          "startMs": 6732.6,
+          "endMs": 6944.6
+        },
+        {
+          "text": "asli",
+          "startMs": 6944.6,
+          "endMs": 7413.4
+        },
+        {
+          "text": "Begitu",
+          "startMs": 8169.6,
+          "endMs": 8493.3
+        },
+        {
+          "text": "HP",
+          "startMs": 8493.3,
+          "endMs": 8716.5
+        },
+        {
+          "text": "kamu",
+          "startMs": 8716.5,
+          "endMs": 8895.1
+        },
+        {
+          "text": "nyambung",
+          "startMs": 8895.1,
+          "endMs": 9375.0
+        },
+        {
+          "text": "semua",
+          "startMs": 9620.5,
+          "endMs": 9910.7
+        },
+        {
+          "text": "jalur",
+          "startMs": 9910.7,
+          "endMs": 10145.1
+        },
+        {
+          "text": "internetmu",
+          "startMs": 10145.1,
+          "endMs": 10591.5
+        },
+        {
+          "text": "langsung",
+          "startMs": 10591.5,
+          "endMs": 10915.2
+        },
+        {
+          "text": "dikuasai",
+          "startMs": 10915.2,
+          "endMs": 11305.8
+        },
+        {
+          "text": "laptop",
+          "startMs": 11305.8,
+          "endMs": 11584.8
+        },
+        {
+          "text": "hacker",
+          "startMs": 11584.8,
+          "endMs": 12020.1
+        }
+      ],
+      "startMs": 8957.1
+    },
+    {
+      "id": "mitm",
+      "title": "Trik 2: Man in the Middle & Packet Sniffing",
+      "text": "Lanjut ke trik kedua, Man in the Middle! Hacker duduk di tengah antara HP kamu dan server bank. Saat kamu ketik username, PIN, atau kode OTP di halaman palsu atau tanpa gembok HTTPS, paket datanya lewat laptop hacker dan langsung terbaca mentah-mentah!",
+      "audioFile": "audio/wifihack-mitm.mp3",
+      "durationMs": 14267.0,
+      "words": [
+        {
+          "text": "Lanjut",
+          "startMs": 97.3,
+          "endMs": 443.3
+        },
+        {
+          "text": "ke",
+          "startMs": 443.3,
+          "endMs": 510.2
+        },
+        {
+          "text": "trik",
+          "startMs": 510.2,
+          "endMs": 666.5
+        },
+        {
+          "text": "kedua",
+          "startMs": 666.5,
+          "endMs": 1157.6
+        },
+        {
+          "text": "Man",
+          "startMs": 1369.6,
+          "endMs": 1548.2
+        },
+        {
+          "text": "in",
+          "startMs": 1548.2,
+          "endMs": 1704.5
+        },
+        {
+          "text": "the",
+          "startMs": 1704.5,
+          "endMs": 1771.4
+        },
+        {
+          "text": "Middle",
+          "startMs": 1771.4,
+          "endMs": 2240.2
+        },
+        {
+          "text": "Hacker",
+          "startMs": 2982.6,
+          "endMs": 3250.5
+        },
+        {
+          "text": "duduk",
+          "startMs": 3250.5,
+          "endMs": 3507.1
+        },
+        {
+          "text": "di",
+          "startMs": 3507.1,
+          "endMs": 3585.2
+        },
+        {
+          "text": "tengah",
+          "startMs": 3585.2,
+          "endMs": 3819.6
+        },
+        {
+          "text": "antara",
+          "startMs": 3819.6,
+          "endMs": 4042.8
+        },
+        {
+          "text": "HP",
+          "startMs": 4042.9,
+          "endMs": 4243.8
+        },
+        {
+          "text": "kamu",
+          "startMs": 4243.8,
+          "endMs": 4533.9
+        },
+        {
+          "text": "dan",
+          "startMs": 4533.9,
+          "endMs": 4690.2
+        },
+        {
+          "text": "server",
+          "startMs": 4690.2,
+          "endMs": 4991.5
+        },
+        {
+          "text": "bank",
+          "startMs": 4991.5,
+          "endMs": 5382.1
+        },
+        {
+          "text": "Saat",
+          "startMs": 6138.4,
+          "endMs": 6361.6
+        },
+        {
+          "text": "kamu",
+          "startMs": 6361.6,
+          "endMs": 6529.0
+        },
+        {
+          "text": "ketik",
+          "startMs": 6529.0,
+          "endMs": 6718.8
+        },
+        {
+          "text": "username",
+          "startMs": 6718.8,
+          "endMs": 7254.5
+        },
+        {
+          "text": "PIN",
+          "startMs": 7477.7,
+          "endMs": 7879.5
+        },
+        {
+          "text": "atau",
+          "startMs": 8102.7,
+          "endMs": 8314.7
+        },
+        {
+          "text": "kode",
+          "startMs": 8314.8,
+          "endMs": 8493.3
+        },
+        {
+          "text": "OTP",
+          "startMs": 8493.3,
+          "endMs": 8805.8
+        },
+        {
+          "text": "di",
+          "startMs": 8805.8,
+          "endMs": 8883.9
+        },
+        {
+          "text": "halaman",
+          "startMs": 8883.9,
+          "endMs": 9151.8
+        },
+        {
+          "text": "palsu",
+          "startMs": 9151.8,
+          "endMs": 9464.3
+        },
+        {
+          "text": "atau",
+          "startMs": 9464.3,
+          "endMs": 9620.5
+        },
+        {
+          "text": "tanpa",
+          "startMs": 9620.5,
+          "endMs": 9866.1
+        },
+        {
+          "text": "gembok",
+          "startMs": 9866.1,
+          "endMs": 10156.2
+        },
+        {
+          "text": "HTTPS",
+          "startMs": 10156.2,
+          "endMs": 10959.8
+        },
+        {
+          "text": "paket",
+          "startMs": 11216.5,
+          "endMs": 11439.7
+        },
+        {
+          "text": "datanya",
+          "startMs": 11439.8,
+          "endMs": 11752.2
+        },
+        {
+          "text": "lewat",
+          "startMs": 11752.2,
+          "endMs": 11942.0
+        },
+        {
+          "text": "laptop",
+          "startMs": 11942.0,
+          "endMs": 12198.7
+        },
+        {
+          "text": "hacker",
+          "startMs": 12198.7,
+          "endMs": 12466.5
+        },
+        {
+          "text": "dan",
+          "startMs": 12466.5,
+          "endMs": 12611.6
+        },
+        {
+          "text": "langsung",
+          "startMs": 12611.6,
+          "endMs": 12868.3
+        },
+        {
+          "text": "terbaca",
+          "startMs": 12868.3,
+          "endMs": 13180.8
+        },
+        {
+          "text": "mentah-mentah",
+          "startMs": 13180.8,
+          "endMs": 13817.0
+        }
+      ],
+      "startMs": 21427.2
+    },
+    {
+      "id": "quiz",
+      "title": "Kuis Interaktif 3 Detik",
+      "text": "Tes cepat tiga detik! Saat wajib transfer M-Banking di kafe, mana yang paling aman? A, pakai Wi-Fi gratis kafe tanpa password. Atau B, matikan Wi-Fi lalu pakai kuota seluler sendiri! Tiga, dua, satu! Betul banget, jawabannya B!",
+      "audioFile": "audio/wifihack-quiz.mp3",
+      "durationMs": 17562.0,
+      "words": [
+        {
+          "text": "Tes",
+          "startMs": 97.3,
+          "endMs": 309.4
+        },
+        {
+          "text": "cepat",
+          "startMs": 309.4,
+          "endMs": 543.8
+        },
+        {
+          "text": "tiga",
+          "startMs": 543.8,
+          "endMs": 744.6
+        },
+        {
+          "text": "detik",
+          "startMs": 744.6,
+          "endMs": 1191.0
+        },
+        {
+          "text": "Saat",
+          "startMs": 1933.5,
+          "endMs": 2223.7
+        },
+        {
+          "text": "wajib",
+          "startMs": 2223.7,
+          "endMs": 2491.5
+        },
+        {
+          "text": "transfer",
+          "startMs": 2491.5,
+          "endMs": 2792.8
+        },
+        {
+          "text": "M-Banking",
+          "startMs": 2792.9,
+          "endMs": 3138.8
+        },
+        {
+          "text": "di",
+          "startMs": 3138.8,
+          "endMs": 3205.8
+        },
+        {
+          "text": "kafe",
+          "startMs": 3205.8,
+          "endMs": 3685.7
+        },
+        {
+          "text": "mana",
+          "startMs": 3908.9,
+          "endMs": 4154.5
+        },
+        {
+          "text": "yang",
+          "startMs": 4154.5,
+          "endMs": 4266.1
+        },
+        {
+          "text": "paling",
+          "startMs": 4266.1,
+          "endMs": 4444.6
+        },
+        {
+          "text": "aman",
+          "startMs": 4444.6,
+          "endMs": 4835.2
+        },
+        {
+          "text": "A",
+          "startMs": 5583.0,
+          "endMs": 5984.8
+        },
+        {
+          "text": "pakai",
+          "startMs": 6230.4,
+          "endMs": 6475.9
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 6475.9,
+          "endMs": 6766.0
+        },
+        {
+          "text": "gratis",
+          "startMs": 6766.1,
+          "endMs": 7033.9
+        },
+        {
+          "text": "kafe",
+          "startMs": 7033.9,
+          "endMs": 7324.1
+        },
+        {
+          "text": "tanpa",
+          "startMs": 7324.1,
+          "endMs": 7580.8
+        },
+        {
+          "text": "password",
+          "startMs": 7580.8,
+          "endMs": 8105.3
+        },
+        {
+          "text": "Atau",
+          "startMs": 8853.1,
+          "endMs": 9143.3
+        },
+        {
+          "text": "B",
+          "startMs": 9143.3,
+          "endMs": 9489.3
+        },
+        {
+          "text": "matikan",
+          "startMs": 9734.8,
+          "endMs": 10092.0
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 10092.0,
+          "endMs": 10371.0
+        },
+        {
+          "text": "lalu",
+          "startMs": 10371.0,
+          "endMs": 10605.4
+        },
+        {
+          "text": "pakai",
+          "startMs": 10605.4,
+          "endMs": 10839.8
+        },
+        {
+          "text": "kuota",
+          "startMs": 10839.8,
+          "endMs": 11051.8
+        },
+        {
+          "text": "seluler",
+          "startMs": 11051.8,
+          "endMs": 11342.0
+        },
+        {
+          "text": "sendiri",
+          "startMs": 11342.0,
+          "endMs": 11844.2
+        },
+        {
+          "text": "Tiga",
+          "startMs": 12592.0,
+          "endMs": 13138.8
+        },
+        {
+          "text": "dua",
+          "startMs": 13339.8,
+          "endMs": 13842.0
+        },
+        {
+          "text": "satu",
+          "startMs": 14020.5,
+          "endMs": 14578.6
+        },
+        {
+          "text": "Betul",
+          "startMs": 15326.3,
+          "endMs": 15594.2
+        },
+        {
+          "text": "banget",
+          "startMs": 15594.2,
+          "endMs": 16051.8
+        },
+        {
+          "text": "jawabannya",
+          "startMs": 16252.7,
+          "endMs": 16788.4
+        },
+        {
+          "text": "B",
+          "startMs": 16788.4,
+          "endMs": 17112.0
+        }
+      ],
+      "startMs": 35694.2
+    },
+    {
+      "id": "tips",
+      "title": "3 Aturan Emas Aman di Kafe",
+      "text": "Catat tiga aturan emas biar rekening aman di kafe! Satu, selalu pakai kuota data seluler untuk M-Banking. Dua, matikan fitur auto connect Wi-Fi di HP. Tiga, kalau terpaksa pakai Wi-Fi umum, aktifkan VPN dan cek gembok HTTPS!",
+      "audioFile": "audio/wifihack-tips.mp3",
+      "durationMs": 15472.3,
+      "words": [
+        {
+          "text": "Catat",
+          "startMs": 97.3,
+          "endMs": 387.5
+        },
+        {
+          "text": "tiga",
+          "startMs": 387.5,
+          "endMs": 566.1
+        },
+        {
+          "text": "aturan",
+          "startMs": 566.1,
+          "endMs": 811.6
+        },
+        {
+          "text": "emas",
+          "startMs": 811.6,
+          "endMs": 1101.8
+        },
+        {
+          "text": "biar",
+          "startMs": 1101.8,
+          "endMs": 1291.5
+        },
+        {
+          "text": "rekening",
+          "startMs": 1291.5,
+          "endMs": 1548.2
+        },
+        {
+          "text": "aman",
+          "startMs": 1548.2,
+          "endMs": 1793.7
+        },
+        {
+          "text": "di",
+          "startMs": 1793.8,
+          "endMs": 1860.7
+        },
+        {
+          "text": "kafe",
+          "startMs": 1860.7,
+          "endMs": 2318.3
+        },
+        {
+          "text": "Satu",
+          "startMs": 3060.7,
+          "endMs": 3629.9
+        },
+        {
+          "text": "selalu",
+          "startMs": 3886.6,
+          "endMs": 4188.0
+        },
+        {
+          "text": "pakai",
+          "startMs": 4188.0,
+          "endMs": 4444.6
+        },
+        {
+          "text": "kuota",
+          "startMs": 4444.6,
+          "endMs": 4701.3
+        },
+        {
+          "text": "data",
+          "startMs": 4701.3,
+          "endMs": 4879.9
+        },
+        {
+          "text": "seluler",
+          "startMs": 4879.9,
+          "endMs": 5248.2
+        },
+        {
+          "text": "untuk",
+          "startMs": 5248.2,
+          "endMs": 5493.7
+        },
+        {
+          "text": "M-Banking",
+          "startMs": 5493.8,
+          "endMs": 6118.8
+        },
+        {
+          "text": "Dua",
+          "startMs": 6866.5,
+          "endMs": 7391.0
+        },
+        {
+          "text": "matikan",
+          "startMs": 7647.8,
+          "endMs": 8027.2
+        },
+        {
+          "text": "fitur",
+          "startMs": 8027.2,
+          "endMs": 8272.8
+        },
+        {
+          "text": "auto",
+          "startMs": 8272.8,
+          "endMs": 8529.5
+        },
+        {
+          "text": "connect",
+          "startMs": 8529.5,
+          "endMs": 8786.2
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 8786.2,
+          "endMs": 9143.3
+        },
+        {
+          "text": "di",
+          "startMs": 9143.3,
+          "endMs": 9254.9
+        },
+        {
+          "text": "HP",
+          "startMs": 9254.9,
+          "endMs": 9701.3
+        },
+        {
+          "text": "Tiga",
+          "startMs": 10457.6,
+          "endMs": 10948.7
+        },
+        {
+          "text": "kalau",
+          "startMs": 11194.2,
+          "endMs": 11361.6
+        },
+        {
+          "text": "terpaksa",
+          "startMs": 11361.6,
+          "endMs": 11718.8
+        },
+        {
+          "text": "pakai",
+          "startMs": 11718.8,
+          "endMs": 11942.0
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 11942.0,
+          "endMs": 12209.8
+        },
+        {
+          "text": "umum",
+          "startMs": 12209.8,
+          "endMs": 12600.5
+        },
+        {
+          "text": "aktifkan",
+          "startMs": 12868.3,
+          "endMs": 13258.9
+        },
+        {
+          "text": "VPN",
+          "startMs": 13258.9,
+          "endMs": 13649.5
+        },
+        {
+          "text": "dan",
+          "startMs": 13649.5,
+          "endMs": 13805.8
+        },
+        {
+          "text": "cek",
+          "startMs": 13805.8,
+          "endMs": 13962.0
+        },
+        {
+          "text": "gembok",
+          "startMs": 13962.0,
+          "endMs": 14241.0
+        },
+        {
+          "text": "HTTPS",
+          "startMs": 14241.1,
+          "endMs": 15022.3
+        }
+      ],
+      "startMs": 53256.2
+    },
+    {
+      "id": "cta",
+      "title": "Cheat Sheet & CTA Pak Guru Gayeng",
+      "text": "Simpan contekan anti sadap ini dan kirim ke teman nongkrongmu biar nggak jadi korban! Follow Pak Guru Gayeng untuk ilmu teknologi seru lainnya!",
+      "audioFile": "audio/wifihack-cta.mp3",
+      "durationMs": 7115.6,
+      "words": [
+        {
+          "text": "Simpan",
+          "startMs": 97.3,
+          "endMs": 432.1
+        },
+        {
+          "text": "contekan",
+          "startMs": 432.1,
+          "endMs": 811.6
+        },
+        {
+          "text": "anti",
+          "startMs": 811.6,
+          "endMs": 990.2
+        },
+        {
+          "text": "sadap",
+          "startMs": 990.2,
+          "endMs": 1202.2
+        },
+        {
+          "text": "ini",
+          "startMs": 1202.2,
+          "endMs": 1481.2
+        },
+        {
+          "text": "dan",
+          "startMs": 1481.2,
+          "endMs": 1648.7
+        },
+        {
+          "text": "kirim",
+          "startMs": 1648.7,
+          "endMs": 1871.9
+        },
+        {
+          "text": "ke",
+          "startMs": 1871.9,
+          "endMs": 1927.7
+        },
+        {
+          "text": "teman",
+          "startMs": 1927.7,
+          "endMs": 2106.2
+        },
+        {
+          "text": "nongkrongmu",
+          "startMs": 2106.2,
+          "endMs": 2496.9
+        },
+        {
+          "text": "biar",
+          "startMs": 2496.9,
+          "endMs": 2697.8
+        },
+        {
+          "text": "nggak",
+          "startMs": 2697.8,
+          "endMs": 2820.5
+        },
+        {
+          "text": "jadi",
+          "startMs": 2820.5,
+          "endMs": 2976.8
+        },
+        {
+          "text": "korban",
+          "startMs": 2976.8,
+          "endMs": 3479.0
+        },
+        {
+          "text": "Follow",
+          "startMs": 4221.4,
+          "endMs": 4567.4
+        },
+        {
+          "text": "Pak",
+          "startMs": 4567.4,
+          "endMs": 4701.3
+        },
+        {
+          "text": "Guru",
+          "startMs": 4701.3,
+          "endMs": 4857.6
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 4857.6,
+          "endMs": 5181.2
+        },
+        {
+          "text": "untuk",
+          "startMs": 5181.2,
+          "endMs": 5371.0
+        },
+        {
+          "text": "ilmu",
+          "startMs": 5371.0,
+          "endMs": 5583.0
+        },
+        {
+          "text": "teknologi",
+          "startMs": 5583.0,
+          "endMs": 6007.1
+        },
+        {
+          "text": "seru",
+          "startMs": 6007.1,
+          "endMs": 6185.7
+        },
+        {
+          "text": "lainnya",
+          "startMs": 6185.7,
+          "endMs": 6665.6
+        }
+      ],
+      "startMs": 68728.5
+    }
+  ]
+}

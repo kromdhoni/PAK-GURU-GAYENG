@@ -1,0 +1,1018 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 72073,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/ip24-hook.mp3",
+      "text": "Baru dengar kata IP Address dan Subnetting slash dua puluh empat langsung pusing? Tenang! Pak Guru Gayeng jelaskan pakai analogi kompleks perumahan!",
+      "durationMs": 8287,
+      "words": [
+        {
+          "text": "Baru",
+          "startMs": 97,
+          "endMs": 343
+        },
+        {
+          "text": "dengar",
+          "startMs": 343,
+          "endMs": 533
+        },
+        {
+          "text": "kata",
+          "startMs": 533,
+          "endMs": 700
+        },
+        {
+          "text": "IP",
+          "startMs": 700,
+          "endMs": 867
+        },
+        {
+          "text": "Address",
+          "startMs": 867,
+          "endMs": 1224
+        },
+        {
+          "text": "dan",
+          "startMs": 1225,
+          "endMs": 1370
+        },
+        {
+          "text": "Subnetting",
+          "startMs": 1370,
+          "endMs": 1772
+        },
+        {
+          "text": "slash",
+          "startMs": 1771,
+          "endMs": 2061
+        },
+        {
+          "text": "dua",
+          "startMs": 2062,
+          "endMs": 2196
+        },
+        {
+          "text": "puluh",
+          "startMs": 2196,
+          "endMs": 2352
+        },
+        {
+          "text": "empat",
+          "startMs": 2352,
+          "endMs": 2564
+        },
+        {
+          "text": "langsung",
+          "startMs": 2564,
+          "endMs": 2821
+        },
+        {
+          "text": "pusing",
+          "startMs": 2821,
+          "endMs": 3223
+        },
+        {
+          "text": "Tenang",
+          "startMs": 3967,
+          "endMs": 4581
+        },
+        {
+          "text": "Pak",
+          "startMs": 5326,
+          "endMs": 5516
+        },
+        {
+          "text": "Guru",
+          "startMs": 5516,
+          "endMs": 5683
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 5684,
+          "endMs": 5930
+        },
+        {
+          "text": "jelaskan",
+          "startMs": 5929,
+          "endMs": 6375
+        },
+        {
+          "text": "pakai",
+          "startMs": 6375,
+          "endMs": 6598
+        },
+        {
+          "text": "analogi",
+          "startMs": 6599,
+          "endMs": 6945
+        },
+        {
+          "text": "kompleks",
+          "startMs": 6945,
+          "endMs": 7269
+        },
+        {
+          "text": "perumahan",
+          "startMs": 7268,
+          "endMs": 7837
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 8287
+    },
+    {
+      "id": "anatomy",
+      "audioFile": "audio/ip24-anatomy.mp3",
+      "text": "Lihat contoh IP ini: 192 titik 168 titik 1 titik 10 slash 24. Tiga angka depan itu Network ID, ibarat nama kompleks perumahan. Sedangkan angka sepuluh di belakang itu Host ID, ibarat nomor rumahmu!",
+      "durationMs": 14236,
+      "words": [
+        {
+          "text": "Lihat",
+          "startMs": 106,
+          "endMs": 352
+        },
+        {
+          "text": "contoh",
+          "startMs": 351,
+          "endMs": 585
+        },
+        {
+          "text": "IP",
+          "startMs": 586,
+          "endMs": 731
+        },
+        {
+          "text": "ini",
+          "startMs": 731,
+          "endMs": 1144
+        },
+        {
+          "text": "192",
+          "startMs": 1400,
+          "endMs": 2237
+        },
+        {
+          "text": "titik",
+          "startMs": 2238,
+          "endMs": 2528
+        },
+        {
+          "text": "168",
+          "startMs": 2528,
+          "endMs": 3399
+        },
+        {
+          "text": "titik",
+          "startMs": 3398,
+          "endMs": 3666
+        },
+        {
+          "text": "1",
+          "startMs": 3666,
+          "endMs": 3878
+        },
+        {
+          "text": "titik",
+          "startMs": 3878,
+          "endMs": 4168
+        },
+        {
+          "text": "10",
+          "startMs": 4168,
+          "endMs": 4469
+        },
+        {
+          "text": "slash",
+          "startMs": 4470,
+          "endMs": 4771
+        },
+        {
+          "text": "24",
+          "startMs": 4771,
+          "endMs": 5452
+        },
+        {
+          "text": "Tiga",
+          "startMs": 6205,
+          "endMs": 6439
+        },
+        {
+          "text": "angka",
+          "startMs": 6440,
+          "endMs": 6630
+        },
+        {
+          "text": "depan",
+          "startMs": 6629,
+          "endMs": 6830
+        },
+        {
+          "text": "itu",
+          "startMs": 6830,
+          "endMs": 7031
+        },
+        {
+          "text": "Network",
+          "startMs": 7031,
+          "endMs": 7332
+        },
+        {
+          "text": "ID",
+          "startMs": 7333,
+          "endMs": 7824
+        },
+        {
+          "text": "ibarat",
+          "startMs": 8069,
+          "endMs": 8415
+        },
+        {
+          "text": "nama",
+          "startMs": 8415,
+          "endMs": 8605
+        },
+        {
+          "text": "kompleks",
+          "startMs": 8605,
+          "endMs": 8940
+        },
+        {
+          "text": "perumahan",
+          "startMs": 8940,
+          "endMs": 9532
+        },
+        {
+          "text": "Sedangkan",
+          "startMs": 10282,
+          "endMs": 10717
+        },
+        {
+          "text": "angka",
+          "startMs": 10717,
+          "endMs": 10884
+        },
+        {
+          "text": "sepuluh",
+          "startMs": 10884,
+          "endMs": 11208
+        },
+        {
+          "text": "di",
+          "startMs": 11208,
+          "endMs": 11286
+        },
+        {
+          "text": "belakang",
+          "startMs": 11286,
+          "endMs": 11543
+        },
+        {
+          "text": "itu",
+          "startMs": 11543,
+          "endMs": 11777
+        },
+        {
+          "text": "Host",
+          "startMs": 11777,
+          "endMs": 11978
+        },
+        {
+          "text": "ID",
+          "startMs": 11978,
+          "endMs": 12458
+        },
+        {
+          "text": "ibarat",
+          "startMs": 12704,
+          "endMs": 13050
+        },
+        {
+          "text": "nomor",
+          "startMs": 13050,
+          "endMs": 13251
+        },
+        {
+          "text": "rumahmu",
+          "startMs": 13250,
+          "endMs": 13786
+        }
+      ],
+      "globalStartMs": 8287,
+      "globalEndMs": 22523
+    },
+    {
+      "id": "conflict",
+      "audioFile": "audio/ip24-conflict.mp3",
+      "text": "Di dalam satu jaringan, semua perangkat wajib punya nama kompleks yang sama, tapi nomor rumahnya harus beda! Kalau ada dua perangkat pakai nomor rumah yang sama, terjadilah IP Conflict dan internetnya langsung macet!",
+      "durationMs": 10919,
+      "words": [
+        {
+          "text": "Di",
+          "startMs": 97,
+          "endMs": 253
+        },
+        {
+          "text": "dalam",
+          "startMs": 254,
+          "endMs": 433
+        },
+        {
+          "text": "satu",
+          "startMs": 432,
+          "endMs": 633
+        },
+        {
+          "text": "jaringan",
+          "startMs": 633,
+          "endMs": 1158
+        },
+        {
+          "text": "semua",
+          "startMs": 1403,
+          "endMs": 1671
+        },
+        {
+          "text": "perangkat",
+          "startMs": 1671,
+          "endMs": 1972
+        },
+        {
+          "text": "wajib",
+          "startMs": 1972,
+          "endMs": 2262
+        },
+        {
+          "text": "punya",
+          "startMs": 2262,
+          "endMs": 2474
+        },
+        {
+          "text": "nama",
+          "startMs": 2475,
+          "endMs": 2631
+        },
+        {
+          "text": "kompleks",
+          "startMs": 2631,
+          "endMs": 2966
+        },
+        {
+          "text": "yang",
+          "startMs": 2966,
+          "endMs": 3078
+        },
+        {
+          "text": "sama",
+          "startMs": 3077,
+          "endMs": 3535
+        },
+        {
+          "text": "tapi",
+          "startMs": 3769,
+          "endMs": 3992
+        },
+        {
+          "text": "nomor",
+          "startMs": 3992,
+          "endMs": 4204
+        },
+        {
+          "text": "rumahnya",
+          "startMs": 4204,
+          "endMs": 4539
+        },
+        {
+          "text": "harus",
+          "startMs": 4539,
+          "endMs": 4751
+        },
+        {
+          "text": "beda",
+          "startMs": 4751,
+          "endMs": 5175
+        },
+        {
+          "text": "Kalau",
+          "startMs": 5926,
+          "endMs": 6116
+        },
+        {
+          "text": "ada",
+          "startMs": 6116,
+          "endMs": 6283
+        },
+        {
+          "text": "dua",
+          "startMs": 6284,
+          "endMs": 6418
+        },
+        {
+          "text": "perangkat",
+          "startMs": 6417,
+          "endMs": 6729
+        },
+        {
+          "text": "pakai",
+          "startMs": 6730,
+          "endMs": 6931
+        },
+        {
+          "text": "nomor",
+          "startMs": 6931,
+          "endMs": 7121
+        },
+        {
+          "text": "rumah",
+          "startMs": 7121,
+          "endMs": 7288
+        },
+        {
+          "text": "yang",
+          "startMs": 7288,
+          "endMs": 7411
+        },
+        {
+          "text": "sama",
+          "startMs": 7411,
+          "endMs": 7891
+        },
+        {
+          "text": "terjadilah",
+          "startMs": 8158,
+          "endMs": 8593
+        },
+        {
+          "text": "IP",
+          "startMs": 8594,
+          "endMs": 8761
+        },
+        {
+          "text": "Conflict",
+          "startMs": 8761,
+          "endMs": 9140
+        },
+        {
+          "text": "dan",
+          "startMs": 9141,
+          "endMs": 9264
+        },
+        {
+          "text": "internetnya",
+          "startMs": 9263,
+          "endMs": 9709
+        },
+        {
+          "text": "langsung",
+          "startMs": 9710,
+          "endMs": 9978
+        },
+        {
+          "text": "macet",
+          "startMs": 9978,
+          "endMs": 10469
+        }
+      ],
+      "globalStartMs": 22523,
+      "globalEndMs": 33442
+    },
+    {
+      "id": "range_254",
+      "audioFile": "audio/ip24-range_254.mp3",
+      "text": "Kenapa slash dua puluh empat hanya muat 254 perangkat aktif? Dari angka nol sampai dua ratus lima puluh lima totalnya 256 alamat. Nol dipakai sebagai gerbang kompleks, dua ratus lima puluh lima untuk toa pengumuman Broadcast, sisanya satu sampai 254 bebas dipakai!",
+      "durationMs": 15841,
+      "words": [
+        {
+          "text": "Kenapa",
+          "startMs": 97,
+          "endMs": 421
+        },
+        {
+          "text": "slash",
+          "startMs": 421,
+          "endMs": 689
+        },
+        {
+          "text": "dua",
+          "startMs": 689,
+          "endMs": 823
+        },
+        {
+          "text": "puluh",
+          "startMs": 823,
+          "endMs": 968
+        },
+        {
+          "text": "empat",
+          "startMs": 968,
+          "endMs": 1258
+        },
+        {
+          "text": "hanya",
+          "startMs": 1258,
+          "endMs": 1481
+        },
+        {
+          "text": "muat",
+          "startMs": 1481,
+          "endMs": 1660
+        },
+        {
+          "text": "254",
+          "startMs": 1660,
+          "endMs": 2508
+        },
+        {
+          "text": "perangkat",
+          "startMs": 2508,
+          "endMs": 2776
+        },
+        {
+          "text": "aktif",
+          "startMs": 2776,
+          "endMs": 3278
+        },
+        {
+          "text": "Dari",
+          "startMs": 4021,
+          "endMs": 4267
+        },
+        {
+          "text": "angka",
+          "startMs": 4266,
+          "endMs": 4489
+        },
+        {
+          "text": "nol",
+          "startMs": 4489,
+          "endMs": 4735
+        },
+        {
+          "text": "sampai",
+          "startMs": 4735,
+          "endMs": 5047
+        },
+        {
+          "text": "dua",
+          "startMs": 5047,
+          "endMs": 5181
+        },
+        {
+          "text": "ratus",
+          "startMs": 5181,
+          "endMs": 5415
+        },
+        {
+          "text": "lima",
+          "startMs": 5416,
+          "endMs": 5561
+        },
+        {
+          "text": "puluh",
+          "startMs": 5561,
+          "endMs": 5728
+        },
+        {
+          "text": "lima",
+          "startMs": 5728,
+          "endMs": 5873
+        },
+        {
+          "text": "totalnya",
+          "startMs": 5873,
+          "endMs": 6331
+        },
+        {
+          "text": "256",
+          "startMs": 6331,
+          "endMs": 7257
+        },
+        {
+          "text": "alamat",
+          "startMs": 7257,
+          "endMs": 7726
+        },
+        {
+          "text": "Nol",
+          "startMs": 8482,
+          "endMs": 8694
+        },
+        {
+          "text": "dipakai",
+          "startMs": 8694,
+          "endMs": 9006
+        },
+        {
+          "text": "sebagai",
+          "startMs": 9007,
+          "endMs": 9308
+        },
+        {
+          "text": "gerbang",
+          "startMs": 9308,
+          "endMs": 9565
+        },
+        {
+          "text": "kompleks",
+          "startMs": 9565,
+          "endMs": 10101
+        },
+        {
+          "text": "dua",
+          "startMs": 10335,
+          "endMs": 10491
+        },
+        {
+          "text": "ratus",
+          "startMs": 10491,
+          "endMs": 10714
+        },
+        {
+          "text": "lima",
+          "startMs": 10714,
+          "endMs": 10859
+        },
+        {
+          "text": "puluh",
+          "startMs": 10859,
+          "endMs": 11026
+        },
+        {
+          "text": "lima",
+          "startMs": 11027,
+          "endMs": 11239
+        },
+        {
+          "text": "untuk",
+          "startMs": 11239,
+          "endMs": 11451
+        },
+        {
+          "text": "toa",
+          "startMs": 11451,
+          "endMs": 11630
+        },
+        {
+          "text": "pengumuman",
+          "startMs": 11629,
+          "endMs": 11997
+        },
+        {
+          "text": "Broadcast",
+          "startMs": 11998,
+          "endMs": 12523
+        },
+        {
+          "text": "sisanya",
+          "startMs": 12768,
+          "endMs": 13125
+        },
+        {
+          "text": "satu",
+          "startMs": 13125,
+          "endMs": 13404
+        },
+        {
+          "text": "sampai",
+          "startMs": 13404,
+          "endMs": 13672
+        },
+        {
+          "text": "254",
+          "startMs": 13672,
+          "endMs": 14531
+        },
+        {
+          "text": "bebas",
+          "startMs": 14531,
+          "endMs": 14855
+        },
+        {
+          "text": "dipakai",
+          "startMs": 14855,
+          "endMs": 15391
+        }
+      ],
+      "globalStartMs": 33442,
+      "globalEndMs": 49283
+    },
+    {
+      "id": "quiz",
+      "audioFile": "audio/ip24-quiz.mp3",
+      "text": "Tes cepat tiga detik! Alamat mana yang dipakai untuk mengirim pesan Broadcast ke semua perangkat: A, titik satu, atau B, titik dua ratus lima puluh lima? Tiga, dua, satu... Betul, jawabannya B!",
+      "durationMs": 14271,
+      "words": [
+        {
+          "text": "Tes",
+          "startMs": 97,
+          "endMs": 309
+        },
+        {
+          "text": "cepat",
+          "startMs": 309,
+          "endMs": 555
+        },
+        {
+          "text": "tiga",
+          "startMs": 555,
+          "endMs": 756
+        },
+        {
+          "text": "detik",
+          "startMs": 756,
+          "endMs": 1202
+        },
+        {
+          "text": "Alamat",
+          "startMs": 1953,
+          "endMs": 2232
+        },
+        {
+          "text": "mana",
+          "startMs": 2232,
+          "endMs": 2422
+        },
+        {
+          "text": "yang",
+          "startMs": 2422,
+          "endMs": 2522
+        },
+        {
+          "text": "dipakai",
+          "startMs": 2522,
+          "endMs": 2857
+        },
+        {
+          "text": "untuk",
+          "startMs": 2857,
+          "endMs": 3036
+        },
+        {
+          "text": "mengirim",
+          "startMs": 3036,
+          "endMs": 3293
+        },
+        {
+          "text": "pesan",
+          "startMs": 3292,
+          "endMs": 3515
+        },
+        {
+          "text": "Broadcast",
+          "startMs": 3516,
+          "endMs": 3918
+        },
+        {
+          "text": "ke",
+          "startMs": 3917,
+          "endMs": 3984
+        },
+        {
+          "text": "semua",
+          "startMs": 3984,
+          "endMs": 4218
+        },
+        {
+          "text": "perangkat",
+          "startMs": 4219,
+          "endMs": 4688
+        },
+        {
+          "text": "A",
+          "startMs": 4922,
+          "endMs": 5313
+        },
+        {
+          "text": "titik",
+          "startMs": 5536,
+          "endMs": 5782
+        },
+        {
+          "text": "satu",
+          "startMs": 5781,
+          "endMs": 6272
+        },
+        {
+          "text": "atau",
+          "startMs": 6496,
+          "endMs": 6775
+        },
+        {
+          "text": "B",
+          "startMs": 6775,
+          "endMs": 7143
+        },
+        {
+          "text": "titik",
+          "startMs": 7333,
+          "endMs": 7601
+        },
+        {
+          "text": "dua",
+          "startMs": 7600,
+          "endMs": 7723
+        },
+        {
+          "text": "ratus",
+          "startMs": 7723,
+          "endMs": 7946
+        },
+        {
+          "text": "lima",
+          "startMs": 7946,
+          "endMs": 8091
+        },
+        {
+          "text": "puluh",
+          "startMs": 8092,
+          "endMs": 8259
+        },
+        {
+          "text": "lima",
+          "startMs": 8259,
+          "endMs": 8638
+        },
+        {
+          "text": "Tiga",
+          "startMs": 9389,
+          "endMs": 9936
+        },
+        {
+          "text": "dua",
+          "startMs": 10148,
+          "endMs": 10673
+        },
+        {
+          "text": "satu",
+          "startMs": 10862,
+          "endMs": 11431
+        },
+        {
+          "text": "Betul",
+          "startMs": 12180,
+          "endMs": 12682
+        },
+        {
+          "text": "jawabannya",
+          "startMs": 12917,
+          "endMs": 13486
+        },
+        {
+          "text": "B",
+          "startMs": 13486,
+          "endMs": 13821
+        }
+      ],
+      "globalStartMs": 49283,
+      "globalEndMs": 63554
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/ip24-cta.mp3",
+      "text": "Gampang banget kan paham IP Address dan slash dua puluh empat? Simpan video ini buat bekal ujian dan follow Pak Guru Gayeng untuk materi TJKT seru lainnya!",
+      "durationMs": 7919,
+      "words": [
+        {
+          "text": "Gampang",
+          "startMs": 97,
+          "endMs": 454
+        },
+        {
+          "text": "banget",
+          "startMs": 454,
+          "endMs": 711
+        },
+        {
+          "text": "kan",
+          "startMs": 711,
+          "endMs": 867
+        },
+        {
+          "text": "paham",
+          "startMs": 867,
+          "endMs": 1057
+        },
+        {
+          "text": "IP",
+          "startMs": 1057,
+          "endMs": 1213
+        },
+        {
+          "text": "Address",
+          "startMs": 1213,
+          "endMs": 1570
+        },
+        {
+          "text": "dan",
+          "startMs": 1571,
+          "endMs": 1716
+        },
+        {
+          "text": "slash",
+          "startMs": 1716,
+          "endMs": 1962
+        },
+        {
+          "text": "dua",
+          "startMs": 1961,
+          "endMs": 2095
+        },
+        {
+          "text": "puluh",
+          "startMs": 2095,
+          "endMs": 2251
+        },
+        {
+          "text": "empat",
+          "startMs": 2251,
+          "endMs": 2697
+        },
+        {
+          "text": "Simpan",
+          "startMs": 3440,
+          "endMs": 3764
+        },
+        {
+          "text": "video",
+          "startMs": 3764,
+          "endMs": 3987
+        },
+        {
+          "text": "ini",
+          "startMs": 3987,
+          "endMs": 4199
+        },
+        {
+          "text": "buat",
+          "startMs": 4199,
+          "endMs": 4355
+        },
+        {
+          "text": "bekal",
+          "startMs": 4355,
+          "endMs": 4545
+        },
+        {
+          "text": "ujian",
+          "startMs": 4545,
+          "endMs": 4902
+        },
+        {
+          "text": "dan",
+          "startMs": 4902,
+          "endMs": 5036
+        },
+        {
+          "text": "follow",
+          "startMs": 5036,
+          "endMs": 5304
+        },
+        {
+          "text": "Pak",
+          "startMs": 5304,
+          "endMs": 5427
+        },
+        {
+          "text": "Guru",
+          "startMs": 5427,
+          "endMs": 5583
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 5583,
+          "endMs": 5907
+        },
+        {
+          "text": "untuk",
+          "startMs": 5907,
+          "endMs": 6108
+        },
+        {
+          "text": "materi",
+          "startMs": 6108,
+          "endMs": 6387
+        },
+        {
+          "text": "TJKT",
+          "startMs": 6387,
+          "endMs": 6822
+        },
+        {
+          "text": "seru",
+          "startMs": 6822,
+          "endMs": 7001
+        },
+        {
+          "text": "lainnya",
+          "startMs": 7000,
+          "endMs": 7469
+        }
+      ],
+      "globalStartMs": 63554,
+      "globalEndMs": 71473
+    }
+  ]
+}

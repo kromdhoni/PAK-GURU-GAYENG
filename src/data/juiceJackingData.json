@@ -1,0 +1,1063 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 77074.6,
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "Hook: Charger Umum Bandara Bisa Nyedot Data?",
+      "text": "Cuma colok kabel cas di bandara atau mal, kok foto sama data HP bisa ikut tersedot?! Hati-hati, ini teknik Juice Jacking yang sering bikin korban kecolongan!",
+      "audioFile": "audio/juice3d-hook.mp3",
+      "durationMs": 8812.0,
+      "words": [
+        {
+          "text": "Cuma",
+          "startMs": 98.7,
+          "endMs": 333.0
+        },
+        {
+          "text": "colok",
+          "startMs": 333.0,
+          "endMs": 545.1
+        },
+        {
+          "text": "kabel",
+          "startMs": 545.1,
+          "endMs": 768.3
+        },
+        {
+          "text": "cas",
+          "startMs": 768.3,
+          "endMs": 969.2
+        },
+        {
+          "text": "di",
+          "startMs": 969.2,
+          "endMs": 1036.2
+        },
+        {
+          "text": "bandara",
+          "startMs": 1036.2,
+          "endMs": 1315.2
+        },
+        {
+          "text": "atau",
+          "startMs": 1315.2,
+          "endMs": 1504.9
+        },
+        {
+          "text": "mal",
+          "startMs": 1504.9,
+          "endMs": 1828.6
+        },
+        {
+          "text": "kok",
+          "startMs": 2074.1,
+          "endMs": 2219.2
+        },
+        {
+          "text": "foto",
+          "startMs": 2219.2,
+          "endMs": 2408.9
+        },
+        {
+          "text": "sama",
+          "startMs": 2408.9,
+          "endMs": 2643.3
+        },
+        {
+          "text": "data",
+          "startMs": 2643.3,
+          "endMs": 2821.9
+        },
+        {
+          "text": "HP",
+          "startMs": 2821.9,
+          "endMs": 3078.6
+        },
+        {
+          "text": "bisa",
+          "startMs": 3078.6,
+          "endMs": 3246.0
+        },
+        {
+          "text": "ikut",
+          "startMs": 3246.0,
+          "endMs": 3391.1
+        },
+        {
+          "text": "tersedot",
+          "startMs": 3391.1,
+          "endMs": 3904.5
+        },
+        {
+          "text": "Hati-hati",
+          "startMs": 4980.4,
+          "endMs": 5683.5
+        },
+        {
+          "text": "ini",
+          "startMs": 5962.5,
+          "endMs": 6129.9
+        },
+        {
+          "text": "teknik",
+          "startMs": 6129.9,
+          "endMs": 6420.1
+        },
+        {
+          "text": "Juice",
+          "startMs": 6420.1,
+          "endMs": 6665.6
+        },
+        {
+          "text": "Jacking",
+          "startMs": 6665.6,
+          "endMs": 7000.5
+        },
+        {
+          "text": "yang",
+          "startMs": 7000.5,
+          "endMs": 7100.9
+        },
+        {
+          "text": "sering",
+          "startMs": 7100.9,
+          "endMs": 7301.8
+        },
+        {
+          "text": "bikin",
+          "startMs": 7301.8,
+          "endMs": 7513.8
+        },
+        {
+          "text": "korban",
+          "startMs": 7513.8,
+          "endMs": 7770.5
+        },
+        {
+          "text": "kecolongan",
+          "startMs": 7770.5,
+          "endMs": 8362.0
+        }
+      ],
+      "startMs": 0.0
+    },
+    {
+      "id": "usb_anatomy",
+      "title": "X-Ray Kabel USB: 4 Jalur Listrik & Data",
+      "text": "Kenapa bisa begitu? Lihat isi kabel USB kamu! Di dalamnya ada empat kawat utama: dua kawat untuk mengalirkan listrik baterai, dan dua kawat lagi khusus untuk mengirim data! Jadi saat kamu ngecas, pintu data HP-mu ikut terbuka!",
+      "audioFile": "audio/juice3d-usb_anatomy.mp3",
+      "durationMs": 13912.5,
+      "words": [
+        {
+          "text": "Kenapa",
+          "startMs": 97.3,
+          "endMs": 443.3
+        },
+        {
+          "text": "bisa",
+          "startMs": 443.3,
+          "endMs": 633.0
+        },
+        {
+          "text": "begitu",
+          "startMs": 633.0,
+          "endMs": 1179.9
+        },
+        {
+          "text": "Lihat",
+          "startMs": 1923.7,
+          "endMs": 2225.0
+        },
+        {
+          "text": "isi",
+          "startMs": 2225.0,
+          "endMs": 2425.9
+        },
+        {
+          "text": "kabel",
+          "startMs": 2425.9,
+          "endMs": 2671.4
+        },
+        {
+          "text": "USB",
+          "startMs": 2671.4,
+          "endMs": 3028.5
+        },
+        {
+          "text": "kamu",
+          "startMs": 3028.6,
+          "endMs": 3463.8
+        },
+        {
+          "text": "Di",
+          "startMs": 4218.8,
+          "endMs": 4319.2
+        },
+        {
+          "text": "dalamnya",
+          "startMs": 4319.2,
+          "endMs": 4676.3
+        },
+        {
+          "text": "ada",
+          "startMs": 4676.3,
+          "endMs": 4832.6
+        },
+        {
+          "text": "empat",
+          "startMs": 4832.6,
+          "endMs": 5044.6
+        },
+        {
+          "text": "kawat",
+          "startMs": 5044.6,
+          "endMs": 5223.2
+        },
+        {
+          "text": "utama",
+          "startMs": 5223.2,
+          "endMs": 5714.3
+        },
+        {
+          "text": "dua",
+          "startMs": 5959.8,
+          "endMs": 6138.4
+        },
+        {
+          "text": "kawat",
+          "startMs": 6138.4,
+          "endMs": 6372.8
+        },
+        {
+          "text": "untuk",
+          "startMs": 6372.8,
+          "endMs": 6529.0
+        },
+        {
+          "text": "mengalirkan",
+          "startMs": 6529.0,
+          "endMs": 6897.3
+        },
+        {
+          "text": "listrik",
+          "startMs": 6897.3,
+          "endMs": 7154.0
+        },
+        {
+          "text": "baterai",
+          "startMs": 7154.0,
+          "endMs": 7689.7
+        },
+        {
+          "text": "dan",
+          "startMs": 7935.2,
+          "endMs": 8136.1
+        },
+        {
+          "text": "dua",
+          "startMs": 8136.2,
+          "endMs": 8281.2
+        },
+        {
+          "text": "kawat",
+          "startMs": 8281.2,
+          "endMs": 8482.1
+        },
+        {
+          "text": "lagi",
+          "startMs": 8482.1,
+          "endMs": 8660.7
+        },
+        {
+          "text": "khusus",
+          "startMs": 8660.7,
+          "endMs": 9006.7
+        },
+        {
+          "text": "untuk",
+          "startMs": 9006.7,
+          "endMs": 9207.6
+        },
+        {
+          "text": "mengirim",
+          "startMs": 9207.6,
+          "endMs": 9442.0
+        },
+        {
+          "text": "data",
+          "startMs": 9442.0,
+          "endMs": 9866.1
+        },
+        {
+          "text": "Jadi",
+          "startMs": 10616.5,
+          "endMs": 10895.5
+        },
+        {
+          "text": "saat",
+          "startMs": 10895.5,
+          "endMs": 11096.4
+        },
+        {
+          "text": "kamu",
+          "startMs": 11096.4,
+          "endMs": 11241.5
+        },
+        {
+          "text": "ngecas",
+          "startMs": 11241.5,
+          "endMs": 11699.1
+        },
+        {
+          "text": "pintu",
+          "startMs": 11911.2,
+          "endMs": 12156.7
+        },
+        {
+          "text": "data",
+          "startMs": 12156.7,
+          "endMs": 12335.2
+        },
+        {
+          "text": "HP-mu",
+          "startMs": 12335.2,
+          "endMs": 12748.2
+        },
+        {
+          "text": "ikut",
+          "startMs": 12748.2,
+          "endMs": 12938.0
+        },
+        {
+          "text": "terbuka",
+          "startMs": 12938.0,
+          "endMs": 13462.5
+        }
+      ],
+      "startMs": 8812.0
+    },
+    {
+      "id": "hidden_chip",
+      "title": "Chip Tersembunyi di Balik Port USB Publik",
+      "text": "Di balik port USB umum yang sudah dimodifikasi, hacker menyembunyikan chip komputer mini! Begitu kabel tercolok, selain mengisi baterai, chip itu diam-diam menyedot foto, kontak, bahkan menyusupkan malware ke HP kamu!",
+      "audioFile": "audio/juice3d-hidden_chip.mp3",
+      "durationMs": 12246.9,
+      "words": [
+        {
+          "text": "Di",
+          "startMs": 105.8,
+          "endMs": 228.5
+        },
+        {
+          "text": "balik",
+          "startMs": 228.6,
+          "endMs": 451.8
+        },
+        {
+          "text": "port",
+          "startMs": 451.8,
+          "endMs": 663.8
+        },
+        {
+          "text": "USB",
+          "startMs": 663.8,
+          "endMs": 998.7
+        },
+        {
+          "text": "umum",
+          "startMs": 998.7,
+          "endMs": 1266.5
+        },
+        {
+          "text": "yang",
+          "startMs": 1266.5,
+          "endMs": 1378.1
+        },
+        {
+          "text": "sudah",
+          "startMs": 1378.1,
+          "endMs": 1601.3
+        },
+        {
+          "text": "dimodifikasi",
+          "startMs": 1601.3,
+          "endMs": 2427.2
+        },
+        {
+          "text": "hacker",
+          "startMs": 2683.9,
+          "endMs": 2929.5
+        },
+        {
+          "text": "menyembunyikan",
+          "startMs": 2929.5,
+          "endMs": 3476.3
+        },
+        {
+          "text": "chip",
+          "startMs": 3476.3,
+          "endMs": 3643.7
+        },
+        {
+          "text": "komputer",
+          "startMs": 3643.8,
+          "endMs": 3945.1
+        },
+        {
+          "text": "mini",
+          "startMs": 3945.1,
+          "endMs": 4324.5
+        },
+        {
+          "text": "Begitu",
+          "startMs": 5078.1,
+          "endMs": 5379.5
+        },
+        {
+          "text": "kabel",
+          "startMs": 5379.5,
+          "endMs": 5580.3
+        },
+        {
+          "text": "tercolok",
+          "startMs": 5580.4,
+          "endMs": 6127.2
+        },
+        {
+          "text": "selain",
+          "startMs": 6328.1,
+          "endMs": 6618.3
+        },
+        {
+          "text": "mengisi",
+          "startMs": 6618.3,
+          "endMs": 6863.8
+        },
+        {
+          "text": "baterai",
+          "startMs": 6863.8,
+          "endMs": 7388.4
+        },
+        {
+          "text": "chip",
+          "startMs": 7622.8,
+          "endMs": 7767.8
+        },
+        {
+          "text": "itu",
+          "startMs": 7767.9,
+          "endMs": 7957.6
+        },
+        {
+          "text": "diam-diam",
+          "startMs": 7957.6,
+          "endMs": 8337.0
+        },
+        {
+          "text": "menyedot",
+          "startMs": 8337.0,
+          "endMs": 8616.0
+        },
+        {
+          "text": "foto",
+          "startMs": 8616.1,
+          "endMs": 9118.3
+        },
+        {
+          "text": "kontak",
+          "startMs": 9330.4,
+          "endMs": 9854.9
+        },
+        {
+          "text": "bahkan",
+          "startMs": 10067.0,
+          "endMs": 10379.5
+        },
+        {
+          "text": "menyusupkan",
+          "startMs": 10379.5,
+          "endMs": 10825.9
+        },
+        {
+          "text": "malware",
+          "startMs": 10825.9,
+          "endMs": 11127.2
+        },
+        {
+          "text": "ke",
+          "startMs": 11127.2,
+          "endMs": 11205.4
+        },
+        {
+          "text": "HP",
+          "startMs": 11205.4,
+          "endMs": 11406.2
+        },
+        {
+          "text": "kamu",
+          "startMs": 11406.2,
+          "endMs": 11796.9
+        }
+      ],
+      "startMs": 22724.5
+    },
+    {
+      "id": "quiz",
+      "title": "Kuis Interaktif 3 Detik",
+      "text": "Tes cepat tiga detik! Kalau baterai sekarat di bandara, cara ngecas mana yang paling aman? A, colok kabel USB langsung ke port USB tembok. Atau B, pakai kepala adaptor sendiri ke colokan listrik, atau pakai powerbank! Tiga, dua, satu! Betul banget, jawabannya B!",
+      "audioFile": "audio/juice3d-quiz.mp3",
+      "durationMs": 19113.4,
+      "words": [
+        {
+          "text": "Tes",
+          "startMs": 97.3,
+          "endMs": 309.4
+        },
+        {
+          "text": "cepat",
+          "startMs": 309.4,
+          "endMs": 543.8
+        },
+        {
+          "text": "tiga",
+          "startMs": 543.8,
+          "endMs": 744.6
+        },
+        {
+          "text": "detik",
+          "startMs": 744.6,
+          "endMs": 1191.0
+        },
+        {
+          "text": "Kalau",
+          "startMs": 1942.0,
+          "endMs": 2142.8
+        },
+        {
+          "text": "baterai",
+          "startMs": 2142.9,
+          "endMs": 2433.0
+        },
+        {
+          "text": "sekarat",
+          "startMs": 2433.0,
+          "endMs": 2745.5
+        },
+        {
+          "text": "di",
+          "startMs": 2745.5,
+          "endMs": 2823.7
+        },
+        {
+          "text": "bandara",
+          "startMs": 2823.7,
+          "endMs": 3404.0
+        },
+        {
+          "text": "cara",
+          "startMs": 3660.7,
+          "endMs": 3850.5
+        },
+        {
+          "text": "ngecas",
+          "startMs": 3850.5,
+          "endMs": 4107.1
+        },
+        {
+          "text": "mana",
+          "startMs": 4107.1,
+          "endMs": 4296.9
+        },
+        {
+          "text": "yang",
+          "startMs": 4296.9,
+          "endMs": 4419.6
+        },
+        {
+          "text": "paling",
+          "startMs": 4419.6,
+          "endMs": 4598.2
+        },
+        {
+          "text": "aman",
+          "startMs": 4598.2,
+          "endMs": 4988.8
+        },
+        {
+          "text": "A",
+          "startMs": 5739.3,
+          "endMs": 6141.1
+        },
+        {
+          "text": "colok",
+          "startMs": 6386.6,
+          "endMs": 6609.8
+        },
+        {
+          "text": "kabel",
+          "startMs": 6609.8,
+          "endMs": 6810.7
+        },
+        {
+          "text": "USB",
+          "startMs": 6810.7,
+          "endMs": 7201.3
+        },
+        {
+          "text": "langsung",
+          "startMs": 7201.3,
+          "endMs": 7525.0
+        },
+        {
+          "text": "ke",
+          "startMs": 7525.0,
+          "endMs": 7603.1
+        },
+        {
+          "text": "port",
+          "startMs": 7603.1,
+          "endMs": 7826.3
+        },
+        {
+          "text": "USB",
+          "startMs": 7826.3,
+          "endMs": 8183.5
+        },
+        {
+          "text": "tembok",
+          "startMs": 8183.5,
+          "endMs": 8674.6
+        },
+        {
+          "text": "Atau",
+          "startMs": 9430.8,
+          "endMs": 9698.7
+        },
+        {
+          "text": "B",
+          "startMs": 9698.7,
+          "endMs": 10044.7
+        },
+        {
+          "text": "pakai",
+          "startMs": 10290.2,
+          "endMs": 10546.9
+        },
+        {
+          "text": "kepala",
+          "startMs": 10546.9,
+          "endMs": 10792.4
+        },
+        {
+          "text": "adaptor",
+          "startMs": 10792.4,
+          "endMs": 11093.7
+        },
+        {
+          "text": "sendiri",
+          "startMs": 11093.8,
+          "endMs": 11406.2
+        },
+        {
+          "text": "ke",
+          "startMs": 11406.2,
+          "endMs": 11473.2
+        },
+        {
+          "text": "colokan",
+          "startMs": 11473.2,
+          "endMs": 11752.2
+        },
+        {
+          "text": "listrik",
+          "startMs": 11752.2,
+          "endMs": 12187.5
+        },
+        {
+          "text": "atau",
+          "startMs": 12388.4,
+          "endMs": 12600.4
+        },
+        {
+          "text": "pakai",
+          "startMs": 12600.5,
+          "endMs": 12812.5
+        },
+        {
+          "text": "powerbank",
+          "startMs": 12812.5,
+          "endMs": 13392.9
+        },
+        {
+          "text": "Tiga",
+          "startMs": 14143.3,
+          "endMs": 14690.2
+        },
+        {
+          "text": "dua",
+          "startMs": 14891.1,
+          "endMs": 15393.3
+        },
+        {
+          "text": "satu",
+          "startMs": 15571.9,
+          "endMs": 16129.9
+        },
+        {
+          "text": "Betul",
+          "startMs": 16877.7,
+          "endMs": 17145.5
+        },
+        {
+          "text": "banget",
+          "startMs": 17145.5,
+          "endMs": 17603.1
+        },
+        {
+          "text": "jawabannya",
+          "startMs": 17804.0,
+          "endMs": 18339.7
+        },
+        {
+          "text": "B",
+          "startMs": 18339.8,
+          "endMs": 18663.4
+        }
+      ],
+      "startMs": 34971.4
+    },
+    {
+      "id": "defense",
+      "title": "3 Jurus Aman Anti Juice Jacking",
+      "text": "Biar HP selalu aman saat traveling, ingat tiga jurus ini! Satu, pakai powerbank atau kepala adaptor sendiri ke stopkontak. Dua, pakai USB Data Blocker yang memutus jalur data. Tiga, kalau muncul izin akses data di layar HP, langsung pilih tolak!",
+      "audioFile": "audio/juice3d-defense.mp3",
+      "durationMs": 15896.5,
+      "words": [
+        {
+          "text": "Biar",
+          "startMs": 105.8,
+          "endMs": 329.0
+        },
+        {
+          "text": "HP",
+          "startMs": 329.0,
+          "endMs": 552.2
+        },
+        {
+          "text": "selalu",
+          "startMs": 552.2,
+          "endMs": 808.9
+        },
+        {
+          "text": "aman",
+          "startMs": 808.9,
+          "endMs": 1032.1
+        },
+        {
+          "text": "saat",
+          "startMs": 1032.1,
+          "endMs": 1221.9
+        },
+        {
+          "text": "traveling",
+          "startMs": 1221.9,
+          "endMs": 1768.8
+        },
+        {
+          "text": "ingat",
+          "startMs": 2014.3,
+          "endMs": 2226.3
+        },
+        {
+          "text": "tiga",
+          "startMs": 2226.3,
+          "endMs": 2416.1
+        },
+        {
+          "text": "jurus",
+          "startMs": 2416.1,
+          "endMs": 2639.3
+        },
+        {
+          "text": "ini",
+          "startMs": 2639.3,
+          "endMs": 3007.6
+        },
+        {
+          "text": "Satu",
+          "startMs": 3752.7,
+          "endMs": 4310.7
+        },
+        {
+          "text": "pakai",
+          "startMs": 4578.6,
+          "endMs": 4801.8
+        },
+        {
+          "text": "powerbank",
+          "startMs": 4801.8,
+          "endMs": 5237.0
+        },
+        {
+          "text": "atau",
+          "startMs": 5237.0,
+          "endMs": 5415.6
+        },
+        {
+          "text": "kepala",
+          "startMs": 5415.6,
+          "endMs": 5672.3
+        },
+        {
+          "text": "adaptor",
+          "startMs": 5672.3,
+          "endMs": 5996.0
+        },
+        {
+          "text": "sendiri",
+          "startMs": 5996.0,
+          "endMs": 6319.6
+        },
+        {
+          "text": "ke",
+          "startMs": 6319.6,
+          "endMs": 6386.6
+        },
+        {
+          "text": "stopkontak",
+          "startMs": 6386.6,
+          "endMs": 7089.8
+        },
+        {
+          "text": "Dua",
+          "startMs": 7837.5,
+          "endMs": 8350.9
+        },
+        {
+          "text": "pakai",
+          "startMs": 8607.6,
+          "endMs": 8886.6
+        },
+        {
+          "text": "USB",
+          "startMs": 8886.6,
+          "endMs": 9254.9
+        },
+        {
+          "text": "Data",
+          "startMs": 9254.9,
+          "endMs": 9433.5
+        },
+        {
+          "text": "Blocker",
+          "startMs": 9433.5,
+          "endMs": 9734.8
+        },
+        {
+          "text": "yang",
+          "startMs": 9734.8,
+          "endMs": 9868.7
+        },
+        {
+          "text": "memutus",
+          "startMs": 9868.8,
+          "endMs": 10203.6
+        },
+        {
+          "text": "jalur",
+          "startMs": 10203.6,
+          "endMs": 10460.2
+        },
+        {
+          "text": "data",
+          "startMs": 10460.2,
+          "endMs": 10929.0
+        },
+        {
+          "text": "Tiga",
+          "startMs": 11685.2,
+          "endMs": 12176.3
+        },
+        {
+          "text": "kalau",
+          "startMs": 12421.9,
+          "endMs": 12600.5
+        },
+        {
+          "text": "muncul",
+          "startMs": 12600.5,
+          "endMs": 12823.7
+        },
+        {
+          "text": "izin",
+          "startMs": 12823.7,
+          "endMs": 13035.7
+        },
+        {
+          "text": "akses",
+          "startMs": 13035.7,
+          "endMs": 13337.0
+        },
+        {
+          "text": "data",
+          "startMs": 13337.0,
+          "endMs": 13571.4
+        },
+        {
+          "text": "di",
+          "startMs": 13571.4,
+          "endMs": 13649.5
+        },
+        {
+          "text": "layar",
+          "startMs": 13649.5,
+          "endMs": 13850.4
+        },
+        {
+          "text": "HP",
+          "startMs": 13850.5,
+          "endMs": 14308.0
+        },
+        {
+          "text": "langsung",
+          "startMs": 14542.4,
+          "endMs": 14866.1
+        },
+        {
+          "text": "pilih",
+          "startMs": 14866.1,
+          "endMs": 15033.5
+        },
+        {
+          "text": "tolak",
+          "startMs": 15033.5,
+          "endMs": 15446.5
+        }
+      ],
+      "startMs": 54084.8
+    },
+    {
+      "id": "cta",
+      "title": "Cheat Sheet & CTA Pak Guru Gayeng",
+      "text": "Simpan tips anti Juice Jacking ini dan bagikan ke teman yang hobi traveling! Follow Pak Guru Gayeng untuk edukasi teknologi seru lainnya!",
+      "audioFile": "audio/juice3d-cta.mp3",
+      "durationMs": 7093.3,
+      "words": [
+        {
+          "text": "Simpan",
+          "startMs": 97.3,
+          "endMs": 454.5
+        },
+        {
+          "text": "tips",
+          "startMs": 454.5,
+          "endMs": 655.3
+        },
+        {
+          "text": "anti",
+          "startMs": 655.4,
+          "endMs": 867.4
+        },
+        {
+          "text": "Juice",
+          "startMs": 867.4,
+          "endMs": 1135.2
+        },
+        {
+          "text": "Jacking",
+          "startMs": 1135.2,
+          "endMs": 1403.1
+        },
+        {
+          "text": "ini",
+          "startMs": 1403.1,
+          "endMs": 1715.6
+        },
+        {
+          "text": "dan",
+          "startMs": 1715.6,
+          "endMs": 1860.7
+        },
+        {
+          "text": "bagikan",
+          "startMs": 1860.7,
+          "endMs": 2184.4
+        },
+        {
+          "text": "ke",
+          "startMs": 2184.4,
+          "endMs": 2240.2
+        },
+        {
+          "text": "teman",
+          "startMs": 2240.2,
+          "endMs": 2452.2
+        },
+        {
+          "text": "yang",
+          "startMs": 2452.2,
+          "endMs": 2563.8
+        },
+        {
+          "text": "hobi",
+          "startMs": 2563.8,
+          "endMs": 2753.6
+        },
+        {
+          "text": "traveling",
+          "startMs": 2753.6,
+          "endMs": 3311.6
+        },
+        {
+          "text": "Follow",
+          "startMs": 4054.0,
+          "endMs": 4400.0
+        },
+        {
+          "text": "Pak",
+          "startMs": 4400.0,
+          "endMs": 4533.9
+        },
+        {
+          "text": "Guru",
+          "startMs": 4533.9,
+          "endMs": 4690.2
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 4690.2,
+          "endMs": 5013.8
+        },
+        {
+          "text": "untuk",
+          "startMs": 5013.8,
+          "endMs": 5192.4
+        },
+        {
+          "text": "edukasi",
+          "startMs": 5192.4,
+          "endMs": 5560.7
+        },
+        {
+          "text": "teknologi",
+          "startMs": 5560.7,
+          "endMs": 5984.8
+        },
+        {
+          "text": "seru",
+          "startMs": 5984.8,
+          "endMs": 6163.4
+        },
+        {
+          "text": "lainnya",
+          "startMs": 6163.4,
+          "endMs": 6643.3
+        }
+      ],
+      "startMs": 69981.3
+    }
+  ]
+}

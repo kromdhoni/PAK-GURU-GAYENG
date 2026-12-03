@@ -1,0 +1,822 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+6%",
+  "totalDurationMs": 62647,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/netdev-hook.mp3",
+      "text": "Bentuknya sama-sama kotak dengan banyak kabel, tapi masih sering ketuker bedanya Hub, Switch, Router, dan Access Point? Yuk pahami pakai analogi super gampang!",
+      "durationMs": 9685,
+      "words": [
+        {
+          "text": "Bentuknya",
+          "startMs": 109,
+          "endMs": 475
+        },
+        {
+          "text": "sama-sama",
+          "startMs": 475,
+          "endMs": 888
+        },
+        {
+          "text": "kotak",
+          "startMs": 887,
+          "endMs": 1158
+        },
+        {
+          "text": "dengan",
+          "startMs": 1158,
+          "endMs": 1358
+        },
+        {
+          "text": "banyak",
+          "startMs": 1359,
+          "endMs": 1583
+        },
+        {
+          "text": "kabel",
+          "startMs": 1583,
+          "endMs": 2055
+        },
+        {
+          "text": "tapi",
+          "startMs": 2302,
+          "endMs": 2526
+        },
+        {
+          "text": "masih",
+          "startMs": 2526,
+          "endMs": 2750
+        },
+        {
+          "text": "sering",
+          "startMs": 2750,
+          "endMs": 2927
+        },
+        {
+          "text": "ketuker",
+          "startMs": 2927,
+          "endMs": 3222
+        },
+        {
+          "text": "bedanya",
+          "startMs": 3222,
+          "endMs": 3588
+        },
+        {
+          "text": "Hub",
+          "startMs": 3588,
+          "endMs": 3942
+        },
+        {
+          "text": "Switch",
+          "startMs": 4189,
+          "endMs": 4696
+        },
+        {
+          "text": "Router",
+          "startMs": 4873,
+          "endMs": 5368
+        },
+        {
+          "text": "dan",
+          "startMs": 5557,
+          "endMs": 5757
+        },
+        {
+          "text": "Access",
+          "startMs": 5758,
+          "endMs": 6053
+        },
+        {
+          "text": "Point",
+          "startMs": 6052,
+          "endMs": 6488
+        },
+        {
+          "text": "Yuk",
+          "startMs": 7277,
+          "endMs": 7489
+        },
+        {
+          "text": "pahami",
+          "startMs": 7490,
+          "endMs": 7844
+        },
+        {
+          "text": "pakai",
+          "startMs": 7843,
+          "endMs": 8067
+        },
+        {
+          "text": "analogi",
+          "startMs": 8067,
+          "endMs": 8444
+        },
+        {
+          "text": "super",
+          "startMs": 8445,
+          "endMs": 8657
+        },
+        {
+          "text": "gampang",
+          "startMs": 8657,
+          "endMs": 9235
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 9685
+    },
+    {
+      "id": "hub_switch",
+      "audioFile": "audio/netdev-hub_switch.mp3",
+      "text": "Pertama, Hub itu ibarat toa masjid. Kalau ada data masuk, dia teriak kirim ke semua komputer sekaligus, jadi gampang macet. Nah, kalau Switch itu kurir pintar, data langsung diantar tepat ke satu komputer tujuan saja!",
+      "durationMs": 13600,
+      "words": [
+        {
+          "text": "Pertama",
+          "startMs": 99,
+          "endMs": 748
+        },
+        {
+          "text": "Hub",
+          "startMs": 1007,
+          "endMs": 1196
+        },
+        {
+          "text": "itu",
+          "startMs": 1195,
+          "endMs": 1348
+        },
+        {
+          "text": "ibarat",
+          "startMs": 1349,
+          "endMs": 1667
+        },
+        {
+          "text": "toa",
+          "startMs": 1667,
+          "endMs": 1797
+        },
+        {
+          "text": "masjid",
+          "startMs": 1797,
+          "endMs": 2375
+        },
+        {
+          "text": "Kalau",
+          "startMs": 3162,
+          "endMs": 3398
+        },
+        {
+          "text": "ada",
+          "startMs": 3398,
+          "endMs": 3563
+        },
+        {
+          "text": "data",
+          "startMs": 3563,
+          "endMs": 3740
+        },
+        {
+          "text": "masuk",
+          "startMs": 3740,
+          "endMs": 4200
+        },
+        {
+          "text": "dia",
+          "startMs": 4447,
+          "endMs": 4624
+        },
+        {
+          "text": "teriak",
+          "startMs": 4624,
+          "endMs": 4860
+        },
+        {
+          "text": "kirim",
+          "startMs": 4860,
+          "endMs": 5084
+        },
+        {
+          "text": "ke",
+          "startMs": 5084,
+          "endMs": 5143
+        },
+        {
+          "text": "semua",
+          "startMs": 5143,
+          "endMs": 5426
+        },
+        {
+          "text": "komputer",
+          "startMs": 5426,
+          "endMs": 5744
+        },
+        {
+          "text": "sekaligus",
+          "startMs": 5744,
+          "endMs": 6393
+        },
+        {
+          "text": "jadi",
+          "startMs": 6605,
+          "endMs": 6900
+        },
+        {
+          "text": "gampang",
+          "startMs": 6900,
+          "endMs": 7171
+        },
+        {
+          "text": "macet",
+          "startMs": 7171,
+          "endMs": 7666
+        },
+        {
+          "text": "Nah",
+          "startMs": 8457,
+          "endMs": 8905
+        },
+        {
+          "text": "kalau",
+          "startMs": 9129,
+          "endMs": 9329
+        },
+        {
+          "text": "Switch",
+          "startMs": 9329,
+          "endMs": 9541
+        },
+        {
+          "text": "itu",
+          "startMs": 9542,
+          "endMs": 9731
+        },
+        {
+          "text": "kurir",
+          "startMs": 9730,
+          "endMs": 9907
+        },
+        {
+          "text": "pintar",
+          "startMs": 9907,
+          "endMs": 10426
+        },
+        {
+          "text": "data",
+          "startMs": 10662,
+          "endMs": 10898
+        },
+        {
+          "text": "langsung",
+          "startMs": 10898,
+          "endMs": 11181
+        },
+        {
+          "text": "diantar",
+          "startMs": 11181,
+          "endMs": 11464
+        },
+        {
+          "text": "tepat",
+          "startMs": 11464,
+          "endMs": 11712
+        },
+        {
+          "text": "ke",
+          "startMs": 11711,
+          "endMs": 11770
+        },
+        {
+          "text": "satu",
+          "startMs": 11770,
+          "endMs": 12006
+        },
+        {
+          "text": "komputer",
+          "startMs": 12006,
+          "endMs": 12336
+        },
+        {
+          "text": "tujuan",
+          "startMs": 12336,
+          "endMs": 12643
+        },
+        {
+          "text": "saja",
+          "startMs": 12643,
+          "endMs": 13150
+        }
+      ],
+      "globalStartMs": 9685,
+      "globalEndMs": 23285
+    },
+    {
+      "id": "router",
+      "audioFile": "audio/netdev-router.mp3",
+      "text": "Ketiga, Router itu ibarat GPS dan polisi lalu lintas. Tugasnya menghubungkan jaringan rumah atau sekolahmu ke internet, lalu mencarikan jalan paling cepat untuk paket data.",
+      "durationMs": 9979,
+      "words": [
+        {
+          "text": "Ketiga",
+          "startMs": 109,
+          "endMs": 699
+        },
+        {
+          "text": "Router",
+          "startMs": 982,
+          "endMs": 1218
+        },
+        {
+          "text": "itu",
+          "startMs": 1217,
+          "endMs": 1429
+        },
+        {
+          "text": "ibarat",
+          "startMs": 1430,
+          "endMs": 1713
+        },
+        {
+          "text": "GPS",
+          "startMs": 1713,
+          "endMs": 2220
+        },
+        {
+          "text": "dan",
+          "startMs": 2220,
+          "endMs": 2397
+        },
+        {
+          "text": "polisi",
+          "startMs": 2397,
+          "endMs": 2704
+        },
+        {
+          "text": "lalu",
+          "startMs": 2703,
+          "endMs": 2868
+        },
+        {
+          "text": "lintas",
+          "startMs": 2868,
+          "endMs": 3434
+        },
+        {
+          "text": "Tugasnya",
+          "startMs": 4234,
+          "endMs": 4647
+        },
+        {
+          "text": "menghubungkan",
+          "startMs": 4646,
+          "endMs": 5141
+        },
+        {
+          "text": "jaringan",
+          "startMs": 5142,
+          "endMs": 5449
+        },
+        {
+          "text": "rumah",
+          "startMs": 5448,
+          "endMs": 5743
+        },
+        {
+          "text": "atau",
+          "startMs": 5743,
+          "endMs": 5920
+        },
+        {
+          "text": "sekolahmu",
+          "startMs": 5920,
+          "endMs": 6345
+        },
+        {
+          "text": "ke",
+          "startMs": 6344,
+          "endMs": 6403
+        },
+        {
+          "text": "internet",
+          "startMs": 6403,
+          "endMs": 6922
+        },
+        {
+          "text": "lalu",
+          "startMs": 7217,
+          "endMs": 7429
+        },
+        {
+          "text": "mencarikan",
+          "startMs": 7429,
+          "endMs": 7854
+        },
+        {
+          "text": "jalan",
+          "startMs": 7854,
+          "endMs": 8102
+        },
+        {
+          "text": "paling",
+          "startMs": 8101,
+          "endMs": 8290
+        },
+        {
+          "text": "cepat",
+          "startMs": 8290,
+          "endMs": 8585
+        },
+        {
+          "text": "untuk",
+          "startMs": 8585,
+          "endMs": 8809
+        },
+        {
+          "text": "paket",
+          "startMs": 8809,
+          "endMs": 9045
+        },
+        {
+          "text": "data",
+          "startMs": 9045,
+          "endMs": 9529
+        }
+      ],
+      "globalStartMs": 23285,
+      "globalEndMs": 33264
+    },
+    {
+      "id": "ap",
+      "audioFile": "audio/netdev-ap.mp3",
+      "text": "Keempat, Access Point itu pemancar Wi-Fi. Dia mengubah internet dari kabel LAN menjadi sinyal tanpa kabel, supaya HP dan laptopmu bisa langsung konek!",
+      "durationMs": 8965,
+      "words": [
+        {
+          "text": "Keempat",
+          "startMs": 99,
+          "endMs": 700
+        },
+        {
+          "text": "Access",
+          "startMs": 959,
+          "endMs": 1277
+        },
+        {
+          "text": "Point",
+          "startMs": 1278,
+          "endMs": 1467
+        },
+        {
+          "text": "itu",
+          "startMs": 1466,
+          "endMs": 1690
+        },
+        {
+          "text": "pemancar",
+          "startMs": 1691,
+          "endMs": 2092
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 2092,
+          "endMs": 2682
+        },
+        {
+          "text": "Dia",
+          "startMs": 3479,
+          "endMs": 3656
+        },
+        {
+          "text": "mengubah",
+          "startMs": 3656,
+          "endMs": 3927
+        },
+        {
+          "text": "internet",
+          "startMs": 3927,
+          "endMs": 4293
+        },
+        {
+          "text": "dari",
+          "startMs": 4292,
+          "endMs": 4434
+        },
+        {
+          "text": "kabel",
+          "startMs": 4434,
+          "endMs": 4682
+        },
+        {
+          "text": "LAN",
+          "startMs": 4682,
+          "endMs": 4859
+        },
+        {
+          "text": "menjadi",
+          "startMs": 4858,
+          "endMs": 5129
+        },
+        {
+          "text": "sinyal",
+          "startMs": 5130,
+          "endMs": 5413
+        },
+        {
+          "text": "tanpa",
+          "startMs": 5413,
+          "endMs": 5649
+        },
+        {
+          "text": "kabel",
+          "startMs": 5649,
+          "endMs": 6144
+        },
+        {
+          "text": "supaya",
+          "startMs": 6368,
+          "endMs": 6722
+        },
+        {
+          "text": "HP",
+          "startMs": 6722,
+          "endMs": 7029
+        },
+        {
+          "text": "dan",
+          "startMs": 7028,
+          "endMs": 7181
+        },
+        {
+          "text": "laptopmu",
+          "startMs": 7182,
+          "endMs": 7595
+        },
+        {
+          "text": "bisa",
+          "startMs": 7594,
+          "endMs": 7806
+        },
+        {
+          "text": "langsung",
+          "startMs": 7807,
+          "endMs": 8090
+        },
+        {
+          "text": "konek",
+          "startMs": 8090,
+          "endMs": 8515
+        }
+      ],
+      "globalStartMs": 33264,
+      "globalEndMs": 42229
+    },
+    {
+      "id": "quiz",
+      "audioFile": "audio/netdev-quiz.mp3",
+      "text": "Sekarang tebak cepat dalam tiga detik! Alat mana yang bikin HP kamu bisa konek ke Wi-Fi tanpa kabel? Tiga, dua, satu... Jawabannya C, Access Point!",
+      "durationMs": 11796,
+      "words": [
+        {
+          "text": "Sekarang",
+          "startMs": 99,
+          "endMs": 500
+        },
+        {
+          "text": "tebak",
+          "startMs": 500,
+          "endMs": 724
+        },
+        {
+          "text": "cepat",
+          "startMs": 724,
+          "endMs": 1031
+        },
+        {
+          "text": "dalam",
+          "startMs": 1030,
+          "endMs": 1242
+        },
+        {
+          "text": "tiga",
+          "startMs": 1242,
+          "endMs": 1466
+        },
+        {
+          "text": "detik",
+          "startMs": 1466,
+          "endMs": 1926
+        },
+        {
+          "text": "Alat",
+          "startMs": 2714,
+          "endMs": 2962
+        },
+        {
+          "text": "mana",
+          "startMs": 2961,
+          "endMs": 3173
+        },
+        {
+          "text": "yang",
+          "startMs": 3174,
+          "endMs": 3304
+        },
+        {
+          "text": "bikin",
+          "startMs": 3303,
+          "endMs": 3503
+        },
+        {
+          "text": "HP",
+          "startMs": 3504,
+          "endMs": 3811
+        },
+        {
+          "text": "kamu",
+          "startMs": 3810,
+          "endMs": 4010
+        },
+        {
+          "text": "bisa",
+          "startMs": 4011,
+          "endMs": 4211
+        },
+        {
+          "text": "konek",
+          "startMs": 4211,
+          "endMs": 4459
+        },
+        {
+          "text": "ke",
+          "startMs": 4459,
+          "endMs": 4518
+        },
+        {
+          "text": "Wi-Fi",
+          "startMs": 4518,
+          "endMs": 4848
+        },
+        {
+          "text": "tanpa",
+          "startMs": 4848,
+          "endMs": 5060
+        },
+        {
+          "text": "kabel",
+          "startMs": 5060,
+          "endMs": 5520
+        },
+        {
+          "text": "Tiga",
+          "startMs": 6310,
+          "endMs": 6888
+        },
+        {
+          "text": "dua",
+          "startMs": 7112,
+          "endMs": 7678
+        },
+        {
+          "text": "satu",
+          "startMs": 7879,
+          "endMs": 8480
+        },
+        {
+          "text": "Jawabannya",
+          "startMs": 9270,
+          "endMs": 9871
+        },
+        {
+          "text": "C",
+          "startMs": 9872,
+          "endMs": 10249
+        },
+        {
+          "text": "Access",
+          "startMs": 10473,
+          "endMs": 10839
+        },
+        {
+          "text": "Point",
+          "startMs": 10839,
+          "endMs": 11346
+        }
+      ],
+      "globalStartMs": 42229,
+      "globalEndMs": 54025
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/netdev-cta.mp3",
+      "text": "Benar nggak tebakanmu? Tulis di komentar ya! Follow Pak Guru Gayeng untuk belajar jaringan dan teknologi dengan cara yang seru!",
+      "durationMs": 8022,
+      "words": [
+        {
+          "text": "Benar",
+          "startMs": 100,
+          "endMs": 454
+        },
+        {
+          "text": "nggak",
+          "startMs": 454,
+          "endMs": 619
+        },
+        {
+          "text": "tebakanmu",
+          "startMs": 619,
+          "endMs": 1291
+        },
+        {
+          "text": "Tulis",
+          "startMs": 2078,
+          "endMs": 2420
+        },
+        {
+          "text": "di",
+          "startMs": 2420,
+          "endMs": 2503
+        },
+        {
+          "text": "komentar",
+          "startMs": 2502,
+          "endMs": 2915
+        },
+        {
+          "text": "ya",
+          "startMs": 2915,
+          "endMs": 3257
+        },
+        {
+          "text": "Follow",
+          "startMs": 4046,
+          "endMs": 4412
+        },
+        {
+          "text": "Pak",
+          "startMs": 4412,
+          "endMs": 4554
+        },
+        {
+          "text": "Guru",
+          "startMs": 4553,
+          "endMs": 4730
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 4730,
+          "endMs": 5060
+        },
+        {
+          "text": "untuk",
+          "startMs": 5060,
+          "endMs": 5225
+        },
+        {
+          "text": "belajar",
+          "startMs": 5225,
+          "endMs": 5543
+        },
+        {
+          "text": "jaringan",
+          "startMs": 5544,
+          "endMs": 5969
+        },
+        {
+          "text": "dan",
+          "startMs": 5968,
+          "endMs": 6121
+        },
+        {
+          "text": "teknologi",
+          "startMs": 6122,
+          "endMs": 6629
+        },
+        {
+          "text": "dengan",
+          "startMs": 6629,
+          "endMs": 6853
+        },
+        {
+          "text": "cara",
+          "startMs": 6853,
+          "endMs": 7030
+        },
+        {
+          "text": "yang",
+          "startMs": 7030,
+          "endMs": 7160
+        },
+        {
+          "text": "seru",
+          "startMs": 7159,
+          "endMs": 7572
+        }
+      ],
+      "globalStartMs": 54025,
+      "globalEndMs": 62047
+    }
+  ]
+}

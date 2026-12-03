@@ -1,0 +1,603 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 34840,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/cloud3d-hook.mp3",
+      "text": "Sering simpan foto di Google Drive atau iCloud, tapi kamu tahu nggak, Cloud Computing itu sebenarnya bukan di awan langit lho!",
+      "durationMs": 5902,
+      "words": [
+        {
+          "text": "Sering",
+          "startMs": 106,
+          "endMs": 318
+        },
+        {
+          "text": "simpan",
+          "startMs": 318,
+          "endMs": 575
+        },
+        {
+          "text": "foto",
+          "startMs": 575,
+          "endMs": 809
+        },
+        {
+          "text": "di",
+          "startMs": 809,
+          "endMs": 887
+        },
+        {
+          "text": "Google",
+          "startMs": 887,
+          "endMs": 1133
+        },
+        {
+          "text": "Drive",
+          "startMs": 1133,
+          "endMs": 1401
+        },
+        {
+          "text": "atau",
+          "startMs": 1400,
+          "endMs": 1623
+        },
+        {
+          "text": "iCloud",
+          "startMs": 1624,
+          "endMs": 2082
+        },
+        {
+          "text": "tapi",
+          "startMs": 2304,
+          "endMs": 2516
+        },
+        {
+          "text": "kamu",
+          "startMs": 2516,
+          "endMs": 2672
+        },
+        {
+          "text": "tahu",
+          "startMs": 2673,
+          "endMs": 2852
+        },
+        {
+          "text": "nggak",
+          "startMs": 2851,
+          "endMs": 3186
+        },
+        {
+          "text": "Cloud",
+          "startMs": 3421,
+          "endMs": 3611
+        },
+        {
+          "text": "Computing",
+          "startMs": 3610,
+          "endMs": 3911
+        },
+        {
+          "text": "itu",
+          "startMs": 3912,
+          "endMs": 4102
+        },
+        {
+          "text": "sebenarnya",
+          "startMs": 4101,
+          "endMs": 4492
+        },
+        {
+          "text": "bukan",
+          "startMs": 4492,
+          "endMs": 4715
+        },
+        {
+          "text": "di",
+          "startMs": 4715,
+          "endMs": 4771
+        },
+        {
+          "text": "awan",
+          "startMs": 4771,
+          "endMs": 4938
+        },
+        {
+          "text": "langit",
+          "startMs": 4938,
+          "endMs": 5161
+        },
+        {
+          "text": "lho",
+          "startMs": 5162,
+          "endMs": 5452
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 5902
+    },
+    {
+      "id": "reveal",
+      "audioFile": "audio/cloud3d-reveal.mp3",
+      "text": "Di balik simbol awan itu, aslinya adalah ribuan rak server komputer raksasa di gedung Data Center yang menyala dua puluh empat jam non-stop!",
+      "durationMs": 6460,
+      "words": [
+        {
+          "text": "Di",
+          "startMs": 106,
+          "endMs": 218
+        },
+        {
+          "text": "balik",
+          "startMs": 217,
+          "endMs": 407
+        },
+        {
+          "text": "simbol",
+          "startMs": 407,
+          "endMs": 653
+        },
+        {
+          "text": "awan",
+          "startMs": 653,
+          "endMs": 820
+        },
+        {
+          "text": "itu",
+          "startMs": 820,
+          "endMs": 1244
+        },
+        {
+          "text": "aslinya",
+          "startMs": 1557,
+          "endMs": 1925
+        },
+        {
+          "text": "adalah",
+          "startMs": 1925,
+          "endMs": 2159
+        },
+        {
+          "text": "ribuan",
+          "startMs": 2159,
+          "endMs": 2427
+        },
+        {
+          "text": "rak",
+          "startMs": 2427,
+          "endMs": 2572
+        },
+        {
+          "text": "server",
+          "startMs": 2572,
+          "endMs": 2873
+        },
+        {
+          "text": "komputer",
+          "startMs": 2874,
+          "endMs": 3186
+        },
+        {
+          "text": "raksasa",
+          "startMs": 3186,
+          "endMs": 3621
+        },
+        {
+          "text": "di",
+          "startMs": 3621,
+          "endMs": 3710
+        },
+        {
+          "text": "gedung",
+          "startMs": 3711,
+          "endMs": 3912
+        },
+        {
+          "text": "Data",
+          "startMs": 3912,
+          "endMs": 4079
+        },
+        {
+          "text": "Center",
+          "startMs": 4079,
+          "endMs": 4403
+        },
+        {
+          "text": "yang",
+          "startMs": 4403,
+          "endMs": 4537
+        },
+        {
+          "text": "menyala",
+          "startMs": 4537,
+          "endMs": 4816
+        },
+        {
+          "text": "dua",
+          "startMs": 4816,
+          "endMs": 4983
+        },
+        {
+          "text": "puluh",
+          "startMs": 4983,
+          "endMs": 5128
+        },
+        {
+          "text": "empat",
+          "startMs": 5128,
+          "endMs": 5318
+        },
+        {
+          "text": "jam",
+          "startMs": 5318,
+          "endMs": 5474
+        },
+        {
+          "text": "non-stop",
+          "startMs": 5474,
+          "endMs": 6010
+        }
+      ],
+      "globalStartMs": 5902,
+      "globalEndMs": 12362
+    },
+    {
+      "id": "how",
+      "audioFile": "audio/cloud3d-how.mp3",
+      "text": "Saat kamu upload foto atau dokumen, datamu langsung meluncur lewat internet dan disimpan aman di dalam rak server raksasa tersebut.",
+      "durationMs": 6215,
+      "words": [
+        {
+          "text": "Saat",
+          "startMs": 106,
+          "endMs": 340
+        },
+        {
+          "text": "kamu",
+          "startMs": 340,
+          "endMs": 519
+        },
+        {
+          "text": "upload",
+          "startMs": 519,
+          "endMs": 776
+        },
+        {
+          "text": "foto",
+          "startMs": 775,
+          "endMs": 1043
+        },
+        {
+          "text": "atau",
+          "startMs": 1043,
+          "endMs": 1199
+        },
+        {
+          "text": "dokumen",
+          "startMs": 1200,
+          "endMs": 1713
+        },
+        {
+          "text": "datamu",
+          "startMs": 1981,
+          "endMs": 2316
+        },
+        {
+          "text": "langsung",
+          "startMs": 2316,
+          "endMs": 2573
+        },
+        {
+          "text": "meluncur",
+          "startMs": 2572,
+          "endMs": 2884
+        },
+        {
+          "text": "lewat",
+          "startMs": 2885,
+          "endMs": 3097
+        },
+        {
+          "text": "internet",
+          "startMs": 3097,
+          "endMs": 3476
+        },
+        {
+          "text": "dan",
+          "startMs": 3476,
+          "endMs": 3599
+        },
+        {
+          "text": "disimpan",
+          "startMs": 3599,
+          "endMs": 3900
+        },
+        {
+          "text": "aman",
+          "startMs": 3900,
+          "endMs": 4179
+        },
+        {
+          "text": "di",
+          "startMs": 4179,
+          "endMs": 4246
+        },
+        {
+          "text": "dalam",
+          "startMs": 4246,
+          "endMs": 4469
+        },
+        {
+          "text": "rak",
+          "startMs": 4470,
+          "endMs": 4604
+        },
+        {
+          "text": "server",
+          "startMs": 4604,
+          "endMs": 4894
+        },
+        {
+          "text": "raksasa",
+          "startMs": 4894,
+          "endMs": 5240
+        },
+        {
+          "text": "tersebut",
+          "startMs": 5240,
+          "endMs": 5765
+        }
+      ],
+      "globalStartMs": 12362,
+      "globalEndMs": 18577
+    },
+    {
+      "id": "benefits",
+      "audioFile": "audio/cloud3d-benefits.mp3",
+      "text": "Kerennya, datamu bisa dibuka dari HP atau laptop mana saja, memori HP tetap lega, dan kalau HP rusak atau hilang, file pentingmu tetap aman!",
+      "durationMs": 8056,
+      "words": [
+        {
+          "text": "Kerennya",
+          "startMs": 106,
+          "endMs": 664
+        },
+        {
+          "text": "datamu",
+          "startMs": 921,
+          "endMs": 1256
+        },
+        {
+          "text": "bisa",
+          "startMs": 1255,
+          "endMs": 1434
+        },
+        {
+          "text": "dibuka",
+          "startMs": 1434,
+          "endMs": 1713
+        },
+        {
+          "text": "dari",
+          "startMs": 1713,
+          "endMs": 1847
+        },
+        {
+          "text": "HP",
+          "startMs": 1847,
+          "endMs": 2104
+        },
+        {
+          "text": "atau",
+          "startMs": 2104,
+          "endMs": 2283
+        },
+        {
+          "text": "laptop",
+          "startMs": 2282,
+          "endMs": 2550
+        },
+        {
+          "text": "mana",
+          "startMs": 2550,
+          "endMs": 2706
+        },
+        {
+          "text": "saja",
+          "startMs": 2706,
+          "endMs": 3219
+        },
+        {
+          "text": "memori",
+          "startMs": 3465,
+          "endMs": 3744
+        },
+        {
+          "text": "HP",
+          "startMs": 3744,
+          "endMs": 3967
+        },
+        {
+          "text": "tetap",
+          "startMs": 3967,
+          "endMs": 4190
+        },
+        {
+          "text": "lega",
+          "startMs": 4191,
+          "endMs": 4615
+        },
+        {
+          "text": "dan",
+          "startMs": 4860,
+          "endMs": 5061
+        },
+        {
+          "text": "kalau",
+          "startMs": 5061,
+          "endMs": 5240
+        },
+        {
+          "text": "HP",
+          "startMs": 5240,
+          "endMs": 5419
+        },
+        {
+          "text": "rusak",
+          "startMs": 5418,
+          "endMs": 5652
+        },
+        {
+          "text": "atau",
+          "startMs": 5653,
+          "endMs": 5809
+        },
+        {
+          "text": "hilang",
+          "startMs": 5809,
+          "endMs": 6233
+        },
+        {
+          "text": "file",
+          "startMs": 6445,
+          "endMs": 6691
+        },
+        {
+          "text": "pentingmu",
+          "startMs": 6691,
+          "endMs": 7015
+        },
+        {
+          "text": "tetap",
+          "startMs": 7014,
+          "endMs": 7204
+        },
+        {
+          "text": "aman",
+          "startMs": 7204,
+          "endMs": 7606
+        }
+      ],
+      "globalStartMs": 18577,
+      "globalEndMs": 26633
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/cloud3d-cta.mp3",
+      "text": "Nah, sekarang sudah kebayang kan bentuk asli Cloud Computing? Follow Pak Guru Gayeng untuk belajar teknologi dengan animasi 3D seru lainnya!",
+      "durationMs": 7607,
+      "words": [
+        {
+          "text": "Nah",
+          "startMs": 97,
+          "endMs": 521
+        },
+        {
+          "text": "sekarang",
+          "startMs": 734,
+          "endMs": 1058
+        },
+        {
+          "text": "sudah",
+          "startMs": 1057,
+          "endMs": 1247
+        },
+        {
+          "text": "kebayang",
+          "startMs": 1247,
+          "endMs": 1604
+        },
+        {
+          "text": "kan",
+          "startMs": 1604,
+          "endMs": 1727
+        },
+        {
+          "text": "bentuk",
+          "startMs": 1727,
+          "endMs": 1928
+        },
+        {
+          "text": "asli",
+          "startMs": 1928,
+          "endMs": 2151
+        },
+        {
+          "text": "Cloud",
+          "startMs": 2151,
+          "endMs": 2352
+        },
+        {
+          "text": "Computing",
+          "startMs": 2352,
+          "endMs": 2921
+        },
+        {
+          "text": "Follow",
+          "startMs": 3663,
+          "endMs": 4009
+        },
+        {
+          "text": "Pak",
+          "startMs": 4009,
+          "endMs": 4143
+        },
+        {
+          "text": "Guru",
+          "startMs": 4143,
+          "endMs": 4310
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 4311,
+          "endMs": 4623
+        },
+        {
+          "text": "untuk",
+          "startMs": 4623,
+          "endMs": 4790
+        },
+        {
+          "text": "belajar",
+          "startMs": 4791,
+          "endMs": 5092
+        },
+        {
+          "text": "teknologi",
+          "startMs": 5092,
+          "endMs": 5605
+        },
+        {
+          "text": "dengan",
+          "startMs": 5605,
+          "endMs": 5806
+        },
+        {
+          "text": "animasi",
+          "startMs": 5806,
+          "endMs": 6141
+        },
+        {
+          "text": "3D",
+          "startMs": 6141,
+          "endMs": 6509
+        },
+        {
+          "text": "seru",
+          "startMs": 6509,
+          "endMs": 6688
+        },
+        {
+          "text": "lainnya",
+          "startMs": 6688,
+          "endMs": 7157
+        }
+      ],
+      "globalStartMs": 26633,
+      "globalEndMs": 34240
+    }
+  ]
+}

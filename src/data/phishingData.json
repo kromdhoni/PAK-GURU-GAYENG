@@ -1,0 +1,828 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 54493,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/phishing-hook.mp3",
+      "text": "Hati-hati! Satu klik di link palsu bisa bikin akun WhatsApp atau M-Banking kamu langsung bobol! Ini tiga cara cepat membedakan link asli dan link penipu.",
+      "durationMs": 8723,
+      "words": [
+        {
+          "text": "Hati-hati",
+          "startMs": 100,
+          "endMs": 915
+        },
+        {
+          "text": "Satu",
+          "startMs": 1654,
+          "endMs": 1955
+        },
+        {
+          "text": "klik",
+          "startMs": 1956,
+          "endMs": 2146
+        },
+        {
+          "text": "di",
+          "startMs": 2146,
+          "endMs": 2224
+        },
+        {
+          "text": "link",
+          "startMs": 2224,
+          "endMs": 2347
+        },
+        {
+          "text": "palsu",
+          "startMs": 2346,
+          "endMs": 2647
+        },
+        {
+          "text": "bisa",
+          "startMs": 2648,
+          "endMs": 2838
+        },
+        {
+          "text": "bikin",
+          "startMs": 2838,
+          "endMs": 3017
+        },
+        {
+          "text": "akun",
+          "startMs": 3016,
+          "endMs": 3183
+        },
+        {
+          "text": "WhatsApp",
+          "startMs": 3184,
+          "endMs": 3519
+        },
+        {
+          "text": "atau",
+          "startMs": 3518,
+          "endMs": 3719
+        },
+        {
+          "text": "M-Banking",
+          "startMs": 3719,
+          "endMs": 4065
+        },
+        {
+          "text": "kamu",
+          "startMs": 4065,
+          "endMs": 4255
+        },
+        {
+          "text": "langsung",
+          "startMs": 4255,
+          "endMs": 4512
+        },
+        {
+          "text": "bobol",
+          "startMs": 4512,
+          "endMs": 4992
+        },
+        {
+          "text": "Ini",
+          "startMs": 5739,
+          "endMs": 5951
+        },
+        {
+          "text": "tiga",
+          "startMs": 5951,
+          "endMs": 6152
+        },
+        {
+          "text": "cara",
+          "startMs": 6152,
+          "endMs": 6319
+        },
+        {
+          "text": "cepat",
+          "startMs": 6320,
+          "endMs": 6599
+        },
+        {
+          "text": "membedakan",
+          "startMs": 6599,
+          "endMs": 6990
+        },
+        {
+          "text": "link",
+          "startMs": 6989,
+          "endMs": 7134
+        },
+        {
+          "text": "asli",
+          "startMs": 7134,
+          "endMs": 7446
+        },
+        {
+          "text": "dan",
+          "startMs": 7447,
+          "endMs": 7626
+        },
+        {
+          "text": "link",
+          "startMs": 7625,
+          "endMs": 7770
+        },
+        {
+          "text": "penipu",
+          "startMs": 7771,
+          "endMs": 8273
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 8723
+    },
+    {
+      "id": "check1",
+      "audioFile": "audio/phishing-check1.mp3",
+      "text": "Pertama, cek ejaan alamat websitenya dengan teliti! Penipu sering memakai huruf mirip angka atau akhiran aneh seperti titik X Y Z dan tambahan kata promo.",
+      "durationMs": 8544,
+      "words": [
+        {
+          "text": "Pertama",
+          "startMs": 97,
+          "endMs": 711
+        },
+        {
+          "text": "cek",
+          "startMs": 979,
+          "endMs": 1146
+        },
+        {
+          "text": "ejaan",
+          "startMs": 1146,
+          "endMs": 1414
+        },
+        {
+          "text": "alamat",
+          "startMs": 1414,
+          "endMs": 1671
+        },
+        {
+          "text": "websitenya",
+          "startMs": 1671,
+          "endMs": 2173
+        },
+        {
+          "text": "dengan",
+          "startMs": 2173,
+          "endMs": 2363
+        },
+        {
+          "text": "teliti",
+          "startMs": 2363,
+          "endMs": 2832
+        },
+        {
+          "text": "Penipu",
+          "startMs": 3574,
+          "endMs": 3909
+        },
+        {
+          "text": "sering",
+          "startMs": 3909,
+          "endMs": 4110
+        },
+        {
+          "text": "memakai",
+          "startMs": 4110,
+          "endMs": 4389
+        },
+        {
+          "text": "huruf",
+          "startMs": 4389,
+          "endMs": 4612
+        },
+        {
+          "text": "mirip",
+          "startMs": 4612,
+          "endMs": 4802
+        },
+        {
+          "text": "angka",
+          "startMs": 4802,
+          "endMs": 5070
+        },
+        {
+          "text": "atau",
+          "startMs": 5070,
+          "endMs": 5249
+        },
+        {
+          "text": "akhiran",
+          "startMs": 5248,
+          "endMs": 5505
+        },
+        {
+          "text": "aneh",
+          "startMs": 5505,
+          "endMs": 5773
+        },
+        {
+          "text": "seperti",
+          "startMs": 5773,
+          "endMs": 6063
+        },
+        {
+          "text": "titik",
+          "startMs": 6063,
+          "endMs": 6331
+        },
+        {
+          "text": "X",
+          "startMs": 6331,
+          "endMs": 6554
+        },
+        {
+          "text": "Y",
+          "startMs": 6554,
+          "endMs": 6654
+        },
+        {
+          "text": "Z",
+          "startMs": 6654,
+          "endMs": 6900
+        },
+        {
+          "text": "dan",
+          "startMs": 6900,
+          "endMs": 7079
+        },
+        {
+          "text": "tambahan",
+          "startMs": 7079,
+          "endMs": 7458
+        },
+        {
+          "text": "kata",
+          "startMs": 7458,
+          "endMs": 7648
+        },
+        {
+          "text": "promo",
+          "startMs": 7648,
+          "endMs": 8094
+        }
+      ],
+      "globalStartMs": 8723,
+      "globalEndMs": 17267
+    },
+    {
+      "id": "check2",
+      "audioFile": "audio/phishing-check2.mp3",
+      "text": "Kedua, waspada kalau link langsung menyuruh download file titik A P K, atau meminta PIN dan kode O T P. Pihak resmi tidak pernah meminta kode rahasia lewat link.",
+      "durationMs": 9281,
+      "words": [
+        {
+          "text": "Kedua",
+          "startMs": 106,
+          "endMs": 608
+        },
+        {
+          "text": "waspada",
+          "startMs": 842,
+          "endMs": 1244
+        },
+        {
+          "text": "kalau",
+          "startMs": 1244,
+          "endMs": 1423
+        },
+        {
+          "text": "link",
+          "startMs": 1423,
+          "endMs": 1590
+        },
+        {
+          "text": "langsung",
+          "startMs": 1590,
+          "endMs": 1869
+        },
+        {
+          "text": "menyuruh",
+          "startMs": 1869,
+          "endMs": 2148
+        },
+        {
+          "text": "download",
+          "startMs": 2148,
+          "endMs": 2505
+        },
+        {
+          "text": "file",
+          "startMs": 2505,
+          "endMs": 2728
+        },
+        {
+          "text": "titik",
+          "startMs": 2729,
+          "endMs": 2986
+        },
+        {
+          "text": "A",
+          "startMs": 2985,
+          "endMs": 3097
+        },
+        {
+          "text": "P",
+          "startMs": 3097,
+          "endMs": 3242
+        },
+        {
+          "text": "K",
+          "startMs": 3242,
+          "endMs": 3577
+        },
+        {
+          "text": "atau",
+          "startMs": 3811,
+          "endMs": 4034
+        },
+        {
+          "text": "meminta",
+          "startMs": 4034,
+          "endMs": 4324
+        },
+        {
+          "text": "PIN",
+          "startMs": 4325,
+          "endMs": 4537
+        },
+        {
+          "text": "dan",
+          "startMs": 4537,
+          "endMs": 4693
+        },
+        {
+          "text": "kode",
+          "startMs": 4693,
+          "endMs": 4961
+        },
+        {
+          "text": "O",
+          "startMs": 4961,
+          "endMs": 5128
+        },
+        {
+          "text": "T",
+          "startMs": 5128,
+          "endMs": 5307
+        },
+        {
+          "text": "P",
+          "startMs": 5307,
+          "endMs": 5642
+        },
+        {
+          "text": "Pihak",
+          "startMs": 6387,
+          "endMs": 6666
+        },
+        {
+          "text": "resmi",
+          "startMs": 6666,
+          "endMs": 6934
+        },
+        {
+          "text": "tidak",
+          "startMs": 6934,
+          "endMs": 7124
+        },
+        {
+          "text": "pernah",
+          "startMs": 7123,
+          "endMs": 7380
+        },
+        {
+          "text": "meminta",
+          "startMs": 7380,
+          "endMs": 7659
+        },
+        {
+          "text": "kode",
+          "startMs": 7659,
+          "endMs": 7838
+        },
+        {
+          "text": "rahasia",
+          "startMs": 7838,
+          "endMs": 8240
+        },
+        {
+          "text": "lewat",
+          "startMs": 8239,
+          "endMs": 8485
+        },
+        {
+          "text": "link",
+          "startMs": 8485,
+          "endMs": 8831
+        }
+      ],
+      "globalStartMs": 17267,
+      "globalEndMs": 26548
+    },
+    {
+      "id": "check3",
+      "audioFile": "audio/phishing-check3.mp3",
+      "text": "Ketiga, tahan linknya sebentar untuk melihat alamat aslinya, atau lebih aman langsung buka aplikasi resmi dan ketik sendiri alamat website di browser.",
+      "durationMs": 7364,
+      "words": [
+        {
+          "text": "Ketiga",
+          "startMs": 106,
+          "endMs": 664
+        },
+        {
+          "text": "tahan",
+          "startMs": 932,
+          "endMs": 1144
+        },
+        {
+          "text": "linknya",
+          "startMs": 1144,
+          "endMs": 1334
+        },
+        {
+          "text": "sebentar",
+          "startMs": 1334,
+          "endMs": 1702
+        },
+        {
+          "text": "untuk",
+          "startMs": 1702,
+          "endMs": 1869
+        },
+        {
+          "text": "melihat",
+          "startMs": 1869,
+          "endMs": 2115
+        },
+        {
+          "text": "alamat",
+          "startMs": 2115,
+          "endMs": 2372
+        },
+        {
+          "text": "aslinya",
+          "startMs": 2371,
+          "endMs": 2963
+        },
+        {
+          "text": "atau",
+          "startMs": 3220,
+          "endMs": 3432
+        },
+        {
+          "text": "lebih",
+          "startMs": 3432,
+          "endMs": 3599
+        },
+        {
+          "text": "aman",
+          "startMs": 3599,
+          "endMs": 3778
+        },
+        {
+          "text": "langsung",
+          "startMs": 3778,
+          "endMs": 4090
+        },
+        {
+          "text": "buka",
+          "startMs": 4090,
+          "endMs": 4235
+        },
+        {
+          "text": "aplikasi",
+          "startMs": 4235,
+          "endMs": 4603
+        },
+        {
+          "text": "resmi",
+          "startMs": 4604,
+          "endMs": 4916
+        },
+        {
+          "text": "dan",
+          "startMs": 4916,
+          "endMs": 5083
+        },
+        {
+          "text": "ketik",
+          "startMs": 5084,
+          "endMs": 5274
+        },
+        {
+          "text": "sendiri",
+          "startMs": 5273,
+          "endMs": 5585
+        },
+        {
+          "text": "alamat",
+          "startMs": 5586,
+          "endMs": 5854
+        },
+        {
+          "text": "website",
+          "startMs": 5854,
+          "endMs": 6245
+        },
+        {
+          "text": "di",
+          "startMs": 6244,
+          "endMs": 6322
+        },
+        {
+          "text": "browser",
+          "startMs": 6322,
+          "endMs": 6914
+        }
+      ],
+      "globalStartMs": 26548,
+      "globalEndMs": 33912
+    },
+    {
+      "id": "quiz",
+      "audioFile": "audio/phishing-quiz.mp3",
+      "text": "Tes cepat tiga detik! Mana link yang aman: A, hadiah gratis bca titik X Y Z, atau B, bca titik co titik id? Tiga, dua, satu... Betul, jawabannya B!",
+      "durationMs": 13334,
+      "words": [
+        {
+          "text": "Tes",
+          "startMs": 97,
+          "endMs": 309
+        },
+        {
+          "text": "cepat",
+          "startMs": 309,
+          "endMs": 555
+        },
+        {
+          "text": "tiga",
+          "startMs": 555,
+          "endMs": 756
+        },
+        {
+          "text": "detik",
+          "startMs": 756,
+          "endMs": 1202
+        },
+        {
+          "text": "Mana",
+          "startMs": 1953,
+          "endMs": 2154
+        },
+        {
+          "text": "link",
+          "startMs": 2154,
+          "endMs": 2321
+        },
+        {
+          "text": "yang",
+          "startMs": 2321,
+          "endMs": 2421
+        },
+        {
+          "text": "aman",
+          "startMs": 2422,
+          "endMs": 2846
+        },
+        {
+          "text": "A",
+          "startMs": 3069,
+          "endMs": 3460
+        },
+        {
+          "text": "hadiah",
+          "startMs": 3661,
+          "endMs": 3962
+        },
+        {
+          "text": "gratis",
+          "startMs": 3962,
+          "endMs": 4274
+        },
+        {
+          "text": "bca",
+          "startMs": 4275,
+          "endMs": 4554
+        },
+        {
+          "text": "titik",
+          "startMs": 4554,
+          "endMs": 4811
+        },
+        {
+          "text": "X",
+          "startMs": 4810,
+          "endMs": 5011
+        },
+        {
+          "text": "Y",
+          "startMs": 5011,
+          "endMs": 5111
+        },
+        {
+          "text": "Z",
+          "startMs": 5112,
+          "endMs": 5413
+        },
+        {
+          "text": "atau",
+          "startMs": 5614,
+          "endMs": 5871
+        },
+        {
+          "text": "B",
+          "startMs": 5871,
+          "endMs": 6228
+        },
+        {
+          "text": "bca",
+          "startMs": 6429,
+          "endMs": 6753
+        },
+        {
+          "text": "titik",
+          "startMs": 6752,
+          "endMs": 6986
+        },
+        {
+          "text": "co",
+          "startMs": 6987,
+          "endMs": 7065
+        },
+        {
+          "text": "titik",
+          "startMs": 7065,
+          "endMs": 7277
+        },
+        {
+          "text": "id",
+          "startMs": 7277,
+          "endMs": 7712
+        },
+        {
+          "text": "Tiga",
+          "startMs": 8462,
+          "endMs": 9009
+        },
+        {
+          "text": "dua",
+          "startMs": 9221,
+          "endMs": 9746
+        },
+        {
+          "text": "satu",
+          "startMs": 9925,
+          "endMs": 10494
+        },
+        {
+          "text": "Betul",
+          "startMs": 11243,
+          "endMs": 11745
+        },
+        {
+          "text": "jawabannya",
+          "startMs": 11979,
+          "endMs": 12548
+        },
+        {
+          "text": "B",
+          "startMs": 12549,
+          "endMs": 12884
+        }
+      ],
+      "globalStartMs": 33912,
+      "globalEndMs": 47246
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/phishing-cta.mp3",
+      "text": "Bagikan video ini ke orang tua dan temanmu biar nggak ada yang ketipu! Follow Pak Guru Gayeng untuk tips keamanan digital lainnya!",
+      "durationMs": 6647,
+      "words": [
+        {
+          "text": "Bagikan",
+          "startMs": 97,
+          "endMs": 476
+        },
+        {
+          "text": "video",
+          "startMs": 477,
+          "endMs": 700
+        },
+        {
+          "text": "ini",
+          "startMs": 700,
+          "endMs": 901
+        },
+        {
+          "text": "ke",
+          "startMs": 901,
+          "endMs": 968
+        },
+        {
+          "text": "orang",
+          "startMs": 968,
+          "endMs": 1158
+        },
+        {
+          "text": "tua",
+          "startMs": 1158,
+          "endMs": 1392
+        },
+        {
+          "text": "dan",
+          "startMs": 1392,
+          "endMs": 1537
+        },
+        {
+          "text": "temanmu",
+          "startMs": 1537,
+          "endMs": 1872
+        },
+        {
+          "text": "biar",
+          "startMs": 1872,
+          "endMs": 2084
+        },
+        {
+          "text": "nggak",
+          "startMs": 2084,
+          "endMs": 2196
+        },
+        {
+          "text": "ada",
+          "startMs": 2196,
+          "endMs": 2341
+        },
+        {
+          "text": "yang",
+          "startMs": 2341,
+          "endMs": 2453
+        },
+        {
+          "text": "ketipu",
+          "startMs": 2452,
+          "endMs": 2943
+        },
+        {
+          "text": "Follow",
+          "startMs": 3686,
+          "endMs": 4032
+        },
+        {
+          "text": "Pak",
+          "startMs": 4032,
+          "endMs": 4166
+        },
+        {
+          "text": "Guru",
+          "startMs": 4166,
+          "endMs": 4322
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 4322,
+          "endMs": 4646
+        },
+        {
+          "text": "untuk",
+          "startMs": 4646,
+          "endMs": 4847
+        },
+        {
+          "text": "tips",
+          "startMs": 4846,
+          "endMs": 5036
+        },
+        {
+          "text": "keamanan",
+          "startMs": 5036,
+          "endMs": 5404
+        },
+        {
+          "text": "digital",
+          "startMs": 5404,
+          "endMs": 5728
+        },
+        {
+          "text": "lainnya",
+          "startMs": 5728,
+          "endMs": 6197
+        }
+      ],
+      "globalStartMs": 47246,
+      "globalEndMs": 53893
+    }
+  ]
+}

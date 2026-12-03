@@ -1,0 +1,878 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 72351,
+  "scenes": [
+    {
+      "id": "hook",
+      "audioFile": "audio/straight-hook.mp3",
+      "text": "Masih sering ketuker urutan warna pas praktik merakit kabel LAN Straight? Sini, Pak Guru Gayeng ajarkan cara gampangnya dalam satu menit!",
+      "durationMs": 7250,
+      "words": [
+        {
+          "text": "Masih",
+          "startMs": 97,
+          "endMs": 376
+        },
+        {
+          "text": "sering",
+          "startMs": 376,
+          "endMs": 566
+        },
+        {
+          "text": "ketuker",
+          "startMs": 566,
+          "endMs": 834
+        },
+        {
+          "text": "urutan",
+          "startMs": 834,
+          "endMs": 1113
+        },
+        {
+          "text": "warna",
+          "startMs": 1113,
+          "endMs": 1347
+        },
+        {
+          "text": "pas",
+          "startMs": 1347,
+          "endMs": 1514
+        },
+        {
+          "text": "praktik",
+          "startMs": 1515,
+          "endMs": 1839
+        },
+        {
+          "text": "merakit",
+          "startMs": 1838,
+          "endMs": 2095
+        },
+        {
+          "text": "kabel",
+          "startMs": 2095,
+          "endMs": 2329
+        },
+        {
+          "text": "LAN",
+          "startMs": 2329,
+          "endMs": 2441
+        },
+        {
+          "text": "Straight",
+          "startMs": 2441,
+          "endMs": 2932
+        },
+        {
+          "text": "Sini",
+          "startMs": 3675,
+          "endMs": 4200
+        },
+        {
+          "text": "Pak",
+          "startMs": 4456,
+          "endMs": 4612
+        },
+        {
+          "text": "Guru",
+          "startMs": 4612,
+          "endMs": 4779
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 4779,
+          "endMs": 5036
+        },
+        {
+          "text": "ajarkan",
+          "startMs": 5036,
+          "endMs": 5415
+        },
+        {
+          "text": "cara",
+          "startMs": 5416,
+          "endMs": 5572
+        },
+        {
+          "text": "gampangnya",
+          "startMs": 5572,
+          "endMs": 6007
+        },
+        {
+          "text": "dalam",
+          "startMs": 6007,
+          "endMs": 6197
+        },
+        {
+          "text": "satu",
+          "startMs": 6197,
+          "endMs": 6387
+        },
+        {
+          "text": "menit",
+          "startMs": 6387,
+          "endMs": 6800
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 7250
+    },
+    {
+      "id": "alat",
+      "audioFile": "audio/straight-alat.mp3",
+      "text": "Kabel Straight dipakai untuk menghubungkan perangkat berbeda, seperti PC ke Switch atau Router. Siapkan empat alat wajib: kabel UTP, konektor RJ-45, tang crimping, dan LAN tester.",
+      "durationMs": 11688,
+      "words": [
+        {
+          "text": "Kabel",
+          "startMs": 106,
+          "endMs": 329
+        },
+        {
+          "text": "Straight",
+          "startMs": 329,
+          "endMs": 641
+        },
+        {
+          "text": "dipakai",
+          "startMs": 642,
+          "endMs": 1010
+        },
+        {
+          "text": "untuk",
+          "startMs": 1010,
+          "endMs": 1189
+        },
+        {
+          "text": "menghubungkan",
+          "startMs": 1188,
+          "endMs": 1657
+        },
+        {
+          "text": "perangkat",
+          "startMs": 1657,
+          "endMs": 1947
+        },
+        {
+          "text": "berbeda",
+          "startMs": 1947,
+          "endMs": 2516
+        },
+        {
+          "text": "seperti",
+          "startMs": 2751,
+          "endMs": 3086
+        },
+        {
+          "text": "PC",
+          "startMs": 3086,
+          "endMs": 3332
+        },
+        {
+          "text": "ke",
+          "startMs": 3331,
+          "endMs": 3409
+        },
+        {
+          "text": "Switch",
+          "startMs": 3409,
+          "endMs": 3710
+        },
+        {
+          "text": "atau",
+          "startMs": 3711,
+          "endMs": 3968
+        },
+        {
+          "text": "Router",
+          "startMs": 3967,
+          "endMs": 4369
+        },
+        {
+          "text": "Siapkan",
+          "startMs": 5123,
+          "endMs": 5502
+        },
+        {
+          "text": "empat",
+          "startMs": 5502,
+          "endMs": 5714
+        },
+        {
+          "text": "alat",
+          "startMs": 5714,
+          "endMs": 5904
+        },
+        {
+          "text": "wajib",
+          "startMs": 5904,
+          "endMs": 6384
+        },
+        {
+          "text": "kabel",
+          "startMs": 6596,
+          "endMs": 6875
+        },
+        {
+          "text": "UTP",
+          "startMs": 6875,
+          "endMs": 7433
+        },
+        {
+          "text": "konektor",
+          "startMs": 7679,
+          "endMs": 8103
+        },
+        {
+          "text": "RJ-45",
+          "startMs": 8103,
+          "endMs": 9197
+        },
+        {
+          "text": "tang",
+          "startMs": 9420,
+          "endMs": 9599
+        },
+        {
+          "text": "crimping",
+          "startMs": 9598,
+          "endMs": 10134
+        },
+        {
+          "text": "dan",
+          "startMs": 10324,
+          "endMs": 10570
+        },
+        {
+          "text": "LAN",
+          "startMs": 10569,
+          "endMs": 10725
+        },
+        {
+          "text": "tester",
+          "startMs": 10725,
+          "endMs": 11238
+        }
+      ],
+      "globalStartMs": 7250,
+      "globalEndMs": 18938
+    },
+    {
+      "id": "urutan",
+      "audioFile": "audio/straight-urutan.mp3",
+      "text": "Ini urutan warna standar T568B yang wajib kamu hafal, dan kedua ujungnya sama persis! Satu: putih oranye. Dua: oranye. Tiga: putih hijau. Empat: biru. Lima: putih biru. Enam: hijau. Tujuh: putih cokelat. Delapan: cokelat!",
+      "durationMs": 22967,
+      "words": [
+        {
+          "text": "Ini",
+          "startMs": 106,
+          "endMs": 273
+        },
+        {
+          "text": "urutan",
+          "startMs": 273,
+          "endMs": 574
+        },
+        {
+          "text": "warna",
+          "startMs": 575,
+          "endMs": 798
+        },
+        {
+          "text": "standar",
+          "startMs": 798,
+          "endMs": 1166
+        },
+        {
+          "text": "T568B",
+          "startMs": 1166,
+          "endMs": 2103
+        },
+        {
+          "text": "yang",
+          "startMs": 2104,
+          "endMs": 2238
+        },
+        {
+          "text": "wajib",
+          "startMs": 2238,
+          "endMs": 2506
+        },
+        {
+          "text": "kamu",
+          "startMs": 2505,
+          "endMs": 2672
+        },
+        {
+          "text": "hafal",
+          "startMs": 2673,
+          "endMs": 3164
+        },
+        {
+          "text": "dan",
+          "startMs": 3409,
+          "endMs": 3610
+        },
+        {
+          "text": "kedua",
+          "startMs": 3610,
+          "endMs": 3822
+        },
+        {
+          "text": "ujungnya",
+          "startMs": 3822,
+          "endMs": 4168
+        },
+        {
+          "text": "sama",
+          "startMs": 4168,
+          "endMs": 4369
+        },
+        {
+          "text": "persis",
+          "startMs": 4369,
+          "endMs": 4871
+        },
+        {
+          "text": "Satu",
+          "startMs": 5616,
+          "endMs": 6174
+        },
+        {
+          "text": "putih",
+          "startMs": 6398,
+          "endMs": 6699
+        },
+        {
+          "text": "oranye",
+          "startMs": 6699,
+          "endMs": 7212
+        },
+        {
+          "text": "Dua",
+          "startMs": 7963,
+          "endMs": 8521
+        },
+        {
+          "text": "oranye",
+          "startMs": 8722,
+          "endMs": 9302
+        },
+        {
+          "text": "Tiga",
+          "startMs": 10047,
+          "endMs": 10583
+        },
+        {
+          "text": "putih",
+          "startMs": 10795,
+          "endMs": 11119
+        },
+        {
+          "text": "hijau",
+          "startMs": 11119,
+          "endMs": 11666
+        },
+        {
+          "text": "Empat",
+          "startMs": 12416,
+          "endMs": 12963
+        },
+        {
+          "text": "biru",
+          "startMs": 13164,
+          "endMs": 13689
+        },
+        {
+          "text": "Lima",
+          "startMs": 14436,
+          "endMs": 14972
+        },
+        {
+          "text": "putih",
+          "startMs": 15173,
+          "endMs": 15474
+        },
+        {
+          "text": "biru",
+          "startMs": 15474,
+          "endMs": 15898
+        },
+        {
+          "text": "Enam",
+          "startMs": 16646,
+          "endMs": 17148
+        },
+        {
+          "text": "hijau",
+          "startMs": 17383,
+          "endMs": 17997
+        },
+        {
+          "text": "Tujuh",
+          "startMs": 18743,
+          "endMs": 19301
+        },
+        {
+          "text": "putih",
+          "startMs": 19535,
+          "endMs": 19814
+        },
+        {
+          "text": "cokelat",
+          "startMs": 19814,
+          "endMs": 20283
+        },
+        {
+          "text": "Delapan",
+          "startMs": 21032,
+          "endMs": 21668
+        },
+        {
+          "text": "cokelat",
+          "startMs": 21914,
+          "endMs": 22517
+        }
+      ],
+      "globalStartMs": 18938,
+      "globalEndMs": 41905
+    },
+    {
+      "id": "crimping",
+      "audioFile": "audio/straight-crimping.mp3",
+      "text": "Caranya: kupas kulit kabel sekitar dua sentimeter, luruskan dan susun warnanya, lalu potong rata. Masukkan ke konektor RJ-45 dengan klip pengunci di bawah sampai mentok, lalu jepit pakai tang crimping sampai bunyi klik!",
+      "durationMs": 12425,
+      "words": [
+        {
+          "text": "Caranya",
+          "startMs": 106,
+          "endMs": 698
+        },
+        {
+          "text": "kupas",
+          "startMs": 954,
+          "endMs": 1222
+        },
+        {
+          "text": "kulit",
+          "startMs": 1222,
+          "endMs": 1401
+        },
+        {
+          "text": "kabel",
+          "startMs": 1400,
+          "endMs": 1679
+        },
+        {
+          "text": "sekitar",
+          "startMs": 1679,
+          "endMs": 2014
+        },
+        {
+          "text": "dua",
+          "startMs": 2014,
+          "endMs": 2170
+        },
+        {
+          "text": "sentimeter",
+          "startMs": 2171,
+          "endMs": 2841
+        },
+        {
+          "text": "luruskan",
+          "startMs": 3063,
+          "endMs": 3521
+        },
+        {
+          "text": "dan",
+          "startMs": 3521,
+          "endMs": 3633
+        },
+        {
+          "text": "susun",
+          "startMs": 3633,
+          "endMs": 3890
+        },
+        {
+          "text": "warnanya",
+          "startMs": 3889,
+          "endMs": 4481
+        },
+        {
+          "text": "lalu",
+          "startMs": 4671,
+          "endMs": 4928
+        },
+        {
+          "text": "potong",
+          "startMs": 4927,
+          "endMs": 5184
+        },
+        {
+          "text": "rata",
+          "startMs": 5184,
+          "endMs": 5619
+        },
+        {
+          "text": "Masukkan",
+          "startMs": 6373,
+          "endMs": 6764
+        },
+        {
+          "text": "ke",
+          "startMs": 6763,
+          "endMs": 6830
+        },
+        {
+          "text": "konektor",
+          "startMs": 6830,
+          "endMs": 7187
+        },
+        {
+          "text": "RJ-45",
+          "startMs": 7188,
+          "endMs": 8070
+        },
+        {
+          "text": "dengan",
+          "startMs": 8069,
+          "endMs": 8292
+        },
+        {
+          "text": "klip",
+          "startMs": 8292,
+          "endMs": 8459
+        },
+        {
+          "text": "pengunci",
+          "startMs": 8460,
+          "endMs": 8784
+        },
+        {
+          "text": "di",
+          "startMs": 8784,
+          "endMs": 8862
+        },
+        {
+          "text": "bawah",
+          "startMs": 8862,
+          "endMs": 9119
+        },
+        {
+          "text": "sampai",
+          "startMs": 9118,
+          "endMs": 9352
+        },
+        {
+          "text": "mentok",
+          "startMs": 9353,
+          "endMs": 9788
+        },
+        {
+          "text": "lalu",
+          "startMs": 10045,
+          "endMs": 10235
+        },
+        {
+          "text": "jepit",
+          "startMs": 10234,
+          "endMs": 10502
+        },
+        {
+          "text": "pakai",
+          "startMs": 10502,
+          "endMs": 10692
+        },
+        {
+          "text": "tang",
+          "startMs": 10692,
+          "endMs": 10826
+        },
+        {
+          "text": "crimping",
+          "startMs": 10826,
+          "endMs": 11172
+        },
+        {
+          "text": "sampai",
+          "startMs": 11172,
+          "endMs": 11418
+        },
+        {
+          "text": "bunyi",
+          "startMs": 11417,
+          "endMs": 11607
+        },
+        {
+          "text": "klik",
+          "startMs": 11607,
+          "endMs": 11975
+        }
+      ],
+      "globalStartMs": 41905,
+      "globalEndMs": 54330
+    },
+    {
+      "id": "tester",
+      "audioFile": "audio/straight-tester.mp3",
+      "text": "Terakhir, colokkan kedua ujung kabel ke LAN tester! Kalau lampu satu sampai delapan menyala berurutan dan serempak tanpa ada yang mati, berarti kabel Straight-mu sukses!",
+      "durationMs": 8876,
+      "words": [
+        {
+          "text": "Terakhir",
+          "startMs": 97,
+          "endMs": 655
+        },
+        {
+          "text": "colokkan",
+          "startMs": 901,
+          "endMs": 1258
+        },
+        {
+          "text": "kedua",
+          "startMs": 1258,
+          "endMs": 1459
+        },
+        {
+          "text": "ujung",
+          "startMs": 1459,
+          "endMs": 1671
+        },
+        {
+          "text": "kabel",
+          "startMs": 1671,
+          "endMs": 1939
+        },
+        {
+          "text": "ke",
+          "startMs": 1939,
+          "endMs": 2006
+        },
+        {
+          "text": "LAN",
+          "startMs": 2006,
+          "endMs": 2129
+        },
+        {
+          "text": "tester",
+          "startMs": 2129,
+          "endMs": 2642
+        },
+        {
+          "text": "Kalau",
+          "startMs": 3393,
+          "endMs": 3594
+        },
+        {
+          "text": "lampu",
+          "startMs": 3594,
+          "endMs": 3795
+        },
+        {
+          "text": "satu",
+          "startMs": 3795,
+          "endMs": 4074
+        },
+        {
+          "text": "sampai",
+          "startMs": 4074,
+          "endMs": 4320
+        },
+        {
+          "text": "delapan",
+          "startMs": 4319,
+          "endMs": 4598
+        },
+        {
+          "text": "menyala",
+          "startMs": 4598,
+          "endMs": 4821
+        },
+        {
+          "text": "berurutan",
+          "startMs": 4821,
+          "endMs": 5256
+        },
+        {
+          "text": "dan",
+          "startMs": 5257,
+          "endMs": 5380
+        },
+        {
+          "text": "serempak",
+          "startMs": 5379,
+          "endMs": 5680
+        },
+        {
+          "text": "tanpa",
+          "startMs": 5681,
+          "endMs": 5893
+        },
+        {
+          "text": "ada",
+          "startMs": 5893,
+          "endMs": 6038
+        },
+        {
+          "text": "yang",
+          "startMs": 6038,
+          "endMs": 6172
+        },
+        {
+          "text": "mati",
+          "startMs": 6172,
+          "endMs": 6596
+        },
+        {
+          "text": "berarti",
+          "startMs": 6853,
+          "endMs": 7199
+        },
+        {
+          "text": "kabel",
+          "startMs": 7199,
+          "endMs": 7445
+        },
+        {
+          "text": "Straight-mu",
+          "startMs": 7444,
+          "endMs": 7868
+        },
+        {
+          "text": "sukses",
+          "startMs": 7868,
+          "endMs": 8426
+        }
+      ],
+      "globalStartMs": 54330,
+      "globalEndMs": 63206
+    },
+    {
+      "id": "cta",
+      "audioFile": "audio/straight-cta.mp3",
+      "text": "Simpan video ini buat contekan pas praktik lab atau ujian UKK TJKT! Next mau dibahas kabel Crossover? Komen dan follow Pak Guru Gayeng!",
+      "durationMs": 8545,
+      "words": [
+        {
+          "text": "Simpan",
+          "startMs": 97,
+          "endMs": 421
+        },
+        {
+          "text": "video",
+          "startMs": 421,
+          "endMs": 644
+        },
+        {
+          "text": "ini",
+          "startMs": 644,
+          "endMs": 867
+        },
+        {
+          "text": "buat",
+          "startMs": 867,
+          "endMs": 1023
+        },
+        {
+          "text": "contekan",
+          "startMs": 1024,
+          "endMs": 1403
+        },
+        {
+          "text": "pas",
+          "startMs": 1403,
+          "endMs": 1559
+        },
+        {
+          "text": "praktik",
+          "startMs": 1559,
+          "endMs": 1849
+        },
+        {
+          "text": "lab",
+          "startMs": 1850,
+          "endMs": 2051
+        },
+        {
+          "text": "atau",
+          "startMs": 2050,
+          "endMs": 2251
+        },
+        {
+          "text": "ujian",
+          "startMs": 2251,
+          "endMs": 2530
+        },
+        {
+          "text": "UKK",
+          "startMs": 2530,
+          "endMs": 2776
+        },
+        {
+          "text": "TJKT",
+          "startMs": 2776,
+          "endMs": 3446
+        },
+        {
+          "text": "Next",
+          "startMs": 4188,
+          "endMs": 4489
+        },
+        {
+          "text": "mau",
+          "startMs": 4489,
+          "endMs": 4612
+        },
+        {
+          "text": "dibahas",
+          "startMs": 4612,
+          "endMs": 4936
+        },
+        {
+          "text": "kabel",
+          "startMs": 4936,
+          "endMs": 5170
+        },
+        {
+          "text": "Crossover",
+          "startMs": 5170,
+          "endMs": 5784
+        },
+        {
+          "text": "Komen",
+          "startMs": 6532,
+          "endMs": 6844
+        },
+        {
+          "text": "dan",
+          "startMs": 6844,
+          "endMs": 6967
+        },
+        {
+          "text": "follow",
+          "startMs": 6967,
+          "endMs": 7257
+        },
+        {
+          "text": "Pak",
+          "startMs": 7257,
+          "endMs": 7402
+        },
+        {
+          "text": "Guru",
+          "startMs": 7402,
+          "endMs": 7569
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 7570,
+          "endMs": 8095
+        }
+      ],
+      "globalStartMs": 63206,
+      "globalEndMs": 71751
+    }
+  ]
+}
