@@ -1,0 +1,45 @@
+{
+  "key": "juice-jacking",
+  "audioPrefix": "juice3d-",
+  "dataFile": "src/data/juiceJackingData.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "cumulative",
+  "tailMs": 0,
+  "scenePauseMs": 450,
+  "retryAttempts": 4,
+  "decimalPlaces": 1,
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "Hook: Charger Umum Bandara Bisa Nyedot Data?",
+      "text": "Cuma colok kabel cas di bandara atau mal, kok foto sama data HP bisa ikut tersedot?! Hati-hati, ini teknik Juice Jacking yang sering bikin korban kecolongan!"
+    },
+    {
+      "id": "usb_anatomy",
+      "title": "X-Ray Kabel USB: 4 Jalur Listrik & Data",
+      "text": "Kenapa bisa begitu? Lihat isi kabel USB kamu! Di dalamnya ada empat kawat utama: dua kawat untuk mengalirkan listrik baterai, dan dua kawat lagi khusus untuk mengirim data! Jadi saat kamu ngecas, pintu data HP-mu ikut terbuka!"
+    },
+    {
+      "id": "hidden_chip",
+      "title": "Chip Tersembunyi di Balik Port USB Publik",
+      "text": "Di balik port USB umum yang sudah dimodifikasi, hacker menyembunyikan chip komputer mini! Begitu kabel tercolok, selain mengisi baterai, chip itu diam-diam menyedot foto, kontak, bahkan menyusupkan malware ke HP kamu!"
+    },
+    {
+      "id": "quiz",
+      "title": "Kuis Interaktif 3 Detik",
+      "text": "Tes cepat tiga detik! Kalau baterai sekarat di bandara, cara ngecas mana yang paling aman? A, colok kabel USB langsung ke port USB tembok. Atau B, pakai kepala adaptor sendiri ke colokan listrik, atau pakai powerbank! Tiga, dua, satu! Betul banget, jawabannya B!"
+    },
+    {
+      "id": "defense",
+      "title": "3 Jurus Aman Anti Juice Jacking",
+      "text": "Biar HP selalu aman saat traveling, ingat tiga jurus ini! Satu, pakai powerbank atau kepala adaptor sendiri ke stopkontak. Dua, pakai USB Data Blocker yang memutus jalur data. Tiga, kalau muncul izin akses data di layar HP, langsung pilih tolak!"
+    },
+    {
+      "id": "cta",
+      "title": "Cheat Sheet & CTA Pak Guru Gayeng",
+      "text": "Simpan tips anti Juice Jacking ini dan bagikan ke teman yang hobi traveling! Follow Pak Guru Gayeng untuk edukasi teknologi seru lainnya!"
+    }
+  ]
+}

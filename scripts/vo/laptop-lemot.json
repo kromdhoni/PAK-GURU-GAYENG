@@ -1,0 +1,38 @@
+{
+  "key": "laptop-lemot",
+  "audioPrefix": "laptop-",
+  "dataFile": "src/data/laptopLemotData.json",
+  "voice": {
+    "preset": false,
+    "voice": "id-ID-ArdiNeural",
+    "rate": "+6%",
+    "pitch": null
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Laptop tiba-tiba lemot padahal lagi dikejar deadline? Tenang, jangan langsung install ulang! Coba tiga trik cepat ini tanpa aplikasi tambahan."
+    },
+    {
+      "id": "trick1",
+      "text": "Pertama, kalau layar mendadak freeze atau patah-patah, tekan Windows, Control, Shift, dan B secara bersamaan. Driver grafik akan langsung disegarkan tanpa menutup file kerjamu."
+    },
+    {
+      "id": "trick2",
+      "text": "Kedua, tekan Windows plus R, ketik persen temp persen, lalu tekan Enter. Pilih semua file sampah sementara dengan Control A, lalu hapus. Laptop langsung terasa lebih ringan."
+    },
+    {
+      "id": "trick3",
+      "text": "Ketiga, tekan Control, Shift, Escape untuk buka Task Manager, lalu pilih menu Startup Apps. Matikan aplikasi berat yang tidak perlu agar booting jauh lebih cepat."
+    },
+    {
+      "id": "cta",
+      "text": "Simpan video ini biar nggak lupa pas laptopmu mulai ngelag! Trik nomor berapa yang baru kamu tahu? Tulis di komentar dan follow Pak Guru Gayeng!"
+    }
+  ]
+}

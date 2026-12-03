@@ -1,0 +1,42 @@
+{
+  "key": "perangkat-jaringan",
+  "audioPrefix": "netdev-",
+  "dataFile": "src/data/perangkatJaringanData.json",
+  "voice": {
+    "preset": false,
+    "voice": "id-ID-ArdiNeural",
+    "rate": "+6%",
+    "pitch": null
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Bentuknya sama-sama kotak dengan banyak kabel, tapi masih sering ketuker bedanya Hub, Switch, Router, dan Access Point? Yuk pahami pakai analogi super gampang!"
+    },
+    {
+      "id": "hub_switch",
+      "text": "Pertama, Hub itu ibarat toa masjid. Kalau ada data masuk, dia teriak kirim ke semua komputer sekaligus, jadi gampang macet. Nah, kalau Switch itu kurir pintar, data langsung diantar tepat ke satu komputer tujuan saja!"
+    },
+    {
+      "id": "router",
+      "text": "Ketiga, Router itu ibarat GPS dan polisi lalu lintas. Tugasnya menghubungkan jaringan rumah atau sekolahmu ke internet, lalu mencarikan jalan paling cepat untuk paket data."
+    },
+    {
+      "id": "ap",
+      "text": "Keempat, Access Point itu pemancar Wi-Fi. Dia mengubah internet dari kabel LAN menjadi sinyal tanpa kabel, supaya HP dan laptopmu bisa langsung konek!"
+    },
+    {
+      "id": "quiz",
+      "text": "Sekarang tebak cepat dalam tiga detik! Alat mana yang bikin HP kamu bisa konek ke Wi-Fi tanpa kabel? Tiga, dua, satu... Jawabannya C, Access Point!"
+    },
+    {
+      "id": "cta",
+      "text": "Benar nggak tebakanmu? Tulis di komentar ya! Follow Pak Guru Gayeng untuk belajar jaringan dan teknologi dengan cara yang seru!"
+    }
+  ]
+}

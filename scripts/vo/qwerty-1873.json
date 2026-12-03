@@ -1,0 +1,39 @@
+{
+  "key": "qwerty-1873",
+  "audioPrefix": "qwerty-",
+  "dataFile": "src/data/qwerty1873Data.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Pernah nggak sih kamu bingung, kenapa huruf di keyboard HP dan laptop itu acak jadi Q W E R T Y, bukan urut A B C D E?"
+    },
+    {
+      "id": "jam_1873",
+      "text": "Jawabannya ada di tahun seribu delapan ratus tujuh puluh tiga! Mesin ketik zaman dulu memakai batang besi yang mengayun ke kertas. Kalau diketik cepat, batang besinya sering bertabrakan dan macet!"
+    },
+    {
+      "id": "qwerty_fix",
+      "text": "Akhirnya, sang penemu Christopher Latham Sholes memisahkan huruf yang sering dipakai berdekatan agar batang besinya tidak saling nyangkut. Dari situlah lahir susunan QWERTY!"
+    },
+    {
+      "id": "quiz",
+      "text": "Tebak cepat tiga detik! Tujuan awal susunan QWERTY adalah: A, biar keren, atau B, mencegah mesin ketik macet? Tiga, dua, satu... Betul, jawabannya B!"
+    },
+    {
+      "id": "challenge",
+      "text": "Fakta seru buat kamu cek sekarang di keyboard HP-mu: kata TYPEWRITER ternyata bisa diketik HANYA pakai baris huruf paling atas lho!"
+    },
+    {
+      "id": "cta",
+      "text": "Coba tes ketik kata TYPEWRITER di komentar pakai baris atas, berhasil nggak? Follow Pak Guru Gayeng untuk kisah teknologi 3D seru lainnya!"
+    }
+  ]
+}

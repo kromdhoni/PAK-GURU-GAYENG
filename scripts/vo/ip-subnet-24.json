@@ -1,0 +1,39 @@
+{
+  "key": "ip-subnet-24",
+  "audioPrefix": "ip24-",
+  "dataFile": "src/data/ipSubnet24Data.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Baru dengar kata IP Address dan Subnetting slash dua puluh empat langsung pusing? Tenang! Pak Guru Gayeng jelaskan pakai analogi kompleks perumahan!"
+    },
+    {
+      "id": "anatomy",
+      "text": "Lihat contoh IP ini: 192 titik 168 titik 1 titik 10 slash 24. Tiga angka depan itu Network ID, ibarat nama kompleks perumahan. Sedangkan angka sepuluh di belakang itu Host ID, ibarat nomor rumahmu!"
+    },
+    {
+      "id": "conflict",
+      "text": "Di dalam satu jaringan, semua perangkat wajib punya nama kompleks yang sama, tapi nomor rumahnya harus beda! Kalau ada dua perangkat pakai nomor rumah yang sama, terjadilah IP Conflict dan internetnya langsung macet!"
+    },
+    {
+      "id": "range_254",
+      "text": "Kenapa slash dua puluh empat hanya muat 254 perangkat aktif? Dari angka nol sampai dua ratus lima puluh lima totalnya 256 alamat. Nol dipakai sebagai gerbang kompleks, dua ratus lima puluh lima untuk toa pengumuman Broadcast, sisanya satu sampai 254 bebas dipakai!"
+    },
+    {
+      "id": "quiz",
+      "text": "Tes cepat tiga detik! Alamat mana yang dipakai untuk mengirim pesan Broadcast ke semua perangkat: A, titik satu, atau B, titik dua ratus lima puluh lima? Tiga, dua, satu... Betul, jawabannya B!"
+    },
+    {
+      "id": "cta",
+      "text": "Gampang banget kan paham IP Address dan slash dua puluh empat? Simpan video ini buat bekal ujian dan follow Pak Guru Gayeng untuk materi TJKT seru lainnya!"
+    }
+  ]
+}

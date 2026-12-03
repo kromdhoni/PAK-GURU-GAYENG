@@ -1,0 +1,39 @@
+{
+  "key": "bug-1947",
+  "audioPrefix": "bug1947-",
+  "dataFile": "src/data/bug1947Data.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Pernah kesel aplikasi error terus dibilang kena bug? Tahu nggak, istilah itu mendunia gara-gara seekor serangga beneran yang nyangkut di dalam komputer!"
+    },
+    {
+      "id": "setup_1947",
+      "text": "Kejadiannya sembilan September seribu sembilan ratus empat puluh tujuh di Universitas Harvard. Saat itu, komputer Mark Two ukurannya sebesar satu ruangan penuh dan memakai ribuan sakelar besi!"
+    },
+    {
+      "id": "incident",
+      "text": "Tiba-tiba komputer raksasa itu error dan macet total! Para insinyur bingung memeriksa kabel demi kabel, sampai mereka membuka Panel F, Relay nomor tujuh puluh."
+    },
+    {
+      "id": "discovery",
+      "text": "Ternyata di sela sakelar itu terjepit seekor ngengat asli yang tertarik cahaya lampu hangat! Gara-gara satu serangga kecil, komputer segede ruangan langsung tumbang!"
+    },
+    {
+      "id": "logbook",
+      "text": "Ngengat itu langsung ditempel selotip di buku log resmi dengan catatan legendaris: kasus nyata pertama ditemukannya bug! Bukunya masih tersimpan di museum Smithsonian sampai hari ini."
+    },
+    {
+      "id": "cta",
+      "text": "Lucu banget kan sejarah di balik kata debugging? Menurutmu kisah teknologi apa lagi yang seru dibikin diorama 3D? Komen dan follow Pak Guru Gayeng!"
+    }
+  ]
+}

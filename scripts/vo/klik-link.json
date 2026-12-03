@@ -1,0 +1,38 @@
+{
+  "key": "klik-link",
+  "audioPrefix": "klik-link-",
+  "dataFile": "src/data/klikLinkData.json",
+  "voice": {
+    "preset": false,
+    "voice": "id-ID-ArdiNeural",
+    "rate": "+6%",
+    "pitch": null
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Pernah kepikiran, apa yang sebenarnya terjadi dalam satu detik saat kamu klik sebuah link?"
+    },
+    {
+      "id": "dns",
+      "text": "Begitu jari kamu menyentuh layar, HP langsung mengirim permintaan lewat router ke DNS Server, alias buku teleponnya internet, untuk mengubah nama website menjadi alamat IP."
+    },
+    {
+      "id": "https",
+      "text": "Setelah alamat IP ketemu, browser membangun koneksi aman dengan enkripsi HTTPS, lalu mengirim paket data melewati puluhan router hingga ribuan kilometer jauhnya."
+    },
+    {
+      "id": "server",
+      "text": "Server tujuan langsung membalas dengan memecah teks, gambar, dan video menjadi ratusan paket data kecil yang meluncur balik ke HP kamu."
+    },
+    {
+      "id": "render",
+      "text": "Terakhir, browser merakit semua paket itu menjadi tampilan website yang utuh. Semua proses rumit ini terjadi kurang dari satu detik! Follow akun ini untuk belajar jaringan dan teknologi seru lainnya."
+    }
+  ]
+}

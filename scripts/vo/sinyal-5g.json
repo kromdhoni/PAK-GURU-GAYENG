@@ -1,0 +1,35 @@
+{
+  "key": "sinyal-5g",
+  "audioPrefix": "sinyal5g-",
+  "dataFile": "src/data/sinyal5gData.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Pernah kepikiran nggak, pas kamu lagi di jalan tanpa Wi-Fi, gimana caranya sinyal 4G dan 5G bisa sampai ke HP-mu secepat kilat?"
+    },
+    {
+      "id": "hp_to_bts",
+      "text": "Saat kamu kirim pesan atau buka video, antena kecil di dalam HP langsung memancarkan gelombang radio ke menara tinggi di sekitar kotamu yang bernama Menara BTS."
+    },
+    {
+      "id": "bts_to_core",
+      "text": "Dari Menara BTS, datamu tidak melayang lagi di udara, melainkan langsung meluncur super cepat lewat kabel fiber optik bawah tanah menuju pusat jaringan operator dan internet dunia!"
+    },
+    {
+      "id": "4g_vs_5g",
+      "text": "Nah, bedanya 4G dan 5G itu ibarat jalan raya! 5G memakai frekuensi gelombang lebih rapat dan jalur jauh lebih lebar, sehingga kecepatan unduh bisa berkali-kali lipat lebih ngebut dan nyaris tanpa jeda!"
+    },
+    {
+      "id": "cta",
+      "text": "Keren kan perjalanan sinyal di balik satu klik HP-mu? Di kotamu sekarang sudah dapat sinyal 5G belum? Tulis di komentar dan follow Pak Guru Gayeng!"
+    }
+  ]
+}

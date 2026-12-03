@@ -1,0 +1,35 @@
+{
+  "key": "kabel-crossover",
+  "audioPrefix": "cross-",
+  "dataFile": "src/data/kabelCrossoverData.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Setelah paham kabel Straight, sekarang giliran pasangannya: Kabel LAN Crossover! Nggak perlu hafal mati, ada trik super gampangnya!"
+    },
+    {
+      "id": "fungsi",
+      "text": "Kabel Crossover dipakai untuk menghubungkan perangkat sejenis, seperti PC ke PC, Switch ke Switch, atau Router ke Router. Ujung A memakai standar T568B, sedangkan Ujung B memakai T568A!"
+    },
+    {
+      "id": "urutan_a",
+      "text": "Trik hafalnya gampang banget: cukup tukar warna Oranye dan Hijau di pin satu-tiga dan dua-enam! Jadi urutan T568A adalah: putih hijau, hijau, putih oranye, biru, putih biru, oranye, putih cokelat, cokelat!"
+    },
+    {
+      "id": "tester",
+      "text": "Pas dites pakai LAN tester, lampunya beda dengan Straight! Saat Master menyala satu sampai delapan, lampu Remote menyala berurutan: tiga, enam, satu, empat, lima, dua, tujuh, delapan! Kalau cocok, berarti sukses!"
+    },
+    {
+      "id": "cta",
+      "text": "Simpan video ini bareng video kabel Straight tadi biar makin siap praktik lab dan ujian! Follow Pak Guru Gayeng untuk materi jaringan lainnya!"
+    }
+  ]
+}

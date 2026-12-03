@@ -1,0 +1,35 @@
+{
+  "key": "cloud-3d",
+  "audioPrefix": "cloud3d-",
+  "dataFile": "src/data/cloud3dData.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Sering simpan foto di Google Drive atau iCloud, tapi kamu tahu nggak, Cloud Computing itu sebenarnya bukan di awan langit lho!"
+    },
+    {
+      "id": "reveal",
+      "text": "Di balik simbol awan itu, aslinya adalah ribuan rak server komputer raksasa di gedung Data Center yang menyala dua puluh empat jam non-stop!"
+    },
+    {
+      "id": "how",
+      "text": "Saat kamu upload foto atau dokumen, datamu langsung meluncur lewat internet dan disimpan aman di dalam rak server raksasa tersebut."
+    },
+    {
+      "id": "benefits",
+      "text": "Kerennya, datamu bisa dibuka dari HP atau laptop mana saja, memori HP tetap lega, dan kalau HP rusak atau hilang, file pentingmu tetap aman!"
+    },
+    {
+      "id": "cta",
+      "text": "Nah, sekarang sudah kebayang kan bentuk asli Cloud Computing? Follow Pak Guru Gayeng untuk belajar teknologi dengan animasi 3D seru lainnya!"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "key": "wifi-hack",
+  "audioPrefix": "wifihack-",
+  "dataFile": "src/data/wifiHackData.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "cumulative",
+  "tailMs": 0,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 1,
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "Hook: Bahaya M-Banking di Wi-Fi Kafe",
+      "text": "Asyik ngopi sambil pakai Wi-Fi gratis kafe, eh tahu-tahu saldo M-Banking bisa melayang?! Hati-hati, ini cara kerja hacker mengintip datamu secara diam-diam!"
+    },
+    {
+      "id": "evil_twin",
+      "title": "Trik 1: Evil Twin (Wi-Fi Kembaran Palsu)",
+      "text": "Trik pertama namanya Evil Twin alias Wi-Fi kembaran palsu! Hacker bikin hotspot gratisan tanpa password yang namanya mirip banget sama Wi-Fi kafe asli. Begitu HP kamu nyambung, semua jalur internetmu langsung dikuasai laptop hacker."
+    },
+    {
+      "id": "mitm",
+      "title": "Trik 2: Man in the Middle & Packet Sniffing",
+      "text": "Lanjut ke trik kedua, Man in the Middle! Hacker duduk di tengah antara HP kamu dan server bank. Saat kamu ketik username, PIN, atau kode OTP di halaman palsu atau tanpa gembok HTTPS, paket datanya lewat laptop hacker dan langsung terbaca mentah-mentah!"
+    },
+    {
+      "id": "quiz",
+      "title": "Kuis Interaktif 3 Detik",
+      "text": "Tes cepat tiga detik! Saat wajib transfer M-Banking di kafe, mana yang paling aman? A, pakai Wi-Fi gratis kafe tanpa password. Atau B, matikan Wi-Fi lalu pakai kuota seluler sendiri! Tiga, dua, satu! Betul banget, jawabannya B!"
+    },
+    {
+      "id": "tips",
+      "title": "3 Aturan Emas Aman di Kafe",
+      "text": "Catat tiga aturan emas biar rekening aman di kafe! Satu, selalu pakai kuota data seluler untuk M-Banking. Dua, matikan fitur auto connect Wi-Fi di HP. Tiga, kalau terpaksa pakai Wi-Fi umum, aktifkan VPN dan cek gembok HTTPS!"
+    },
+    {
+      "id": "cta",
+      "title": "Cheat Sheet & CTA Pak Guru Gayeng",
+      "text": "Simpan contekan anti sadap ini dan kirim ke teman nongkrongmu biar nggak jadi korban! Follow Pak Guru Gayeng untuk ilmu teknologi seru lainnya!"
+    }
+  ]
+}

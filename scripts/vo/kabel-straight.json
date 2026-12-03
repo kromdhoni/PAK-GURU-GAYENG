@@ -1,0 +1,39 @@
+{
+  "key": "kabel-straight",
+  "audioPrefix": "straight-",
+  "dataFile": "src/data/kabelStraightData.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Masih sering ketuker urutan warna pas praktik merakit kabel LAN Straight? Sini, Pak Guru Gayeng ajarkan cara gampangnya dalam satu menit!"
+    },
+    {
+      "id": "alat",
+      "text": "Kabel Straight dipakai untuk menghubungkan perangkat berbeda, seperti PC ke Switch atau Router. Siapkan empat alat wajib: kabel UTP, konektor RJ-45, tang crimping, dan LAN tester."
+    },
+    {
+      "id": "urutan",
+      "text": "Ini urutan warna standar T568B yang wajib kamu hafal, dan kedua ujungnya sama persis! Satu: putih oranye. Dua: oranye. Tiga: putih hijau. Empat: biru. Lima: putih biru. Enam: hijau. Tujuh: putih cokelat. Delapan: cokelat!"
+    },
+    {
+      "id": "crimping",
+      "text": "Caranya: kupas kulit kabel sekitar dua sentimeter, luruskan dan susun warnanya, lalu potong rata. Masukkan ke konektor RJ-45 dengan klip pengunci di bawah sampai mentok, lalu jepit pakai tang crimping sampai bunyi klik!"
+    },
+    {
+      "id": "tester",
+      "text": "Terakhir, colokkan kedua ujung kabel ke LAN tester! Kalau lampu satu sampai delapan menyala berurutan dan serempak tanpa ada yang mati, berarti kabel Straight-mu sukses!"
+    },
+    {
+      "id": "cta",
+      "text": "Simpan video ini buat contekan pas praktik lab atau ujian UKK TJKT! Next mau dibahas kabel Crossover? Komen dan follow Pak Guru Gayeng!"
+    }
+  ]
+}

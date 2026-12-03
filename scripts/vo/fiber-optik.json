@@ -1,0 +1,38 @@
+{
+  "key": "fiber-optik",
+  "audioPrefix": "fiber-",
+  "dataFile": "src/data/fiberOptikData.json",
+  "voice": {
+    "preset": false,
+    "voice": "id-ID-ArdiNeural",
+    "rate": "+6%",
+    "pitch": null
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Tahu nggak, internet ngebut di rumah dan sekolahmu ternyata dikirim pakai cahaya di dalam kabel kaca setipis rambut?"
+    },
+    {
+      "id": "structure",
+      "text": "Kabel Fiber Optik punya inti kaca super bening bernama Core, yang dibungkus lapisan pemantul bernama Cladding supaya cahaya tidak bocor keluar."
+    },
+    {
+      "id": "reflection",
+      "text": "Data internet diubah menjadi kedipan cahaya biner nol dan satu, lalu dipantulkan terus-menerus di dalam kaca dengan kecepatan hampir secepat cahaya."
+    },
+    {
+      "id": "compare",
+      "text": "Beda dengan kabel tembaga yang memakai listrik dan gampang terganggu, fiber optik tahan gangguan elektromagnetik, bisa menempuh puluhan kilometer, dan jauh lebih cepat!"
+    },
+    {
+      "id": "cta",
+      "text": "Keren banget kan teknologi di balik kabel tipis ini? Follow Pak Guru Gayeng untuk belajar jaringan dan teknologi seru lainnya!"
+    }
+  ]
+}

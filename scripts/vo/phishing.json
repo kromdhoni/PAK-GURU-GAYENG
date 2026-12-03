@@ -1,0 +1,39 @@
+{
+  "key": "phishing",
+  "audioPrefix": "phishing-",
+  "dataFile": "src/data/phishingData.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 1,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Hati-hati! Satu klik di link palsu bisa bikin akun WhatsApp atau M-Banking kamu langsung bobol! Ini tiga cara cepat membedakan link asli dan link penipu."
+    },
+    {
+      "id": "check1",
+      "text": "Pertama, cek ejaan alamat websitenya dengan teliti! Penipu sering memakai huruf mirip angka atau akhiran aneh seperti titik X Y Z dan tambahan kata promo."
+    },
+    {
+      "id": "check2",
+      "text": "Kedua, waspada kalau link langsung menyuruh download file titik A P K, atau meminta PIN dan kode O T P. Pihak resmi tidak pernah meminta kode rahasia lewat link."
+    },
+    {
+      "id": "check3",
+      "text": "Ketiga, tahan linknya sebentar untuk melihat alamat aslinya, atau lebih aman langsung buka aplikasi resmi dan ketik sendiri alamat website di browser."
+    },
+    {
+      "id": "quiz",
+      "text": "Tes cepat tiga detik! Mana link yang aman: A, hadiah gratis bca titik X Y Z, atau B, bca titik co titik id? Tiga, dua, satu... Betul, jawabannya B!"
+    },
+    {
+      "id": "cta",
+      "text": "Bagikan video ini ke orang tua dan temanmu biar nggak ada yang ketipu! Follow Pak Guru Gayeng untuk tips keamanan digital lainnya!"
+    }
+  ]
+}
