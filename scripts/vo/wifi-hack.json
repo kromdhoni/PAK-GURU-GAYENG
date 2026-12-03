@@ -8,7 +8,7 @@
   "timingStyle": "cumulative",
   "tailMs": 0,
   "scenePauseMs": 450,
-  "retryAttempts": 1,
+  "retryAttempts": 4,
   "decimalPlaces": 1,
   "scenes": [
     {
