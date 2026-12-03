@@ -1,11 +1,8 @@
 import React from "react";
 import { spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { findActiveWordIndex, getChunkStart, type WordTiming } from "../lib/captions";
 
-export type WordTiming = {
-  text: string;
-  startMs: number;
-  endMs: number;
-};
+export type { WordTiming };
 
 interface CaptionsProps {
   words: WordTiming[];
@@ -24,23 +21,10 @@ export const Captions: React.FC<CaptionsProps> = ({
 
   if (!words.length) return null;
 
-  // Find active word index
-  let activeIndex = words.findIndex(
-    (w) => currentMs >= w.startMs && currentMs <= w.endMs
-  );
-  if (activeIndex === -1) {
-    // Keep showing the most recent spoken word between small gaps
-    for (let i = words.length - 1; i >= 0; i--) {
-      if (currentMs >= words[i].startMs) {
-        activeIndex = i;
-        break;
-      }
-    }
-  }
-  if (activeIndex === -1) activeIndex = 0;
+  // Find active word index (exact match → most recent started word → 0)
+  const activeIndex = findActiveWordIndex(words, currentMs);
 
-  const chunkIndex = Math.floor(activeIndex / WORDS_PER_CHUNK);
-  const chunkStart = chunkIndex * WORDS_PER_CHUNK;
+  const chunkStart = getChunkStart(activeIndex, WORDS_PER_CHUNK);
   const chunkWords = words.slice(chunkStart, chunkStart + WORDS_PER_CHUNK);
 
   const chunkStartFrame = Math.floor((chunkWords[0].startMs / 1000) * fps);

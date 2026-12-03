@@ -22,7 +22,7 @@ import { PakGuruMascot } from "../components/PakGuruMascot";
 import cloud3dData from "../data/cloud3dData.json";
 import { FONT_MONO, FONT_SANS } from "../lib/fonts";
 import { SfxCue } from "../lib/sfx";
-import { Captions } from "./klik-link/Captions";
+import { Captions } from "../components/Captions";
 import { Cloud3DStage } from "./cloud-3d/Cloud3DStage";
 
 const EMERALD = "#34D399";

@@ -20,7 +20,7 @@ import {
 import bug1947Data from "../data/bug1947Data.json";
 import { FONT_MONO, FONT_SANS } from "../lib/fonts";
 import { SfxCue } from "../lib/sfx";
-import { Captions } from "./klik-link/Captions";
+import { Captions } from "../components/Captions";
 import { Bug1947DioramaStage } from "./bug-1947-diorama/Bug1947DioramaStage";
 
 const AMBER = "#F59E0B";

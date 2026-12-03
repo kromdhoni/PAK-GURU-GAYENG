@@ -9,7 +9,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import klikLinkData from "../data/klikLinkData.json";
-import { Captions } from "./klik-link/Captions";
+import { Captions } from "../components/Captions";
 import {
   DnsScene,
   HookScene,

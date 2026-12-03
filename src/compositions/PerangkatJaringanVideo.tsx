@@ -9,7 +9,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import perangkatJaringanData from "../data/perangkatJaringanData.json";
-import { Captions } from "./klik-link/Captions";
+import { Captions } from "../components/Captions";
 import {
   ApScene,
   HubSwitchScene,

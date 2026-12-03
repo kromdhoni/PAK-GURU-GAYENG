@@ -9,7 +9,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import wifiLemotData from "../data/wifiLemotData.json";
-import { Captions } from "./klik-link/Captions";
+import { Captions } from "../components/Captions";
 import {
   WifiBandsScene,
   WifiCtaScene,

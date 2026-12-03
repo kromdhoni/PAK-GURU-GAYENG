@@ -22,7 +22,7 @@ import { PakGuruMascot } from "../components/PakGuruMascot";
 import sinyal5gData from "../data/sinyal5gData.json";
 import { FONT_MONO, FONT_SANS } from "../lib/fonts";
 import { SfxCue } from "../lib/sfx";
-import { Captions } from "./klik-link/Captions";
+import { Captions } from "../components/Captions";
 import { City5G3DStage } from "./sinyal-5g-3d/City5G3DStage";
 
 const SKY_DARK = "#0F172A";

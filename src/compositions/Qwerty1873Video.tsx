@@ -20,7 +20,7 @@ import {
 import qwerty1873Data from "../data/qwerty1873Data.json";
 import { FONT_MONO, FONT_SANS } from "../lib/fonts";
 import { SfxCue } from "../lib/sfx";
-import { Captions } from "./klik-link/Captions";
+import { Captions } from "../components/Captions";
 import { Qwerty3DStage } from "./qwerty-1873/Qwerty3DStage";
 
 const EMERALD = "#10B981";

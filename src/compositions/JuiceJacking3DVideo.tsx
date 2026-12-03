@@ -24,7 +24,7 @@ import {
 import juiceJackingData from "../data/juiceJackingData.json";
 import { FONT_MONO, FONT_SANS } from "../lib/fonts";
 import { SfxCue } from "../lib/sfx";
-import { Captions } from "./klik-link/Captions";
+import { Captions } from "../components/Captions";
 import { AirportLounge3DStage } from "./juice-jacking-3d/AirportLounge3DStage";
 
 const CORAL = "#FB7185";

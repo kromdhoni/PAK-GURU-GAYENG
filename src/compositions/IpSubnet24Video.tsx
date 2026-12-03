@@ -13,7 +13,7 @@ import { slide } from "@remotion/transitions/slide";
 import ipSubnet24Data from "../data/ipSubnet24Data.json";
 import { FONT_SANS } from "../lib/fonts";
 import { SfxCue } from "../lib/sfx";
-import { Captions } from "./klik-link/Captions";
+import { Captions } from "../components/Captions";
 import {
   IpAnatomyScene,
   IpConflictScene,
