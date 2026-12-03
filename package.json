@@ -23,7 +23,8 @@
     "render:wifihack": "remotion render WifiHackVideo out/bahaya-mbanking-wifi-gratis-kafe-2d.mp4",
     "render:juice3d": "remotion render JuiceJacking3DVideo out/bahaya-charger-umum-juice-jacking-3d.mp4 --timeout=120000",
     "render:starter": "remotion render TikTokStarter out/tiktok-starter.mp4",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\""
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",
@@ -39,6 +40,7 @@
     "three": "^0.187.0"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "typescript": "^7.0.2"
   }

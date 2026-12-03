@@ -32,6 +32,10 @@ import {
   WifiHackVideo,
 } from "./compositions/WifiHackVideo";
 import { WifiLemotVideo } from "./compositions/WifiLemotVideo";
+import {
+  durationFromScenesWithTransitions,
+  durationFromTotalMs,
+} from "./lib/duration";
 import bug1947Data from "./data/bug1947Data.json";
 import cloud3dData from "./data/cloud3dData.json";
 import fiberOptikData from "./data/fiberOptikData.json";
@@ -50,77 +54,75 @@ import wifiHackData from "./data/wifiHackData.json";
 import wifiLemotData from "./data/wifiLemotData.json";
 
 const FPS = 30;
-const JUICE_JACKING_3D_DURATION_FRAMES = Math.ceil(
-  (juiceJackingData.totalDurationMs / 1000) * FPS
+const JUICE_JACKING_3D_DURATION_FRAMES = durationFromTotalMs(
+  juiceJackingData.totalDurationMs,
+  FPS
 );
-const WIFIHACK_DURATION_FRAMES =
-  wifiHackData.scenes.reduce(
-    (sum, s) => sum + Math.round((s.durationMs / 1000) * FPS),
-    0
-  ) -
-  (wifiHackData.scenes.length - 1) * WIFIHACK_TRANSITION_FRAMES +
-  12;
-const IP24_DURATION_FRAMES =
-  ipSubnet24Data.scenes.reduce(
-    (sum, s) => sum + Math.round((s.durationMs / 1000) * FPS),
-    0
-  ) -
-  (ipSubnet24Data.scenes.length - 1) * IP24_TRANSITION_FRAMES +
-  12;
-const KABEL_CROSSOVER_DURATION_FRAMES =
-  kabelCrossoverData.scenes.reduce(
-    (sum, s) => sum + Math.round((s.durationMs / 1000) * FPS),
-    0
-  ) -
-  (kabelCrossoverData.scenes.length - 1) * CROSSOVER_TRANSITION_FRAMES +
-  12;
-const KABEL_STRAIGHT_DURATION_FRAMES =
-  kabelStraightData.scenes.reduce(
-    (sum, s) => sum + Math.round((s.durationMs / 1000) * FPS),
-    0
-  ) -
-  (kabelStraightData.scenes.length - 1) * STRAIGHT_TRANSITION_FRAMES +
-  12;
-const QWERTY_1873_DURATION_FRAMES = Math.ceil(
-  (qwerty1873Data.totalDurationMs / 1000) * FPS
+const WIFIHACK_DURATION_FRAMES = durationFromScenesWithTransitions(
+  wifiHackData.scenes,
+  WIFIHACK_TRANSITION_FRAMES,
+  FPS
 );
-const BUG_1947_DURATION_FRAMES = Math.ceil(
-  (bug1947Data.totalDurationMs / 1000) * FPS
+const IP24_DURATION_FRAMES = durationFromScenesWithTransitions(
+  ipSubnet24Data.scenes,
+  IP24_TRANSITION_FRAMES,
+  FPS
 );
-const SINYAL_5G_3D_DURATION_FRAMES = Math.ceil(
-  (sinyal5gData.totalDurationMs / 1000) * FPS
+const KABEL_CROSSOVER_DURATION_FRAMES = durationFromScenesWithTransitions(
+  kabelCrossoverData.scenes,
+  CROSSOVER_TRANSITION_FRAMES,
+  FPS
 );
-const CLOUD_3D_DURATION_FRAMES = Math.ceil(
-  (cloud3dData.totalDurationMs / 1000) * FPS
+const KABEL_STRAIGHT_DURATION_FRAMES = durationFromScenesWithTransitions(
+  kabelStraightData.scenes,
+  STRAIGHT_TRANSITION_FRAMES,
+  FPS
 );
-const SEJARAH_WIFI_DURATION_FRAMES =
-  sejarahWifiData.scenes.reduce(
-    (sum, s) => sum + Math.round((s.durationMs / 1000) * FPS),
-    0
-  ) -
-  (sejarahWifiData.scenes.length - 1) * HISTORY_TRANSITION_FRAMES +
-  12;
-const PHISHING_DURATION_FRAMES =
-  phishingData.scenes.reduce(
-    (sum, s) => sum + Math.round((s.durationMs / 1000) * FPS),
-    0
-  ) -
-  (phishingData.scenes.length - 1) * TRANSITION_FRAMES +
-  12;
-const LAPTOP_LEMOT_DURATION_FRAMES = Math.ceil(
-  (laptopLemotData.totalDurationMs / 1000) * FPS
+const QWERTY_1873_DURATION_FRAMES = durationFromTotalMs(
+  qwerty1873Data.totalDurationMs,
+  FPS
 );
-const PERANGKAT_JARINGAN_DURATION_FRAMES = Math.ceil(
-  (perangkatJaringanData.totalDurationMs / 1000) * FPS
+const BUG_1947_DURATION_FRAMES = durationFromTotalMs(
+  bug1947Data.totalDurationMs,
+  FPS
 );
-const FIBER_OPTIK_DURATION_FRAMES = Math.ceil(
-  (fiberOptikData.totalDurationMs / 1000) * FPS
+const SINYAL_5G_3D_DURATION_FRAMES = durationFromTotalMs(
+  sinyal5gData.totalDurationMs,
+  FPS
 );
-const WIFI_LEMOT_DURATION_FRAMES = Math.ceil(
-  (wifiLemotData.totalDurationMs / 1000) * FPS
+const CLOUD_3D_DURATION_FRAMES = durationFromTotalMs(
+  cloud3dData.totalDurationMs,
+  FPS
 );
-const KLIK_LINK_DURATION_FRAMES = Math.ceil(
-  (klikLinkData.totalDurationMs / 1000) * FPS
+const SEJARAH_WIFI_DURATION_FRAMES = durationFromScenesWithTransitions(
+  sejarahWifiData.scenes,
+  HISTORY_TRANSITION_FRAMES,
+  FPS
+);
+const PHISHING_DURATION_FRAMES = durationFromScenesWithTransitions(
+  phishingData.scenes,
+  TRANSITION_FRAMES,
+  FPS
+);
+const LAPTOP_LEMOT_DURATION_FRAMES = durationFromTotalMs(
+  laptopLemotData.totalDurationMs,
+  FPS
+);
+const PERANGKAT_JARINGAN_DURATION_FRAMES = durationFromTotalMs(
+  perangkatJaringanData.totalDurationMs,
+  FPS
+);
+const FIBER_OPTIK_DURATION_FRAMES = durationFromTotalMs(
+  fiberOptikData.totalDurationMs,
+  FPS
+);
+const WIFI_LEMOT_DURATION_FRAMES = durationFromTotalMs(
+  wifiLemotData.totalDurationMs,
+  FPS
+);
+const KLIK_LINK_DURATION_FRAMES = durationFromTotalMs(
+  klikLinkData.totalDurationMs,
+  FPS
 );
 
 export const RemotionRoot: React.FC = () => {
