@@ -1,6 +1,7 @@
 import React from "react";
 import { spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { findActiveWordIndex, getChunkStart, type WordTiming } from "../lib/captions";
+import { theme } from "../lib/theme";
 
 export type { WordTiming };
 
@@ -13,7 +14,7 @@ const WORDS_PER_CHUNK = 4;
 
 export const Captions: React.FC<CaptionsProps> = ({
   words,
-  accentColor = "#38BDF8",
+  accentColor = theme.cyan,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -76,7 +77,7 @@ export const Captions: React.FC<CaptionsProps> = ({
                 padding: isActive ? "4px 16px" : "4px 4px",
                 borderRadius: 14,
                 backgroundColor: isActive ? accentColor : "transparent",
-                color: isActive ? "#050814" : isSpoken ? "#E2E8F0" : "#94A3B8",
+                color: isActive ? theme.bgDeep : isSpoken ? theme.textFaint : theme.textMuted,
                 transform: isActive ? "scale(1.08)" : "scale(1)",
                 transition: "none",
                 textShadow: isActive
