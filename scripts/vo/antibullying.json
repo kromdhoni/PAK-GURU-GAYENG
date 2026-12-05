@@ -1,0 +1,39 @@
+{
+  "key": "antibullying",
+  "audioPrefix": "antibullying-",
+  "dataFile": "src/data/antibullyingData.json",
+  "voice": {
+    "preset": true
+  },
+  "timingStyle": "global",
+  "tailMs": 600,
+  "scenePauseMs": 450,
+  "retryAttempts": 4,
+  "decimalPlaces": 0,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Satu komentar jahat bisa bikin seseorang diam seharian. Sebelum kamu kirim, tunggu tiga detik."
+    },
+    {
+      "id": "impact",
+      "text": "Dina membaca komentar itu di layar hp-nya. Matanya berubah, bahunya turun. Satu baris teks, tapi rasanya seperti semua orang menatap."
+    },
+    {
+      "id": "choice",
+      "text": "Di detik ketiga, kamu punya tiga pilihan: kirim, hapus, atau lapor. Gunanya bukan jadi pahlawan — cuma berhenti sejenak."
+    },
+    {
+      "id": "ripple",
+      "text": "Kalau dikirim, komentar itu nggak berhenti di satu orang. Dia menyebar, menggandakan, dan ikut dibawa pulang."
+    },
+    {
+      "id": "action",
+      "text": "Lapor, blokir, lalu kirim satu pesan ramah ke korban. Satu tindakan saksi cukup untuk memutus rantai itu."
+    },
+    {
+      "id": "cta",
+      "text": "Jadi: tiga detik sebelum kirim. Simpan videonya, dan tag teman yang perlu mengingatnya. Pak Guru Gayeng."
+    }
+  ]
+}

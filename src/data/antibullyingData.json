@@ -1,0 +1,573 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+12%",
+  "pitch": "+2Hz",
+  "totalDurationMs": 46087,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Satu komentar jahat bisa bikin seseorang diam seharian. Sebelum kamu kirim, tunggu tiga detik.",
+      "audioFile": "audio/antibullying-hook.mp3",
+      "durationMs": 5933,
+      "words": [
+        {
+          "text": "Satu",
+          "startMs": 97,
+          "endMs": 387
+        },
+        {
+          "text": "komentar",
+          "startMs": 388,
+          "endMs": 711
+        },
+        {
+          "text": "jahat",
+          "startMs": 711,
+          "endMs": 1046
+        },
+        {
+          "text": "bisa",
+          "startMs": 1046,
+          "endMs": 1236
+        },
+        {
+          "text": "bikin",
+          "startMs": 1236,
+          "endMs": 1481
+        },
+        {
+          "text": "seseorang",
+          "startMs": 1481,
+          "endMs": 1883
+        },
+        {
+          "text": "diam",
+          "startMs": 1883,
+          "endMs": 2062
+        },
+        {
+          "text": "seharian",
+          "startMs": 2062,
+          "endMs": 2698
+        },
+        {
+          "text": "Sebelum",
+          "startMs": 3440,
+          "endMs": 3786
+        },
+        {
+          "text": "kamu",
+          "startMs": 3786,
+          "endMs": 3965
+        },
+        {
+          "text": "kirim",
+          "startMs": 3965,
+          "endMs": 4389
+        },
+        {
+          "text": "tunggu",
+          "startMs": 4623,
+          "endMs": 4869
+        },
+        {
+          "text": "tiga",
+          "startMs": 4869,
+          "endMs": 5081
+        },
+        {
+          "text": "detik",
+          "startMs": 5081,
+          "endMs": 5483
+        }
+      ],
+      "globalStartMs": 0,
+      "globalEndMs": 5933
+    },
+    {
+      "id": "impact",
+      "text": "Dina membaca komentar itu di layar hp-nya. Matanya berubah, bahunya turun. Satu baris teks, tapi rasanya seperti semua orang menatap.",
+      "audioFile": "audio/antibullying-impact.mp3",
+      "durationMs": 8912,
+      "words": [
+        {
+          "text": "Dina",
+          "startMs": 97,
+          "endMs": 365
+        },
+        {
+          "text": "membaca",
+          "startMs": 365,
+          "endMs": 678
+        },
+        {
+          "text": "komentar",
+          "startMs": 678,
+          "endMs": 979
+        },
+        {
+          "text": "itu",
+          "startMs": 979,
+          "endMs": 1225
+        },
+        {
+          "text": "di",
+          "startMs": 1225,
+          "endMs": 1336
+        },
+        {
+          "text": "layar",
+          "startMs": 1336,
+          "endMs": 1571
+        },
+        {
+          "text": "hp-nya",
+          "startMs": 1571,
+          "endMs": 2140
+        },
+        {
+          "text": "Matanya",
+          "startMs": 2882,
+          "endMs": 3262
+        },
+        {
+          "text": "berubah",
+          "startMs": 3262,
+          "endMs": 3820
+        },
+        {
+          "text": "bahunya",
+          "startMs": 3998,
+          "endMs": 4378
+        },
+        {
+          "text": "turun",
+          "startMs": 4378,
+          "endMs": 4835
+        },
+        {
+          "text": "Satu",
+          "startMs": 5583,
+          "endMs": 5862
+        },
+        {
+          "text": "baris",
+          "startMs": 5862,
+          "endMs": 6074
+        },
+        {
+          "text": "teks",
+          "startMs": 6074,
+          "endMs": 6476
+        },
+        {
+          "text": "tapi",
+          "startMs": 6699,
+          "endMs": 6922
+        },
+        {
+          "text": "rasanya",
+          "startMs": 6922,
+          "endMs": 7279
+        },
+        {
+          "text": "seperti",
+          "startMs": 7279,
+          "endMs": 7570
+        },
+        {
+          "text": "semua",
+          "startMs": 7570,
+          "endMs": 7815
+        },
+        {
+          "text": "orang",
+          "startMs": 7815,
+          "endMs": 7971
+        },
+        {
+          "text": "menatap",
+          "startMs": 7971,
+          "endMs": 8462
+        }
+      ],
+      "globalStartMs": 5933,
+      "globalEndMs": 14845
+    },
+    {
+      "id": "choice",
+      "text": "Di detik ketiga, kamu punya tiga pilihan: kirim, hapus, atau lapor. Gunanya bukan jadi pahlawan — cuma berhenti sejenak.",
+      "audioFile": "audio/antibullying-choice.mp3",
+      "durationMs": 8589,
+      "words": [
+        {
+          "text": "Di",
+          "startMs": 97,
+          "endMs": 242
+        },
+        {
+          "text": "detik",
+          "startMs": 242,
+          "endMs": 443
+        },
+        {
+          "text": "ketiga",
+          "startMs": 443,
+          "endMs": 968
+        },
+        {
+          "text": "kamu",
+          "startMs": 1213,
+          "endMs": 1437
+        },
+        {
+          "text": "punya",
+          "startMs": 1437,
+          "endMs": 1638
+        },
+        {
+          "text": "tiga",
+          "startMs": 1638,
+          "endMs": 1827
+        },
+        {
+          "text": "pilihan",
+          "startMs": 1827,
+          "endMs": 2341
+        },
+        {
+          "text": "kirim",
+          "startMs": 2575,
+          "endMs": 3044
+        },
+        {
+          "text": "hapus",
+          "startMs": 3256,
+          "endMs": 3814
+        },
+        {
+          "text": "atau",
+          "startMs": 3970,
+          "endMs": 4227
+        },
+        {
+          "text": "lapor",
+          "startMs": 4227,
+          "endMs": 4696
+        },
+        {
+          "text": "Gunanya",
+          "startMs": 5438,
+          "endMs": 5851
+        },
+        {
+          "text": "bukan",
+          "startMs": 5851,
+          "endMs": 6074
+        },
+        {
+          "text": "jadi",
+          "startMs": 6074,
+          "endMs": 6242
+        },
+        {
+          "text": "pahlawan",
+          "startMs": 6242,
+          "endMs": 6855
+        },
+        {
+          "text": "cuma",
+          "startMs": 7101,
+          "endMs": 7324
+        },
+        {
+          "text": "berhenti",
+          "startMs": 7324,
+          "endMs": 7614
+        },
+        {
+          "text": "sejenak",
+          "startMs": 7614,
+          "endMs": 8139
+        }
+      ],
+      "globalStartMs": 14845,
+      "globalEndMs": 23434
+    },
+    {
+      "id": "ripple",
+      "text": "Kalau dikirim, komentar itu nggak berhenti di satu orang. Dia menyebar, menggandakan, dan ikut dibawa pulang.",
+      "audioFile": "audio/antibullying-ripple.mp3",
+      "durationMs": 7093,
+      "words": [
+        {
+          "text": "Kalau",
+          "startMs": 97,
+          "endMs": 309
+        },
+        {
+          "text": "dikirim",
+          "startMs": 309,
+          "endMs": 812
+        },
+        {
+          "text": "komentar",
+          "startMs": 1068,
+          "endMs": 1392
+        },
+        {
+          "text": "itu",
+          "startMs": 1392,
+          "endMs": 1582
+        },
+        {
+          "text": "nggak",
+          "startMs": 1582,
+          "endMs": 1704
+        },
+        {
+          "text": "berhenti",
+          "startMs": 1704,
+          "endMs": 2039
+        },
+        {
+          "text": "di",
+          "startMs": 2039,
+          "endMs": 2117
+        },
+        {
+          "text": "satu",
+          "startMs": 2117,
+          "endMs": 2341
+        },
+        {
+          "text": "orang",
+          "startMs": 2341,
+          "endMs": 2765
+        },
+        {
+          "text": "Dia",
+          "startMs": 3507,
+          "endMs": 3719
+        },
+        {
+          "text": "menyebar",
+          "startMs": 3719,
+          "endMs": 4255
+        },
+        {
+          "text": "menggandakan",
+          "startMs": 4478,
+          "endMs": 5204
+        },
+        {
+          "text": "dan",
+          "startMs": 5460,
+          "endMs": 5661
+        },
+        {
+          "text": "ikut",
+          "startMs": 5661,
+          "endMs": 5907
+        },
+        {
+          "text": "dibawa",
+          "startMs": 5907,
+          "endMs": 6197
+        },
+        {
+          "text": "pulang",
+          "startMs": 6197,
+          "endMs": 6643
+        }
+      ],
+      "globalStartMs": 23434,
+      "globalEndMs": 30527
+    },
+    {
+      "id": "action",
+      "text": "Lapor, blokir, lalu kirim satu pesan ramah ke korban. Satu tindakan saksi cukup untuk memutus rantai itu.",
+      "audioFile": "audio/antibullying-action.mp3",
+      "durationMs": 7060,
+      "words": [
+        {
+          "text": "Lapor",
+          "startMs": 106,
+          "endMs": 608
+        },
+        {
+          "text": "blokir",
+          "startMs": 831,
+          "endMs": 1389
+        },
+        {
+          "text": "lalu",
+          "startMs": 1657,
+          "endMs": 1869
+        },
+        {
+          "text": "kirim",
+          "startMs": 1869,
+          "endMs": 2081
+        },
+        {
+          "text": "satu",
+          "startMs": 2081,
+          "endMs": 2271
+        },
+        {
+          "text": "pesan",
+          "startMs": 2271,
+          "endMs": 2528
+        },
+        {
+          "text": "ramah",
+          "startMs": 2528,
+          "endMs": 2762
+        },
+        {
+          "text": "ke",
+          "startMs": 2762,
+          "endMs": 2840
+        },
+        {
+          "text": "korban",
+          "startMs": 2840,
+          "endMs": 3365
+        },
+        {
+          "text": "Satu",
+          "startMs": 4110,
+          "endMs": 4400
+        },
+        {
+          "text": "tindakan",
+          "startMs": 4400,
+          "endMs": 4791
+        },
+        {
+          "text": "saksi",
+          "startMs": 4791,
+          "endMs": 5070
+        },
+        {
+          "text": "cukup",
+          "startMs": 5070,
+          "endMs": 5371
+        },
+        {
+          "text": "untuk",
+          "startMs": 5371,
+          "endMs": 5583
+        },
+        {
+          "text": "memutus",
+          "startMs": 5583,
+          "endMs": 5940
+        },
+        {
+          "text": "rantai",
+          "startMs": 5940,
+          "endMs": 6186
+        },
+        {
+          "text": "itu",
+          "startMs": 6186,
+          "endMs": 6610
+        }
+      ],
+      "globalStartMs": 30527,
+      "globalEndMs": 37587
+    },
+    {
+      "id": "cta",
+      "text": "Jadi: tiga detik sebelum kirim. Simpan videonya, dan tag teman yang perlu mengingatnya. Pak Guru Gayeng.",
+      "audioFile": "audio/antibullying-cta.mp3",
+      "durationMs": 7900,
+      "words": [
+        {
+          "text": "Jadi",
+          "startMs": 97,
+          "endMs": 678
+        },
+        {
+          "text": "tiga",
+          "startMs": 912,
+          "endMs": 1146
+        },
+        {
+          "text": "detik",
+          "startMs": 1146,
+          "endMs": 1403
+        },
+        {
+          "text": "sebelum",
+          "startMs": 1403,
+          "endMs": 1693
+        },
+        {
+          "text": "kirim",
+          "startMs": 1693,
+          "endMs": 2140
+        },
+        {
+          "text": "Simpan",
+          "startMs": 2882,
+          "endMs": 3206
+        },
+        {
+          "text": "videonya",
+          "startMs": 3206,
+          "endMs": 3842
+        },
+        {
+          "text": "dan",
+          "startMs": 4088,
+          "endMs": 4300
+        },
+        {
+          "text": "tag",
+          "startMs": 4300,
+          "endMs": 4433
+        },
+        {
+          "text": "teman",
+          "startMs": 4434,
+          "endMs": 4679
+        },
+        {
+          "text": "yang",
+          "startMs": 4679,
+          "endMs": 4802
+        },
+        {
+          "text": "perlu",
+          "startMs": 4802,
+          "endMs": 4991
+        },
+        {
+          "text": "mengingatnya",
+          "startMs": 4992,
+          "endMs": 5639
+        },
+        {
+          "text": "Pak",
+          "startMs": 6389,
+          "endMs": 6679
+        },
+        {
+          "text": "Guru",
+          "startMs": 6679,
+          "endMs": 6914
+        },
+        {
+          "text": "Gayeng",
+          "startMs": 6914,
+          "endMs": 7450
+        }
+      ],
+      "globalStartMs": 37587,
+      "globalEndMs": 45487
+    }
+  ]
+}
