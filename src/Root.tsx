@@ -1,5 +1,6 @@
 import React from "react";
 import { Composition } from "remotion";
+import { AntibullyingVideo } from "./compositions/AntibullyingVideo";
 import { Bug1947Video } from "./compositions/Bug1947Video";
 import { Cloud3DVideo } from "./compositions/Cloud3DVideo";
 import { FiberOptikVideo } from "./compositions/FiberOptikVideo";
@@ -36,6 +37,7 @@ import {
   durationFromScenesWithTransitions,
   durationFromTotalMs,
 } from "./lib/duration";
+import antibullyingData from "./data/antibullyingData.json";
 import bug1947Data from "./data/bug1947Data.json";
 import cloud3dData from "./data/cloud3dData.json";
 import fiberOptikData from "./data/fiberOptikData.json";
@@ -54,6 +56,11 @@ import wifiHackData from "./data/wifiHackData.json";
 import wifiLemotData from "./data/wifiLemotData.json";
 
 const FPS = 30;
+const ANTIBULLYING_DURATION_FRAMES = durationFromScenesWithTransitions(
+  antibullyingData.scenes,
+  10,
+  FPS
+);
 const JUICE_JACKING_3D_DURATION_FRAMES = durationFromTotalMs(
   juiceJackingData.totalDurationMs,
   FPS
@@ -128,6 +135,14 @@ const KLIK_LINK_DURATION_FRAMES = durationFromTotalMs(
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="AntibullyingVideo"
+        component={AntibullyingVideo}
+        durationInFrames={ANTIBULLYING_DURATION_FRAMES}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="JuiceJacking3DVideo"
         component={JuiceJacking3DVideo}
