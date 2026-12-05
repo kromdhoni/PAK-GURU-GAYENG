@@ -1,6 +1,6 @@
 import React from "react";
 import { Composition } from "remotion";
-import { AntibullyingVideo } from "./compositions/AntibullyingVideo";
+import { AntibullyingVideo, TRANSITION_FRAMES as ANTIBULLYING_TRANSITION_FRAMES } from "./compositions/AntibullyingVideo";
 import { Bug1947Video } from "./compositions/Bug1947Video";
 import { Cloud3DVideo } from "./compositions/Cloud3DVideo";
 import { FiberOptikVideo } from "./compositions/FiberOptikVideo";
@@ -58,7 +58,7 @@ import wifiLemotData from "./data/wifiLemotData.json";
 const FPS = 30;
 const ANTIBULLYING_DURATION_FRAMES = durationFromScenesWithTransitions(
   antibullyingData.scenes,
-  10,
+  ANTIBULLYING_TRANSITION_FRAMES,
   FPS
 );
 const JUICE_JACKING_3D_DURATION_FRAMES = durationFromTotalMs(

@@ -20,8 +20,9 @@ export const TRANSITION_FRAMES = 10;
 const MOTION_BLUR = { shutterAngle: 180, samples: 8 } as const;
 
 type SceneComponent = React.FC<{ words: WordTiming[] }>;
+type SceneId = "hook" | "impact" | "choice" | "ripple" | "action" | "cta";
 
-const SCENE_COMPONENTS: Record<string, SceneComponent> = {
+const SCENE_COMPONENTS: Record<SceneId, SceneComponent> = {
   hook: HookScene,
   impact: ImpactScene,
   choice: ChoiceScene,
@@ -88,7 +89,7 @@ export const AntibullyingVideo: React.FC = () => {
     >
       <TransitionSeries>
         {scenes.map((scene, idx) => {
-          const Scene = SCENE_COMPONENTS[scene.id];
+          const Scene = SCENE_COMPONENTS[scene.id as SceneId];
           const duration = Math.round((scene.durationMs / 1000) * fps);
 
           const transition =
