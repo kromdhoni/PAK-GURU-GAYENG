@@ -5,6 +5,7 @@ import { PakGuruMascot } from "../../../components/PakGuruMascot";
 import { FONT_DISPLAY, FONT_SANS } from "../../../lib/fonts";
 import { SfxCue } from "../../../lib/sfx";
 import { theme } from "../../../lib/theme";
+import { SceneBackdrop } from "../components/SceneBackdrop";
 
 export type CtaSceneProps = { words: WordTiming[] };
 
@@ -36,10 +37,9 @@ export const CtaScene: React.FC<CtaSceneProps> = ({ words }) => {
         position: "absolute",
         inset: 0,
         overflow: "hidden",
-        background:
-          "radial-gradient(circle at 50% 30%, #15283B 0%, #0B1320 58%, #050814 100%)",
       }}
     >
+      <SceneBackdrop tone="emerald" />
       <div
         style={{
           position: "absolute",

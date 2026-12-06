@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { backdropPalette, orbOffset } from "./sceneBackdrop.ts";
+import { backdropPalette, orbOffset } from "./backdropPalette.ts";
 
 test("each tone has a distinct glow palette over a shared dark base", () => {
   const tones = ["rose", "amber", "emerald"] as const;

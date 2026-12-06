@@ -5,6 +5,7 @@ import { FONT_DISPLAY, FONT_SANS } from "../../../lib/fonts";
 import { SfxCue } from "../../../lib/sfx";
 import { theme } from "../../../lib/theme";
 import { ChoiceButtons } from "../components/ChoiceButtons";
+import { SceneBackdrop } from "../components/SceneBackdrop";
 import { CharacterRig } from "../rig/CharacterRig";
 
 export type ActionSceneProps = { words: WordTiming[] };
@@ -28,10 +29,9 @@ export const ActionScene: React.FC<ActionSceneProps> = ({ words }) => {
         position: "absolute",
         inset: 0,
         overflow: "hidden",
-        background:
-          "radial-gradient(circle at 50% 38%, #123329 0%, #0B1320 58%, #050814 100%)",
       }}
     >
+      <SceneBackdrop tone="emerald" />
       <div
         style={{
           position: "absolute",

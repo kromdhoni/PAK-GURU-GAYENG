@@ -5,6 +5,7 @@ import { FONT_DISPLAY, FONT_SANS } from "../../../lib/fonts";
 import { SfxCue } from "../../../lib/sfx";
 import { theme } from "../../../lib/theme";
 import { CommentCard } from "../components/CommentCard";
+import { SceneBackdrop } from "../components/SceneBackdrop";
 import { CharacterRig } from "../rig/CharacterRig";
 
 export type RippleSceneProps = { words: WordTiming[] };
@@ -60,10 +61,9 @@ export const RippleScene: React.FC<RippleSceneProps> = ({ words }) => {
         position: "absolute",
         inset: 0,
         overflow: "hidden",
-        background:
-          "radial-gradient(circle at 62% 34%, #241A2B 0%, #0B1320 60%, #050814 100%)",
       }}
     >
+      <SceneBackdrop tone="rose" />
       <SfxCue name="whoosh" from={spreadFrom} />
       <SfxCue name="pop" from={beatFrame("menggandakan", 4478)} />
       <SfxCue name="pop" from={beatFrame("pulang", 6197)} />

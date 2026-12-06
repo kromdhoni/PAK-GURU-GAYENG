@@ -5,6 +5,7 @@ import { FONT_DISPLAY, FONT_SANS } from "../../../lib/fonts";
 import { SfxCue } from "../../../lib/sfx";
 import { theme } from "../../../lib/theme";
 import { CommentCard } from "../components/CommentCard";
+import { SceneBackdrop } from "../components/SceneBackdrop";
 import { CharacterRig } from "../rig/CharacterRig";
 
 export type ImpactSceneProps = { words: WordTiming[] };
@@ -35,10 +36,9 @@ export const ImpactScene: React.FC<ImpactSceneProps> = ({ words }) => {
         position: "absolute",
         inset: 0,
         overflow: "hidden",
-        background:
-          "radial-gradient(circle at 50% 42%, #20182C 0%, #0B1320 58%, #050814 100%)",
       }}
     >
+      <SceneBackdrop tone="rose" />
       <div
         style={{
           position: "absolute",

@@ -6,6 +6,7 @@ import { FONT_DISPLAY, FONT_SANS } from "../../../lib/fonts";
 import { SfxCue } from "../../../lib/sfx";
 import { theme } from "../../../lib/theme";
 import { CommentCard } from "../components/CommentCard";
+import { SceneBackdrop } from "../components/SceneBackdrop";
 
 export type HookSceneProps = { words: WordTiming[] };
 
@@ -32,10 +33,9 @@ export const HookScene: React.FC<HookSceneProps> = ({ words }) => {
         position: "absolute",
         inset: 0,
         overflow: "hidden",
-        background:
-          "radial-gradient(circle at 50% 32%, #16243A 0%, #0B1320 56%, #050814 100%)",
       }}
     >
+      <SceneBackdrop tone="amber" />
       <div
         style={{
           position: "absolute",

@@ -3,7 +3,7 @@ import { noise } from "@remotion/effects/noise";
 import { paper } from "@remotion/effects/paper";
 import { vignette } from "@remotion/effects/vignette";
 import { HtmlInCanvas, useCurrentFrame } from "remotion";
-import { backdropPalette, orbOffset, type SceneTone } from "./sceneBackdrop";
+import { backdropPalette, orbOffset, type SceneTone } from "./backdropPalette";
 
 export type SceneBackdropProps = { tone: SceneTone };
 

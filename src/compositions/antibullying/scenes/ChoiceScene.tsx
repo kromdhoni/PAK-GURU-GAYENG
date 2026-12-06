@@ -6,6 +6,7 @@ import { SfxCue } from "../../../lib/sfx";
 import { theme } from "../../../lib/theme";
 import { ChoiceButtons } from "../components/ChoiceButtons";
 import { CountdownRing } from "../components/CountdownRing";
+import { SceneBackdrop } from "../components/SceneBackdrop";
 
 export type ChoiceSceneProps = { words: WordTiming[] };
 
@@ -34,10 +35,9 @@ export const ChoiceScene: React.FC<ChoiceSceneProps> = ({ words }) => {
         position: "absolute",
         inset: 0,
         overflow: "hidden",
-        background:
-          "radial-gradient(circle at 50% 30%, #1A2238 0%, #0B1320 60%, #050814 100%)",
       }}
     >
+      <SceneBackdrop tone="amber" />
       <div
         style={{
           position: "absolute",
