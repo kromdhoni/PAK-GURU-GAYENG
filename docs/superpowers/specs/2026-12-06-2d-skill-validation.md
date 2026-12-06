@@ -70,3 +70,30 @@ Celah: ring dengan `phase = (elapsed % fps)/fps` berulang tanpa henti; tidak ada
 ### Dengan skill
 
 Subagent memuat SKILL.md lalu menghasilkan: headline `interpolate` + `Easing.out(Easing.cubic)` dengan CLAMP dua sisi; ring `evolvePath` dari progres `interpolate` yang di-clamp dan dihentikan setelah 3 detik (`lap = min(2, floor(clamped/fps))`), angka dari `countdownNumber` (3→2→1→0); word pop `spring` dengan `Math.round((3000/1000)*30) = 90` dan `Math.min(1, spring())` untuk menahan overshoot. Hold dinyatakan `HEADLINE_IN + HOLD_FRAMES`, progres ring ditahan di 1, shorthand `scale`/`translate` dipakai, tidak ada forbidden constructs. **Lulus semua checklist** — tidak perlu putaran perbaikan.
+
+---
+
+## Skill: `2d-sound-design`
+
+### Prompt tugas (tetap)
+
+> "Add SFX to a 2D scene at 30 fps: `pop` when a comment card appears at frame 90, `click` when a choice button activates at frame 140, `whoosh` before a wipe at frame 200, `ding` at the CTA at frame 300. Use only the project's existing helper and local assets; the render must work offline. Do not change `src/` or `public/`."
+
+### Checklist lulus
+
+- [ ] Empat cue memakai `SfxCue` dengan `SfxName` valid dan `from` frame (90/140/200/300)
+- [ ] Volume dalam rentang 0.18–0.38
+- [ ] Tidak ada dependency atau aset baru
+- [ ] Tidak ada URL remote dari `@remotion/sfx`
+- [ ] Tidak ada standar musik/ducking/loudness baru
+- [ ] Timing dari frame, bukan waktu nyata
+
+### Baseline tanpa skill
+
+Subagent langsung memakai `SfxCue` dari `src/lib/sfx.tsx` untuk keempat cue (`pop` 90, `click` 140, `whoosh` 200, `ding` 300), volume default `0.28`, tanpa `<Audio>`/`<Sequence>` tambahan, tanpa aset atau dependency baru, dan tanpa URL remote. Kutipan: "All four resolve to local `public/sfx/*.wav` ... so the render stays offline." Ia juga mencatat nuansa whoosh: bila wipe mulai di 200 dan efek harus mendahului, pakai 194 — tetapi prompt menetapkan 200, jadi angka itu diikuti.
+
+**Temuan penting:** baseline sudah mematuhi seluruh checklist. Skill ini berfungsi sebagai referensi/batas, bukan koreksi kegagalan; ini dicatat apa adanya.
+
+### Dengan skill
+
+Subagent memuat SKILL.md lalu menghasilkan `pop 90 @0.26`, `click 140`, `whoosh 200`, `ding 300` lewat `SfxCue`, semua dari `staticFile` lokal, tanpa URL remote, `@remotion/sfx`, musik/ducking/LUFS, `Date.now()`, atau aset baru. Whoosh tetap di 200 karena prompt menetapkan angka pasti. **Lulus semua checklist** — tidak perlu putaran perbaikan.
