@@ -321,6 +321,15 @@ Pak Guru hanya muncul di scene Hook dan CTA; Bima hanya siluet tanpa wajah di
 scene Ripple. Tidak ada file lama yang perlu ditimpa; pola ini mengikuti
 struktur video lain di workspace.
 
+Polish visual (Desember 2026): keenam scene memakai
+`components/SceneBackdrop.tsx` (helper `backdropPalette.ts`) untuk gradient
+berlapis, dot-grid, dua glow orb, dan efek ringan `paper`/`vignette`/`noise`
+yang hanya diterapkan ke latar — teks dan karakter tetap tajam. Caption kini
+memakai shorthand `scale`/`translate` dan `wordPop` per kata. Glow tombol aktif
+hanya satu sumber (CSS `boxShadow`), dan bayangan kaki karakter tidak lagi
+mengikuti napas. QA tambahan: `out/verify/polish-f*.png` dan pasangan
+`polish-det-a.png` / `polish-det-b.png` (SHA256 identik).
+
 ---
 
 ## 14. Catatan tentang tooling AI
