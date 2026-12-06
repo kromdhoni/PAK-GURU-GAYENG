@@ -21,7 +21,7 @@ Jangan pakai untuk rig 3D, `GLTF`, IK, atau fisika — itu ranah terpisah dan di
 
 `shadow → hairBack → torso → armBack → head → hairFront → browL → browR → eyeL → eyeR → mouth → armFront → hand → accent`
 
-Jangan menukar urutan ini. Bayangan kontak harus tetap menempel di lantai dan tidak mewarisi `breath`/`scale` root.
+Jangan menukar urutan ini. Prinsipnya bayangan kontak harus menempel di lantai, bukan ikut bernapas. Implementasi saat ini masih berada di dalam root layer sehingga mewarisi `breath`/`scale`; memindahkannya adalah pekerjaan polish terpisah, jangan diasumsikan sudah selesai.
 
 ## Pose
 
@@ -31,7 +31,7 @@ Jangan menukar urutan ini. Bayangan kontak harus tetap menempel di lantai dan ti
 
 | Elemen | Aturan |
 |---|---|
-| Idle | `breathOffset(frame, fps) = sin((frame/fps)*2π*0.6)*3` → 0.6 Hz, ±3 px. Desain menyebut `scale 1↔1.015`, itu niat visual; helper saat ini belum menerapkannya. |
+| Idle | `breathOffset(frame, fps) = sin((frame/fps)*2π*0.6)*3` → 0.6 Hz, ±3 px. Rig memetakannya ke `scale 0.985↔1.015` lewat `interpolate` ber-easing sinus; helper-nya sendiri hanya menghasilkan px. |
 | Kedip | `isBlinking(frame, offset)` — jendela 5 frame (`BLINK_DURATION_FRAMES`), periodik tiap 75 frame (`BLINK_INTERVAL_FRAMES`). |
 | Eye-lead | `eyeLeadFrame(frame) = max(0, frame-4)` — mata lebih dulu 4 frame (`EYE_LEAD_FRAMES`). |
 | Aksi pada kata | `fromFrame = Math.round((word.startMs/1000)*fps)`. `startMs = 3000` pada 30 fps → frame 90. |

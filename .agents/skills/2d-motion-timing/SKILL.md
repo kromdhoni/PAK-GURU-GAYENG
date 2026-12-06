@@ -36,7 +36,7 @@ const progress = interpolate(frame, [startFrame, startFrame + 15], [0, 1], CLAMP
 
 ## Pola kata (caption)
 
-`WordTiming = {text, startMs, endMs}` ada di `src/lib/captions.ts` bersama `findActiveWordIndex(words, currentMs)` dan `getChunkStart(activeIndex, wordsPerChunk)`. `currentMs = (frame/fps)*1000`. Potongan/default 4 kata; kata aktif diberi `scale` 1→1.08 dengan `spring` yang delay-nya sesuai `word.startMs`.
+`WordTiming = {text, startMs, endMs}` ada di `src/lib/captions.ts` bersama `findActiveWordIndex(words, currentMs)` dan `getChunkStart(activeIndex, wordsPerChunk)`. `currentMs = (frame/fps)*1000`. Potongan/default 4 kata. `Captions.tsx` menypring **container potongan** (0.92→1.0) dengan delay dari frame kata pertama, dan kata aktif diberi `scale` statis 1.08 — jangan menulis ulang sebagai spring per kata. Pola spring per kata (1→1.08, delay `word.startMs`) hanya untuk beat kata mandiri yang baru, bukan untuk `Captions` yang sudah ada.
 
 ## Clamp, hold, dan seek
 
