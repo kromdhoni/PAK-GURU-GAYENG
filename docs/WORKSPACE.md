@@ -330,3 +330,13 @@ Folder `.agent/skills/`, `.agents/skills/`, `skills-lock.json`, `docs/superpower
 ---
 
 *Disusun dari pemeriksaan langsung file: `package.json`, `tsconfig.json`, `remotion.config.ts`, `src/`, `scripts/`, `stories/`, `public/`, dan `out/`.*
+
+---
+
+## 15. Upgrade tooling 2D — 2026-12-06
+
+Tujuh paket Remotion 2D ditambahkan dengan versi eksak **4.0.547**: `@remotion/motion-blur`, `@remotion/noise`, `@remotion/layout-utils`, `@remotion/animation-utils`, `@remotion/rough-notation`, `@remotion/rounded-text-box`, dan `@remotion/sfx`.
+
+Tiga skill buatan workspace (`.agents/skills/`): `2d-character-acting` (acting rig vektor), `2d-motion-timing` (pemilihan easing dan timing dari kata VO), dan `2d-sound-design` (SFX lokal via `SfxCue`). Detail uji ada di `docs/superpowers/specs/2026-12-06-2d-skill-validation.md`.
+
+**Aturan urutan kerja:** semua pekerjaan 3D (`three`, `@react-three/fiber`, `@remotion/three`, skill `r3f-*` / `threejs-*`) ditahan sampai video 2D dinyatakan final. Paket 3D yang sudah ada tidak dihapus, tetapi tidak dipakai untuk produksi 2D.
