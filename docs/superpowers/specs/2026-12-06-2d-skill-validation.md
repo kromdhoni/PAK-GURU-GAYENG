@@ -40,3 +40,33 @@ Subagent yang sama diberi prompt identik setelah SKILL.md dimuat. Hasilnya: `fro
 Putaran perbaikan (satu): SKILL.md awal menyarankan memilih `offset` kedip dari scene — mustahil dengan API `CharacterRig`. Kalimat itu diganti dengan penjelasan batas API dan instruksi untuk menyatakannya sebagai ketidakpastian QA.
 
 Uji ulang setelah perbaikan: subagent baru menghasilkan `fromFrame = 90`, `holdUntil = 100`, `durationInFrames = 101`, eye-lead diwariskan rig (mata 86), kedip dinyatakan tidak bisa dijamin satu (jendela 0–4 dan 75–79 dalam 101 frame), safe area `left/right: 80`, `top: 140`, shorthand `translate`/`scale`, tanpa string `transform`, `transition`/`animation`, `Date.now()`, `setState` per frame, atau 3D. **Lulus semua checklist.**
+
+---
+
+## Skill: `2d-motion-timing`
+
+### Prompt tugas (tetap)
+
+> "In a 30 fps composition, time three beats: a headline entering over 15 frames, a 3-2-1 countdown ring drawn with `evolvePath`, and a caption word pop at `startMs = 3000`. Choose `interpolate`, `spring`, or `Easing` for each and write the TSX. Everything must be seekable to any frame; no CSS transition/animation, `Date.now()`, `setState` per frame, or string `transform`."
+
+### Checklist lulus
+
+- [ ] Linear progress pakai `interpolate` dengan `extrapolateLeft`/`extrapolateRight: "clamp"`
+- [ ] Gerak organik pakai `spring({frame, fps, config})` atau `Easing`
+- [ ] Progress path countdown berasal dari `frame`
+- [ ] Word pop frame = `(3000/1000)*fps = 90`
+- [ ] Semua nilai dari `useCurrentFrame()`
+- [ ] Shorthand CSS dipakai
+- [ ] Tidak ada forbidden constructs
+
+### Baseline tanpa skill
+
+Subagent memakai `interpolate` + `Easing.out(Easing.cubic)` untuk headline 15 frame (clamp dua sisi), `interpolate` + `Easing.inOut(Easing.ease)` untuk fase ring `evolvePath`, dan `spring({damping:14, stiffness:220})` untuk word pop dengan `Math.floor((3000/1000)*fps) = 90`. Semua dari `useCurrentFrame()`, shorthand `scale` dipakai, tidak ada forbidden constructs.
+
+Kutipan: "modulo keeps phase in 0..1; the two `extrapolate*` clamps are belt-and-braces".
+
+Celah: ring dengan `phase = (elapsed % fps)/fps` berulang tanpa henti; tidak ada jendela hold setelah angka terakhir; tidak memakai `countdownNumber` yang sudah ada untuk 3→2→1→0; kata aktif tidak dihubungkan ke `findActiveWordIndex`/`getChunkStart`.
+
+### Dengan skill
+
+Subagent memuat SKILL.md lalu menghasilkan: headline `interpolate` + `Easing.out(Easing.cubic)` dengan CLAMP dua sisi; ring `evolvePath` dari progres `interpolate` yang di-clamp dan dihentikan setelah 3 detik (`lap = min(2, floor(clamped/fps))`), angka dari `countdownNumber` (3→2→1→0); word pop `spring` dengan `Math.round((3000/1000)*30) = 90` dan `Math.min(1, spring())` untuk menahan overshoot. Hold dinyatakan `HEADLINE_IN + HOLD_FRAMES`, progres ring ditahan di 1, shorthand `scale`/`translate` dipakai, tidak ada forbidden constructs. **Lulus semua checklist** — tidak perlu putaran perbaikan.
