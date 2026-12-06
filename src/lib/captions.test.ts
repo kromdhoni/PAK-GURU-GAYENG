@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { findActiveWordIndex, getChunkStart, type WordTiming } from "./captions.ts";
+import { findActiveWordIndex, getChunkStart, wordPop, type WordTiming } from "./captions.ts";
 
 const w = (text: string, startMs: number, endMs: number): WordTiming =>
   ({ text, startMs, endMs });
@@ -20,4 +20,10 @@ test("chunks of 4", () => {
   assert.equal(getChunkStart(0, 4), 0);
   assert.equal(getChunkStart(4, 4), 4);
   assert.equal(getChunkStart(5, 4), 4);
+});
+test("wordPop ramps from 0 to 1 and clamps", () => {
+  assert.equal(wordPop(0, 30, 30), 0);
+  assert.equal(wordPop(30, 30, 30), 0);
+  assert.equal(wordPop(60, 30, 30), 1);
+  assert.equal(wordPop(600, 30, 30), 1);
 });

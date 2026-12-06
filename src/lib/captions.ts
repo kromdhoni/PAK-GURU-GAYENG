@@ -35,3 +35,13 @@ export const getChunkStart = (
   activeIndex: number,
   wordsPerChunk: number
 ): number => Math.floor(activeIndex / wordsPerChunk) * wordsPerChunk;
+
+/** Ease-out 0→1 ramp for an active word, driven only by frame time. */
+export const wordPop = (
+  frame: number,
+  startFrame: number,
+  fps: number
+): number => {
+  const t = Math.min(1, Math.max(0, (frame - startFrame) / (0.35 * fps)));
+  return 1 - Math.pow(1 - t, 3);
+};

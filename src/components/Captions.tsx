@@ -1,6 +1,6 @@
 import React from "react";
 import { spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { findActiveWordIndex, getChunkStart, type WordTiming } from "../lib/captions";
+import { findActiveWordIndex, getChunkStart, wordPop, type WordTiming } from "../lib/captions";
 import { theme } from "../lib/theme";
 
 export type { WordTiming };
@@ -49,7 +49,8 @@ export const Captions: React.FC<CaptionsProps> = ({
     >
       <div
         style={{
-          transform: `scale(${0.92 + pop * 0.08})`,
+          scale: 0.92 + pop * 0.08,
+          translate: `0px ${(1 - pop) * 18}px`,
           display: "flex",
           flexWrap: "wrap",
           justifyContent: "center",
@@ -74,12 +75,14 @@ export const Captions: React.FC<CaptionsProps> = ({
                 fontWeight: 900,
                 lineHeight: 1.2,
                 letterSpacing: -0.5,
-                padding: isActive ? "4px 16px" : "4px 4px",
+                padding: "4px 12px",
                 borderRadius: 14,
                 backgroundColor: isActive ? accentColor : "transparent",
                 color: isActive ? theme.bgDeep : isSpoken ? theme.textFaint : theme.textMuted,
-                transform: isActive ? "scale(1.08)" : "scale(1)",
-                transition: "none",
+                scale: isActive
+                  ? 1 + wordPop(frame, Math.floor((word.startMs / 1000) * fps), fps) * 0.08
+                  : 1,
+                WebkitTextStroke: isActive ? "0px transparent" : "1px rgba(5,8,20,0.85)",
                 textShadow: isActive
                   ? "none"
                   : "0 4px 12px rgba(0, 0, 0, 0.6)",
