@@ -1,6 +1,4 @@
-import React, { useMemo } from "react";
-import { glow } from "@remotion/effects/glow";
-import { Rect } from "@remotion/shapes";
+import React from "react";
 import { spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONT_SANS } from "../../../lib/fonts";
 import { theme } from "../../../lib/theme";
@@ -23,11 +21,6 @@ export type ChoiceButtonsProps = {
 export const ChoiceButtons: React.FC<ChoiceButtonsProps> = ({ activeIndex }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const glowEffects = useMemo(
-    () => [glow({ radius: 24, intensity: 1.5, threshold: 0.12 })],
-    [],
-  );
-
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
       {BUTTONS.map((button, index) => {
@@ -50,16 +43,6 @@ export const ChoiceButtons: React.FC<ChoiceButtonsProps> = ({ activeIndex }) => 
               translate: `${(1 - enter) * -30}px 0px`,
             }}
           >
-            {active ? (
-              <Rect
-                width={WIDTH + 56}
-                height={HEIGHT + 56}
-                cornerRadius={44}
-                fill={button.color}
-                effects={glowEffects}
-                style={{ position: "absolute", left: -28, top: -28, opacity: 0.7 }}
-              />
-            ) : null}
             <div
               style={{
                 position: "absolute",
@@ -70,7 +53,7 @@ export const ChoiceButtons: React.FC<ChoiceButtonsProps> = ({ activeIndex }) => 
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                boxShadow: active ? `0 0 36px ${button.color}88` : "none",
+                boxShadow: active ? `0 0 42px ${button.color}66` : "none",
               }}
             >
               <span

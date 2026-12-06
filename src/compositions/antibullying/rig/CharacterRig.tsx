@@ -130,10 +130,10 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
 
   return (
     <HtmlInCanvas width={RIG_WIDTH} height={RIG_HEIGHT} effects={effects}>
+      <StaticLayer>
+        <ShadowPart />
+      </StaticLayer>
       <Layer part={root} origin={FOOT_ORIGIN}>
-        <StaticLayer>
-          <ShadowPart />
-        </StaticLayer>
         <Layer part={acting.head} origin={HEAD_ORIGIN}>
           <HairPart layer="back" accentColor={accentColor} />
         </Layer>
